@@ -96,7 +96,7 @@ Scientists I know publish code with their papers. I asked each of them whether a
 Pull requests to biology code: AI-for-biology companies and open-source tools. Each bug was found by one model and confirmed by a referee from a different model family, with a failing test before the fix; speedups were checked for identical outputs. This table has the biology rows only. All my pull requests on other people's research code, in every field, are in [fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests), which renders this table too (`tools/render_prs.py`, refreshed daily). "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:bio-prs -->
-134 PRs to 52 repositories: 45 merged, 84 open, 5 closed.
+136 PRs to 52 repositories: 45 merged, 86 open, 5 closed.
 All fields, including physics, materials and general tools: [https://github.com/rpinho/fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests).
 
 | Repo | PR | Type | What it does | Status |
@@ -181,7 +181,7 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2676](https://github.com/scikit-bio/scikit-bio/pull/2676) | speedup | PERF: slice positions from stacked bytes in TabularMSA.iter_positions | open |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2677](https://github.com/scikit-bio/scikit-bio/pull/2677) | bug fix | BUG: accept a sparse basis in ilr and ilr_inv | open |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2678](https://github.com/scikit-bio/scikit-bio/pull/2678) | bug fix | BUG: drop gap columns across all sequences in AlignPath.to_indices | open |
-| [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2679](https://github.com/scikit-bio/scikit-bio/pull/2679) | bug fix | BUG: update stored IDs in OrdinationResults.rename | open |
+| [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2679](https://github.com/scikit-bio/scikit-bio/pull/2679) | bug fix | BUG: update stored IDs in OrdinationResults.rename | open, 1 reply |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2680](https://github.com/scikit-bio/scikit-bio/pull/2680) | bug fix | BUG: treat missing lengths as zero while climbing in root_at_midpoint | open |
 | [scverse/scanpy](https://github.com/scverse/scanpy) | [#4531](https://github.com/scverse/scanpy/pull/4531) | bug fix | fix: match expression layers before reusing marker statistics | merged 2026-11-26 |
 | [scverse/scanpy](https://github.com/scverse/scanpy) | [#4532](https://github.com/scverse/scanpy/pull/4532) | bug fix | fix: keep legacy graph metrics usable without anndata.acc | merged 2026-11-26 |
@@ -216,7 +216,7 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [laminlabs/bionty](https://github.com/laminlabs/bionty) | [#399](https://github.com/laminlabs/bionty/pull/399) | bug fix | Infer organism and source for Protein.from_source(uniprotkb_id=...) (#392) | open |
 | [open2c/pairtools](https://github.com/open2c/pairtools) | [#288](https://github.com/open2c/pairtools/pull/288) | bug fix | Initialize AlignedSegment in makeAlignedSegmentPairtoolized and handle missing SEQ (#281) | open |
 | [open2c/pairtools](https://github.com/open2c/pairtools) | [#289](https://github.com/open2c/pairtools/pull/289) | bug fix | Fix pairtools select column indexing with --remove-columns and AST condition binding (#279) | open |
-| [MannLabs/alphadia](https://github.com/MannLabs/alphadia) | [#976](https://github.com/MannLabs/alphadia/pull/976) | bug fix | Fix target-decoy master protein leakage in heuristic protein grouping (grouping.py) | open |
+| [MannLabs/alphadia](https://github.com/MannLabs/alphadia) | [#976](https://github.com/MannLabs/alphadia/pull/976) | bug fix | Fix target-decoy master protein leakage in heuristic protein grouping (grouping.py) | open, 2 replies |
 | [BioPandas/biopandas](https://github.com/BioPandas/biopandas) | [#172](https://github.com/BioPandas/biopandas/pull/172) | bug fix | Preserve insertion codes, alt_loc, formal charges, and encounter-order chain offsets in convert_to_pandas_pdb | open |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3759](https://github.com/MultiQC/MultiQC/pull/3759) | bug fix | Kraken: fix ZeroDivisionError on zero distinct minimizers (str '0' != 0 guard) | open, 1 reply |
 | [nextstrain/augur](https://github.com/nextstrain/augur) | [#2076](https://github.com/nextstrain/augur/pull/2076) | bug fix | filter: pass na_filter=False in read_weights_file to preserve literal NA group values | open |
@@ -235,6 +235,8 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [biodatageeks/polars-bio](https://github.com/biodatageeks/polars-bio) | [#528](https://github.com/biodatageeks/polars-bio/pull/528) | bug fix | scan_gff lost an earlier filter (and computed values) on a second select | open, 2 replies |
 | [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#279](https://github.com/biodatageeks/datafusion-bio-formats/pull/279) | bug fix | GFF pushed start filters compared 0-based queries to 1-based starts (silently dropped rows); start/end IN lists dropped every row | open |
 | [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#280](https://github.com/biodatageeks/datafusion-bio-formats/pull/280) | bug fix | GFF attribute values left %25 and other escapes undecoded | open |
+| [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#273](https://github.com/mdshw5/pyfaidx/pull/273) | bug fix | CRLF FASTA with a blank line after each record failed to index | open |
+| [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#274](https://github.com/mdshw5/pyfaidx/pull/274) | bug fix | record[-N:] raised FetchError when N is longer than the record | open |
 <!-- /auto -->
 
 ## How this was run
