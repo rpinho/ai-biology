@@ -255,7 +255,7 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#443](https://github.com/daler/pybedtools/pull/443) | bug fix | Fix setting name, score, or strand on short BED intervals (fixes #83) | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#444](https://github.com/daler/pybedtools/pull/444) | bug fix | Fix wrong lines and OSError from BedTool.tail() past 8 KB | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#445](https://github.com/daler/pybedtools/pull/445) | bug fix | Fix stream=True in fisher, reldist, and splitbed, and reldist(detail=False) | open |
-| [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#281](https://github.com/biodatageeks/datafusion-bio-formats/pull/281) | bug fix | fix(gff): use the record phase in pushed filters | open |
+| [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#281](https://github.com/biodatageeks/datafusion-bio-formats/pull/281) | bug fix | fix(gff): use the record phase in pushed filters | open, 2 replies |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#279](https://github.com/mdshw5/pyfaidx/pull/279) | bug fix | Don't build BGZF indexes with build_index=False | merged 2026-12-02 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#280](https://github.com/mdshw5/pyfaidx/pull/280) | bug fix | Use the read lock for long_name | merged 2026-12-02 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#281](https://github.com/mdshw5/pyfaidx/pull/281) | bug fix | Fix gc_iupac for N and the three-base codes | merged 2026-12-02 |
