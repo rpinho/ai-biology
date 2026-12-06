@@ -96,7 +96,7 @@ Scientists I know publish code with their papers. I asked each of them whether a
 Pull requests to biology code: AI-for-biology companies and open-source tools. Each bug was found by one model and confirmed by a referee from a different model family, with a failing test before the fix; speedups were checked for identical outputs. This table has the biology rows only. All my pull requests on other people's research code, in every field, are in [fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests), which renders this table too (`tools/render_prs.py`, refreshed daily). "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:bio-prs -->
-180 PRs to 52 repositories: 68 merged, 91 open, 21 closed.
+180 PRs to 52 repositories: 72 merged, 84 open, 24 closed.
 All fields, including physics, materials and general tools: [https://github.com/rpinho/fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests).
 
 | Repo | PR | Type | What it does | Status |
@@ -114,10 +114,10 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [ArcInstitute/evo2](https://github.com/ArcInstitute/evo2) | [#236](https://github.com/ArcInstitute/evo2/pull/236) | bug fix | An interrupted shard merge no longer leaves a truncated checkpoint that later loads accept | open |
 | [ArcInstitute/state](https://github.com/ArcInstitute/state) | [#283](https://github.com/ArcInstitute/state/pull/283) | bug fix | Gene mapping uses the detected gene-name column, so genes named only there aren't dropped | open |
 | [bioio-devs/bioio](https://github.com/bioio-devs/bioio) | [#236](https://github.com/bioio-devs/bioio/pull/236) | bug fix | bugfix/preserve-xarray-metadata | closed |
-| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1037](https://github.com/biotite-dev/biotite/pull/1037) | bug fix | Fix `check_in_box()` returning atoms inside the box | open, 2 replies |
-| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1038](https://github.com/biotite-dev/biotite/pull/1038) | bug fix | Reject GRO stacks with unequal model lengths | open, 1 reply |
-| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1039](https://github.com/biotite-dev/biotite/pull/1039) | bug fix | Fix GFF annotation grouping for discontinuous features | open, 2 replies |
-| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1040](https://github.com/biotite-dev/biotite/pull/1040) | bug fix | Fix `to_sequence()` chain selection for atom array stacks | open, 1 reply |
+| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1037](https://github.com/biotite-dev/biotite/pull/1037) | bug fix | Fix `check_in_box()` returning atoms inside the box | merged 2026-12-06 |
+| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1038](https://github.com/biotite-dev/biotite/pull/1038) | bug fix | Reject GRO stacks with unequal model lengths | merged 2026-12-06 |
+| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1039](https://github.com/biotite-dev/biotite/pull/1039) | bug fix | Fix GFF annotation grouping for discontinuous features | merged 2026-12-06 |
+| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1040](https://github.com/biotite-dev/biotite/pull/1040) | bug fix | Fix `to_sequence()` chain selection for atom array stacks | merged 2026-12-06 |
 | [chaidiscovery/chai-lab](https://github.com/chaidiscovery/chai-lab) | [#437](https://github.com/chaidiscovery/chai-lab/pull/437) | bug fix | Merging A3M files from the same database keeps every file's hits | merged 2026-11-19 |
 | [chaidiscovery/chai-lab](https://github.com/chaidiscovery/chai-lab) | [#438](https://github.com/chaidiscovery/chai-lab/pull/438) | bug fix | Template lookup keeps chain names like 001 or NA as strings | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#434](https://github.com/daler/pybedtools/pull/434) | bug fix | preserve input rows when indexing presorted files | merged 2026-11-27 |
@@ -233,8 +233,8 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#271](https://github.com/mdshw5/pyfaidx/pull/271) | bug fix | MutableFastaRecord treated record[:0] as the whole record (empty write raised; full-length write overwrote it) | merged 2026-11-28 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#272](https://github.com/mdshw5/pyfaidx/pull/272) | bug fix | FastaVariant.get_spliced_seq returned the reference bases, not the sample consensus | merged 2026-11-28 |
 | [biodatageeks/polars-bio](https://github.com/biodatageeks/polars-bio) | [#528](https://github.com/biodatageeks/polars-bio/pull/528) | bug fix | scan_gff lost an earlier filter (and computed values) on a second select | open, 4 replies |
-| [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#279](https://github.com/biodatageeks/datafusion-bio-formats/pull/279) | bug fix | GFF pushed start filters compared 0-based queries to 1-based starts (silently dropped rows); start/end IN lists dropped every row | open, 2 replies |
-| [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#280](https://github.com/biodatageeks/datafusion-bio-formats/pull/280) | bug fix | GFF attribute values left %25 and other escapes undecoded | open, 2 replies |
+| [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#279](https://github.com/biodatageeks/datafusion-bio-formats/pull/279) | bug fix | GFF pushed start filters compared 0-based queries to 1-based starts (silently dropped rows); start/end IN lists dropped every row | closed |
+| [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#280](https://github.com/biodatageeks/datafusion-bio-formats/pull/280) | bug fix | GFF attribute values left %25 and other escapes undecoded | closed |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#273](https://github.com/mdshw5/pyfaidx/pull/273) | bug fix | CRLF FASTA with a blank line after each record failed to index | merged 2026-12-01 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#274](https://github.com/mdshw5/pyfaidx/pull/274) | bug fix | record[-N:] raised FetchError when N is longer than the record | closed |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#275](https://github.com/mdshw5/pyfaidx/pull/275) | bug fix | faidx -m with no -s raised TypeError instead of masking with N | merged 2026-12-01 |
@@ -255,7 +255,7 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#443](https://github.com/daler/pybedtools/pull/443) | bug fix | Fix setting name, score, or strand on short BED intervals (fixes #83) | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#444](https://github.com/daler/pybedtools/pull/444) | bug fix | Fix wrong lines and OSError from BedTool.tail() past 8 KB | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#445](https://github.com/daler/pybedtools/pull/445) | bug fix | Fix stream=True in fisher, reldist, and splitbed, and reldist(detail=False) | open |
-| [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#281](https://github.com/biodatageeks/datafusion-bio-formats/pull/281) | bug fix | fix(gff): use the record phase in pushed filters | open, 2 replies |
+| [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#281](https://github.com/biodatageeks/datafusion-bio-formats/pull/281) | bug fix | fix(gff): use the record phase in pushed filters | closed |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#279](https://github.com/mdshw5/pyfaidx/pull/279) | bug fix | Don't build BGZF indexes with build_index=False | merged 2026-12-02 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#280](https://github.com/mdshw5/pyfaidx/pull/280) | bug fix | Use the read lock for long_name | merged 2026-12-02 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#281](https://github.com/mdshw5/pyfaidx/pull/281) | bug fix | Fix gc_iupac for N and the three-base codes | merged 2026-12-02 |
