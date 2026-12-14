@@ -238,7 +238,7 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#273](https://github.com/mdshw5/pyfaidx/pull/273) | bug fix | CRLF FASTA with a blank line after each record failed to index | merged 2026-12-01 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#274](https://github.com/mdshw5/pyfaidx/pull/274) | bug fix | record[-N:] raised FetchError when N is longer than the record | closed |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#275](https://github.com/mdshw5/pyfaidx/pull/275) | bug fix | faidx -m with no -s raised TypeError instead of masking with N | merged 2026-12-01 |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3771](https://github.com/MultiQC/MultiQC/pull/3771) | bug fix | Picard MarkDuplicates: combine all libraries when a histogram follows | open |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3771](https://github.com/MultiQC/MultiQC/pull/3771) | bug fix | Picard MarkDuplicates: combine all libraries when a histogram follows | open, 1 reply |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#276](https://github.com/mdshw5/pyfaidx/pull/276) | bug fix | Fix BGZF .gzi check when fsspec has no mtime | merged 2026-12-01 |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#441](https://github.com/daler/pybedtools/pull/441) | bug fix | Fix swapped name, score, and strand on SAM/BAM Interval objects | open |
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#345](https://github.com/brentp/cyvcf2/pull/345) | bug fix | Unpack BCF_UN_FMT before reading Variant.FORMAT with lazy=True | open |
