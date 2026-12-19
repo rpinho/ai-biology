@@ -96,7 +96,7 @@ Scientists I know publish code with their papers. I asked each of them whether a
 Pull requests to biology code: AI-for-biology companies and open-source tools. Each bug was found by one model and confirmed by a referee from a different model family, with a failing test before the fix; speedups were checked for identical outputs. This table has the biology rows only. All my pull requests on other people's research code, in every field, are in [fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests), which renders this table too (`tools/render_prs.py`, refreshed daily). "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:bio-prs -->
-180 PRs to 52 repositories: 81 merged, 74 open, 25 closed.
+180 PRs to 52 repositories: 90 merged, 65 open, 25 closed.
 All fields, including physics, materials and general tools: [https://github.com/rpinho/fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests).
 
 | Repo | PR | Type | What it does | Status |
@@ -194,7 +194,7 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [snap-stanford/Biomni](https://github.com/snap-stanford/Biomni) | [#376](https://github.com/snap-stanford/Biomni/pull/376) | bug fix | Drug recall search applies the requested classification filter | open |
 | [snap-stanford/Biomni](https://github.com/snap-stanford/Biomni) | [#377](https://github.com/snap-stanford/Biomni/pull/377) | bug fix | Adverse-event search reports FDA API errors instead of 'no adverse events found' | open |
 | [snap-stanford/Biomni](https://github.com/snap-stanford/Biomni) | [#378](https://github.com/snap-stanford/Biomni/pull/378) | bug fix | database REST helper: timeouts and bounded GET retries | open |
-| [synthesizebio/pysynthbio](https://github.com/synthesizebio/pysynthbio) | [#77](https://github.com/synthesizebio/pysynthbio/pull/77) | bug fix | `predict_query` no longer writes its options into the caller's query dict | open |
+| [synthesizebio/pysynthbio](https://github.com/synthesizebio/pysynthbio) | [#77](https://github.com/synthesizebio/pysynthbio/pull/77) | bug fix | `predict_query` no longer writes its options into the caller's query dict | merged 2026-12-18 |
 | [tskit-dev/msprime](https://github.com/tskit-dev/msprime) | [#2554](https://github.com/tskit-dev/msprime/pull/2554) | bug fix | Record SLiM mutation model parameters before simulation | closed |
 | [tskit-dev/msprime](https://github.com/tskit-dev/msprime) | [#2555](https://github.com/tskit-dev/msprime/pull/2555) | bug fix | Preserve initial tables when adding populations | closed |
 | [tskit-dev/msprime](https://github.com/tskit-dev/msprime) | [#2556](https://github.com/tskit-dev/msprime/pull/2556) | bug fix | Preserve population IDs in ancestry provenance | closed |
@@ -238,20 +238,20 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#273](https://github.com/mdshw5/pyfaidx/pull/273) | bug fix | CRLF FASTA with a blank line after each record failed to index | merged 2026-12-01 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#274](https://github.com/mdshw5/pyfaidx/pull/274) | bug fix | record[-N:] raised FetchError when N is longer than the record | closed |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#275](https://github.com/mdshw5/pyfaidx/pull/275) | bug fix | faidx -m with no -s raised TypeError instead of masking with N | merged 2026-12-01 |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3771](https://github.com/MultiQC/MultiQC/pull/3771) | bug fix | Picard MarkDuplicates: combine all libraries when a histogram follows | open, 2 replies |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3771](https://github.com/MultiQC/MultiQC/pull/3771) | bug fix | Picard MarkDuplicates: combine all libraries when a histogram follows | merged 2026-12-18 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#276](https://github.com/mdshw5/pyfaidx/pull/276) | bug fix | Fix BGZF .gzi check when fsspec has no mtime | merged 2026-12-01 |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#441](https://github.com/daler/pybedtools/pull/441) | bug fix | Fix swapped name, score, and strand on SAM/BAM Interval objects | open |
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#345](https://github.com/brentp/cyvcf2/pull/345) | bug fix | Unpack BCF_UN_FMT before reading Variant.FORMAT with lazy=True | merged 2026-12-16 |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3772](https://github.com/MultiQC/MultiQC/pull/3772) | bug fix | Cutadapt: sum all error bins in JSON trimmed-length histograms | open |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3772](https://github.com/MultiQC/MultiQC/pull/3772) | bug fix | Cutadapt: sum all error bins in JSON trimmed-length histograms | merged 2026-12-18 |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#442](https://github.com/daler/pybedtools/pull/442) | bug fix | Fix dropped first intron, 3' UTR, and unsorted UCSC bins in BedTool.introns() | open |
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#346](https://github.com/brentp/cyvcf2/pull/346) | bug fix | Validate header FILTER IDs in Variant.FILTER setter (fixes #177) | open |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#277](https://github.com/mdshw5/pyfaidx/pull/277) | bug fix | Fix reversed slices returning bases with read_ahead | merged 2026-12-02 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#278](https://github.com/mdshw5/pyfaidx/pull/278) | bug fix | Fix get_spliced_seq with as_raw=True | merged 2026-12-02 |
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#348](https://github.com/brentp/cyvcf2/pull/348) | bug fix | Fix deleted INFO tags and new Flags in memory | open, 2 replies |
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#349](https://github.com/brentp/cyvcf2/pull/349) | bug fix | Fix set_index() with a .csi index for a .vcf.gz | merged 2026-12-16 |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3774](https://github.com/MultiQC/MultiQC/pull/3774) | bug fix | Picard RrbsSummaryMetrics: plot the non-CpG converted base count | open |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3775](https://github.com/MultiQC/MultiQC/pull/3775) | bug fix | Bcftools: keep known and novel sets separate with --split-by-ID | open |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3776](https://github.com/MultiQC/MultiQC/pull/3776) | bug fix | STAR: use the exact unmapped read counts when the log has them | open |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3774](https://github.com/MultiQC/MultiQC/pull/3774) | bug fix | Picard RrbsSummaryMetrics: plot the non-CpG converted base count | merged 2026-12-19 |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3775](https://github.com/MultiQC/MultiQC/pull/3775) | bug fix | Bcftools: keep known and novel sets separate with --split-by-ID | merged 2026-12-19 |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3776](https://github.com/MultiQC/MultiQC/pull/3776) | bug fix | STAR: use the exact unmapped read counts when the log has them | merged 2026-12-18 |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#443](https://github.com/daler/pybedtools/pull/443) | bug fix | Fix setting name, score, or strand on short BED intervals (fixes #83) | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#444](https://github.com/daler/pybedtools/pull/444) | bug fix | Fix wrong lines and OSError from BedTool.tail() past 8 KB | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#445](https://github.com/daler/pybedtools/pull/445) | bug fix | Fix stream=True in fisher, reldist, and splitbed, and reldist(detail=False) | open |
@@ -269,10 +269,10 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#282](https://github.com/mdshw5/pyfaidx/pull/282) | bug fix | Hold the read lock for read_ahead hits | merged 2026-12-02 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#283](https://github.com/mdshw5/pyfaidx/pull/283) | bug fix | Rebuild the index when fsspec gives an integer mtime | merged 2026-12-02 |
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#350](https://github.com/brentp/cyvcf2/pull/350) | bug fix | Refresh cached genotype and FORMAT arrays when you update a Variant | open |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3778](https://github.com/MultiQC/MultiQC/pull/3778) | bug fix | deepTools: keep the decimals in fragment and read length statistics | open |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3778](https://github.com/MultiQC/MultiQC/pull/3778) | bug fix | deepTools: keep the decimals in fragment and read length statistics | merged 2026-12-19 |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3779](https://github.com/MultiQC/MultiQC/pull/3779) | bug fix | Qualimap BamQC: plot insert size fractions of each sample | open |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3780](https://github.com/MultiQC/MultiQC/pull/3780) | bug fix | deepTools: show the below-MAPQ percentage in the read filtering table | open |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3781](https://github.com/MultiQC/MultiQC/pull/3781) | bug fix | HISAT2: keep the mate counts in get_module_data for paired-end samples | open |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3780](https://github.com/MultiQC/MultiQC/pull/3780) | bug fix | deepTools: show the below-MAPQ percentage in the read filtering table | merged 2026-12-19 |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3781](https://github.com/MultiQC/MultiQC/pull/3781) | bug fix | HISAT2: keep the mate counts in get_module_data for paired-end samples | merged 2026-12-19 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#250](https://github.com/levitsky/pyteomics/pull/250) | bug fix | Split MGF header fields at the first equals sign | merged 2026-12-03 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#251](https://github.com/levitsky/pyteomics/pull/251) | bug fix | Write ion annotations with write_ions=True in the NumPy MGF writer | merged 2026-12-16 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#252](https://github.com/levitsky/pyteomics/pull/252) | bug fix | Use ion_type with composition input in calculate_mass and Composition.mass | open |
