@@ -1,0 +1,1066 @@
+{
+  "O01": {
+    "IP_149377": {
+      "blocks": [
+        [
+          167996916,
+          167997069
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_149377\t0\t-\t167996916\t167997069\t169,169,169\t1\t153\t0\tKIF25-AS1\tnone\tnone\t-1,\tAltProt\tKIF25-AS1\tKIF25-AS1\tncRNA\tncRNA\t0\t0\t-\t2\t3\tATG\tWeak\t0.9200\t255,0,0"
+    },
+    "IP_3421648": {
+      "blocks": [
+        [
+          167998867,
+          167998870
+        ],
+        [
+          167999091,
+          167999238
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_3421648\t0\t+\t167998867\t167999238\t245,166,35\t2\t3,147\t0,224\tKIF25\tnone\tnone\t-1,-1,\tAltProt\tKIF25\tKIF25\tmRNA\t5'UTR\t1\t0\t+\t0\t1\tATG\tStrong\t0.7500\t255,165,0"
+    },
+    "IP_3801866": {
+      "blocks": [
+        [
+          168003593,
+          168003703
+        ],
+        [
+          168017972,
+          168017988
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_3801866\t0\t+\t168003593\t168017988\t169,169,169\t2\t110,16\t0,14379\tKIF25\tnone\tnone\t-1,-1,\tAltProt\tKIF25\tKIF25\tmRNA\t5'UTR\t1\t0\t-\t0\t1\tATG\tWeak\t0.8000\t255,0,0"
+    }
+  },
+  "O02": {},
+  "O03": {},
+  "O04": {
+    "XP_047297387.1": {
+      "blocks": [
+        [
+          45321692,
+          45321793
+        ],
+        [
+          45322046,
+          45322215
+        ],
+        [
+          45322370,
+          45322426
+        ],
+        [
+          45323174,
+          45323427
+        ],
+        [
+          45327841,
+          45328213
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "XP_047297387.1\t0\t+\t45321692\t45328213\t91,155,213\t5\t101,169,56,253,372\t0,354,678,1482,6149\tFAM118A\tnone\tnone\t-1,-1,-1,-1,-1,\tRefProt\tFAM118A\tFAM118A\tmRNA\tncRNA\t19\t0\t-\t2\t2\tATG\tModerate\t0.8100\t255,0,0"
+    },
+    "XP_024308023.1": {
+      "blocks": [
+        [
+          45322182,
+          45322215
+        ],
+        [
+          45322370,
+          45322426
+        ],
+        [
+          45323171,
+          45323427
+        ],
+        [
+          45327841,
+          45328213
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "XP_024308023.1\t0\t+\t45322182\t45328213\t91,155,213\t4\t33,56,256,372\t0,188,989,5659\tFAM118A\tnone\tnone\t-1,-1,-1,-1,\tRefProt\tFAM118A\tFAM118A\tmRNA\tncRNA\t15\t0\t-\t4\t2\tATG\tModerate\t0.8500\t255,0,0"
+    },
+    "XP_047297390.1": {
+      "blocks": [
+        [
+          45322182,
+          45322215
+        ],
+        [
+          45322370,
+          45322426
+        ],
+        [
+          45323174,
+          45323427
+        ],
+        [
+          45327841,
+          45328213
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "XP_047297390.1\t0\t+\t45322182\t45328213\t91,155,213\t4\t33,56,253,372\t0,188,992,5659\tFAM118A\tnone\tnone\t-1,-1,-1,-1,\tRefProt\tFAM118A\tFAM118A\tmRNA\tncRNA\t15\t0\t-\t4\t1\tATG\tModerate\t0.8500\t255,0,0"
+    },
+    "XP_047297391.1": {
+      "blocks": [
+        [
+          45322379,
+          45322426
+        ],
+        [
+          45323171,
+          45323427
+        ],
+        [
+          45327841,
+          45328213
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "XP_047297391.1\t0\t+\t45322379\t45328213\t91,155,213\t3\t47,256,372\t0,792,5462\tFAM118A\tnone\tnone\t-1,-1,-1,\tRefProt\tFAM118A\tFAM118A\tmRNA\tncRNA\t13\t0\t-\t4\t2\tATG\tModerate\t0.7600\t255,165,0"
+    },
+    "XP_047297392.1": {
+      "blocks": [
+        [
+          45322379,
+          45322426
+        ],
+        [
+          45323174,
+          45323427
+        ],
+        [
+          45327841,
+          45328003
+        ],
+        [
+          45328085,
+          45328295
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "XP_047297392.1\t0\t+\t45322379\t45328295\t91,155,213\t4\t47,253,162,210\t0,795,5462,5706\tFAM118A\tnone\tnone\t-1,-1,-1,-1,\tRefProt\tFAM118A\tFAM118A\tmRNA\tncRNA\t13\t0\t-\t4\t2\tATG\tModerate\t0.7600\t255,165,0"
+    },
+    "II_2262050": {
+      "blocks": [
+        [
+          45328112,
+          45328295
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "II_2262050\t0\t+\t45328112\t45328295\t91,155,213\t1\t183\t0\tFAM118A\tnone\tnone\t-1,\tIsoform\tFAM118A\tFAM118A\tmRNA\tncRNA\t0\t0\t-\t1\t3\tATG\tModerate\t0.5400\t0,128,128"
+    },
+    "II_2262048": {
+      "blocks": [
+        [
+          45328276,
+          45328486
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "II_2262048\t0\t+\t45328276\t45328486\t91,155,213\t1\t210\t0\tFAM118A\tnone\tnone\t-1,\tIsoform\tFAM118A\tFAM118A\tmRNA\tncRNA\t0\t0\t-\t0\t2\tATG\tModerate\t0.5400\t0,128,128"
+    },
+    "II_2262047": {
+      "blocks": [
+        [
+          45328194,
+          45328377
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "II_2262047\t0\t+\t45328194\t45328377\t91,155,213\t1\t183\t0\tFAM118A\tnone\tnone\t-1,\tIsoform\tFAM118A\tFAM118A\tmRNA\tncRNA\t0\t0\t-\t1\t1\tATG\tModerate\t0.5400\t0,128,128"
+    },
+    "II_2262046": {
+      "blocks": [
+        [
+          45328358,
+          45328478
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "II_2262046\t0\t+\t45328358\t45328478\t91,155,213\t1\t120\t0\tFAM118A\tnone\tnone\t-1,\tIsoform\tFAM118A\tFAM118A\tmRNA\tncRNA\t0\t0\t-\t1\t3\tATG\tModerate\t0.5400\t0,128,128"
+    },
+    "II_2262073": {
+      "blocks": [
+        [
+          45328276,
+          45328391
+        ],
+        [
+          45330602,
+          45330610
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "II_2262073\t0\t+\t45328276\t45330610\t91,155,213\t2\t115,8\t0,2326\tFAM118A\tnone\tnone\t-1,-1,\tIsoform\tFAM118A\tFAM118A\tmRNA\tncRNA\t0\t0\t-\t1\t3\tATG\tModerate\t0.5400\t0,128,128"
+    },
+    "XP_047297393.1": {
+      "blocks": [
+        [
+          45328358,
+          45328391
+        ],
+        [
+          45330602,
+          45330731
+        ],
+        [
+          45332424,
+          45332710
+        ],
+        [
+          45335349,
+          45335382
+        ],
+        [
+          45336327,
+          45336411
+        ],
+        [
+          45340385,
+          45340405
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "XP_047297393.1\t0\t+\t45328358\t45340405\t91,155,213\t6\t33,129,286,33,84,20\t0,2244,4066,6991,7969,12027\tFAM118A\tnone\tnone\t-1,-1,-1,-1,-1,-1,\tRefProt\tFAM118A\tFAM118A\tmRNA\tncRNA\t16\t1\t-\t2\t1\tATG\tModerate\t0.5400\t0,128,128"
+    }
+  },
+  "O05": {
+    "IP_2350039": {
+      "blocks": [
+        [
+          130019132,
+          130019237
+        ],
+        [
+          130022226,
+          130022235
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "IP_2350039\t0\t+\t130019132\t130022235\t91,155,213\t2\t105,9\t0,3094\tL3MBTL3\tnone\tnone\t-1,-1,\tAltProt\tL3MBTL3\tL3MBTL3\tmRNA\t5'UTR\t0\t0\t-\t5\t2\tATG\tModerate\t0.7700\t255,165,0"
+    },
+    "IP_145408": {
+      "blocks": [
+        [
+          130018584,
+          130018664
+        ],
+        [
+          130022226,
+          130022266
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_145408\t0\t+\t130018584\t130022266\t169,169,169\t2\t80,40\t0,3642\tL3MBTL3\tnone\tnone\t-1,-1,\tAltProt\tL3MBTL3\tL3MBTL3\tmRNA\t5'UTR\t0\t0\t-\t0\t2\tATG\tWeak\t0.7600\t255,165,0"
+    }
+  },
+  "O06": {},
+  "O07": {
+    "IP_3436714": {
+      "blocks": [
+        [
+          52484232,
+          52484284
+        ],
+        [
+          52488892,
+          52489071
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_3436714\t0\t-\t52484232\t52489071\t245,166,35\t2\t52,179\t0,4660\tLINC00345\tnone\tnone\t-1,-1,\tAltProt\tLINC00345\tLINC00345\tncRNA\tncRNA\t1\t0\t+\t1\t3\tATG\tStrong\t0.7000\t255,165,0"
+    },
+    "IP_756721": {
+      "blocks": [
+        [
+          52484252,
+          52484284
+        ],
+        [
+          52484519,
+          52484607
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_756721\t0\t-\t52484252\t52484607\t169,169,169\t2\t32,88\t0,267\tLINC00345\tnone\tnone\t-1,-1,\tAltProt\tLINC00345\tLINC00345\tmisc_RNA\tncRNA\t0\t0\t-\t0\t2\tATG\tWeak\t0.9900\t255,0,0"
+    },
+    "IP_2298998": {
+      "blocks": [
+        [
+          52484252,
+          52484284
+        ],
+        [
+          52597172,
+          52597295
+        ],
+        [
+          52600217,
+          52600281
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_2298998\t0\t-\t52484252\t52600281\t245,166,35\t3\t32,123,64\t0,112920,115965\tLINC00345\tnone\tnone\t-1,-1,-1,\tAltProt\tLINC00345\tLINC00345\tncRNA\tncRNA\t1\t0\t+\t0\t3\tATG\tStrong\t1.1500\t255,0,0"
+    },
+    "IP_2298995": {
+      "blocks": [
+        [
+          52552174,
+          52552179
+        ],
+        [
+          52597172,
+          52597295
+        ],
+        [
+          52600217,
+          52600281
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_2298995\t0\t-\t52552174\t52600281\t245,166,35\t3\t5,123,64\t0,44998,48043\tLINC00345\tnone\tnone\t-1,-1,-1,\tAltProt\tLINC00345\tLINC00345\tncRNA\tncRNA\t1\t0\t+\t0\t3\tATG\tStrong\t1.1500\t255,0,0"
+    },
+    "IP_756701": {
+      "blocks": [
+        [
+          52600143,
+          52600220
+        ],
+        [
+          52621988,
+          52622106
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_756701\t0\t+\t52600143\t52622106\t245,166,35\t2\t77,118\t0,21845\tENSG00000273784.5\tnone\tnone\t-1,-1,\tAltProt\tENSG00000273784.5\tENSG00000273784.5\tmisc_RNA\tncRNA\t0\t0\t+\t1\t1\tATG\tStrong\t1.0700\t255,0,0"
+    },
+    "IP_756703": {
+      "blocks": [
+        [
+          52600143,
+          52600220
+        ],
+        [
+          52627437,
+          52627492
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_756703\t0\t+\t52600143\t52627492\t245,166,35\t2\t77,55\t0,27294\tENSG00000273784.5\tnone\tnone\t-1,-1,\tAltProt\tENSG00000273784.5\tENSG00000273784.5\tmisc_RNA\tncRNA\t1\t0\t+\t2\t1\tATG\tStrong\t1.0700\t255,0,0"
+    },
+    "IP_756702": {
+      "blocks": [
+        [
+          52600177,
+          52600220
+        ],
+        [
+          52621988,
+          52622068
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_756702\t0\t+\t52600177\t52622068\t169,169,169\t2\t43,80\t0,21811\tENSG00000273784.5\tnone\tnone\t-1,-1,\tAltProt\tENSG00000273784.5\tENSG00000273784.5\tmisc_RNA\tncRNA\t0\t0\t-\t0\t2\tATG\tWeak\t0.9900\t255,0,0"
+    }
+  },
+  "O08": {
+    "IP_2298995": {
+      "blocks": [
+        [
+          52552174,
+          52552179
+        ],
+        [
+          52597172,
+          52597295
+        ],
+        [
+          52600217,
+          52600281
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_2298995\t0\t-\t52552174\t52600281\t245,166,35\t3\t5,123,64\t0,44998,48043\tLINC00345\tnone\tnone\t-1,-1,-1,\tAltProt\tLINC00345\tLINC00345\tncRNA\tncRNA\t1\t0\t+\t0\t3\tATG\tStrong\t1.1500\t255,0,0"
+    },
+    "IP_2298998": {
+      "blocks": [
+        [
+          52484252,
+          52484284
+        ],
+        [
+          52597172,
+          52597295
+        ],
+        [
+          52600217,
+          52600281
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_2298998\t0\t-\t52484252\t52600281\t245,166,35\t3\t32,123,64\t0,112920,115965\tLINC00345\tnone\tnone\t-1,-1,-1,\tAltProt\tLINC00345\tLINC00345\tncRNA\tncRNA\t1\t0\t+\t0\t3\tATG\tStrong\t1.1500\t255,0,0"
+    },
+    "IP_756701": {
+      "blocks": [
+        [
+          52600143,
+          52600220
+        ],
+        [
+          52621988,
+          52622106
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_756701\t0\t+\t52600143\t52622106\t245,166,35\t2\t77,118\t0,21845\tENSG00000273784.5\tnone\tnone\t-1,-1,\tAltProt\tENSG00000273784.5\tENSG00000273784.5\tmisc_RNA\tncRNA\t0\t0\t+\t1\t1\tATG\tStrong\t1.0700\t255,0,0"
+    },
+    "IP_756703": {
+      "blocks": [
+        [
+          52600143,
+          52600220
+        ],
+        [
+          52627437,
+          52627492
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_756703\t0\t+\t52600143\t52627492\t245,166,35\t2\t77,55\t0,27294\tENSG00000273784.5\tnone\tnone\t-1,-1,\tAltProt\tENSG00000273784.5\tENSG00000273784.5\tmisc_RNA\tncRNA\t1\t0\t+\t2\t1\tATG\tStrong\t1.0700\t255,0,0"
+    },
+    "IP_756702": {
+      "blocks": [
+        [
+          52600177,
+          52600220
+        ],
+        [
+          52621988,
+          52622068
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_756702\t0\t+\t52600177\t52622068\t169,169,169\t2\t43,80\t0,21811\tENSG00000273784.5\tnone\tnone\t-1,-1,\tAltProt\tENSG00000273784.5\tENSG00000273784.5\tmisc_RNA\tncRNA\t0\t0\t-\t0\t2\tATG\tWeak\t0.9900\t255,0,0"
+    }
+  },
+  "O09": {},
+  "O10": {
+    "IP_648038": {
+      "blocks": [
+        [
+          135021767,
+          135021830
+        ],
+        [
+          135030311,
+          135030368
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_648038\t0\t-\t135021767\t135030368\t169,169,169\t2\t63,57\t0,8544\tMAP3K19\tnone\tnone\t-1,-1,\tAltProt\tMAP3K19\tMAP3K19\tmRNA\t5'UTR\t0\t0\t-\t0\t2\tATG\tWeak\t1.0000\t255,0,0"
+    }
+  },
+  "O11": {
+    "IP_4457490": {
+      "blocks": [
+        [
+          30464603,
+          30464876
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_4457490\t0\t-\t30464603\t30464876\t245,166,35\t1\t273\t0\tHMGB1\tnone\tnone\t-1,\tAltProt\tHMGB1\tHMGB1\tmRNA\t5'UTR\t1\t0\t+\t7\t3\tATG\tStrong\t1.0500\t255,0,0"
+    }
+  },
+  "O12": {
+    "IP_219225": {
+      "blocks": [
+        [
+          30463682,
+          30463694
+        ],
+        [
+          30465072,
+          30465153
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_219225\t0\t-\t30463682\t30465153\t245,166,35\t2\t12,81\t0,1390\tHMGB1\tnone\tnone\t-1,-1,\tAltProt\tHMGB1\tHMGB1\tmRNA\t5'UTR\t1\t0\t+\t1\t1\tATG\tStrong\t1.0700\t255,0,0"
+    }
+  },
+  "O13": {},
+  "O14": {
+    "IP_192314": {
+      "blocks": [
+        [
+          5514515,
+          5514848
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_192314\t0\t-\t5514515\t5514848\t91,155,213\t1\t333\t0\tUBQLNL\tnone\tnone\t-1,\tAltProt\tUBQLNL\tUBQLNL\tmRNA\t3'UTR\t3\t0\t-\t0\t1\tATG\tModerate\t0.9200\t255,0,0"
+    },
+    "IP_192318": {
+      "blocks": [
+        [
+          5514594,
+          5514714
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_192318\t0\t-\t5514594\t5514714\t91,155,213\t1\t120\t0\tUBQLNL\tnone\tnone\t-1,\tAltProt\tUBQLNL\tUBQLNL\tmRNA\t3'UTR\t1\t0\t-\t3\t3\tATG\tModerate\t0.6400\t0,128,0"
+    }
+  },
+  "O15": {},
+  "O16": {
+    "IP_3420393": {
+      "blocks": [
+        [
+          576058,
+          576175
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_3420393\t0\t-\t576058\t576175\t91,155,213\t1\t117\t0\tTMEM271\tnone\tnone\t-1,\tAltProt\tTMEM271\tTMEM271\tmRNA\t5'UTR\t0\t0\t-\t2\t1\tATG\tModerate\t0.8400\t255,0,0"
+    }
+  },
+  "O17": {
+    "IP_215202": {
+      "blocks": [
+        [
+          112410337,
+          112410405
+        ],
+        [
+          112411300,
+          112411331
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_215202\t0\t-\t112410337\t112411331\t91,155,213\t2\t68,31\t0,963\tRPL6\tnone\tnone\t-1,-1,\tAltProt\tRPL6\tRPL6\tmRNA\t5'UTR\t1\t0\t-\t0\t1\tATG\tModerate\t0.5300\t0,128,128"
+    }
+  },
+  "O18": {},
+  "O19": {
+    "IP_623716": {
+      "blocks": [
+        [
+          120367855,
+          120368014
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_623716\t0\t+\t120367855\t120368014\t169,169,169\t1\t159\t0\tLRRC58-DT\tnone\tnone\t-1,\tAltProt\tLRRC58-DT\tLRRC58-DT\tncRNA\tncRNA\t1\t0\t-\t1\t2\tATG\tWeak\t0.9300\t255,0,0"
+    },
+    "IP_3433824": {
+      "blocks": [
+        [
+          120367958,
+          120368165
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_3433824\t0\t+\t120367958\t120368165\t169,169,169\t1\t207\t0\tLRRC58-DT\tnone\tnone\t-1,\tAltProt\tLRRC58-DT\tLRRC58-DT\tmisc_RNA\tncRNA\t1\t0\t-\t0\t1\tATG\tWeak\t0.8000\t255,0,0"
+    },
+    "IP_623711": {
+      "blocks": [
+        [
+          120367958,
+          120368085
+        ],
+        [
+          120415800,
+          120415808
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_623711\t0\t+\t120367958\t120415808\t169,169,169\t2\t127,8\t0,47842\tLRRC58-DT\tnone\tnone\t-1,-1,\tAltProt\tLRRC58-DT\tLRRC58-DT\tncRNA\tncRNA\t1\t0\t-\t0\t3\tATG\tWeak\t0.8000\t255,0,0"
+    },
+    "IP_623706": {
+      "blocks": [
+        [
+          120367969,
+          120368152
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_623706\t0\t-\t120367969\t120368152\t169,169,169\t1\t183\t0\tENSG00000282950.1\tnone\tnone\t-1,\tAltProt\tENSG00000282950.1\tENSG00000282950.1\tmisc_RNA\tncRNA\t0\t0\t-\t4\t1\tATG\tWeak\t0.6100\t0,128,0"
+    },
+    "IP_623708": {
+      "blocks": [
+        [
+          120368006,
+          120368126
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_623708\t0\t-\t120368006\t120368126\t91,155,213\t1\t120\t0\tENSG00000282950.1\tnone\tnone\t-1,\tAltProt\tENSG00000282950.1\tENSG00000282950.1\tmisc_RNA\tncRNA\t0\t0\t-\t0\t3\tATG\tModerate\t1.0100\t255,0,0"
+    }
+  },
+  "O20": {
+    "IP_623716": {
+      "blocks": [
+        [
+          120367855,
+          120368014
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_623716\t0\t+\t120367855\t120368014\t169,169,169\t1\t159\t0\tLRRC58-DT\tnone\tnone\t-1,\tAltProt\tLRRC58-DT\tLRRC58-DT\tncRNA\tncRNA\t1\t0\t-\t1\t2\tATG\tWeak\t0.9300\t255,0,0"
+    },
+    "IP_3433824": {
+      "blocks": [
+        [
+          120367958,
+          120368165
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "IP_3433824\t0\t+\t120367958\t120368165\t169,169,169\t1\t207\t0\tLRRC58-DT\tnone\tnone\t-1,\tAltProt\tLRRC58-DT\tLRRC58-DT\tmisc_RNA\tncRNA\t1\t0\t-\t0\t1\tATG\tWeak\t0.8000\t255,0,0"
+    },
+    "IP_623711": {
+      "blocks": [
+        [
+          120367958,
+          120368085
+        ],
+        [
+          120415800,
+          120415808
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_623711\t0\t+\t120367958\t120415808\t169,169,169\t2\t127,8\t0,47842\tLRRC58-DT\tnone\tnone\t-1,-1,\tAltProt\tLRRC58-DT\tLRRC58-DT\tncRNA\tncRNA\t1\t0\t-\t0\t3\tATG\tWeak\t0.8000\t255,0,0"
+    },
+    "IP_623706": {
+      "blocks": [
+        [
+          120367969,
+          120368152
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_623706\t0\t-\t120367969\t120368152\t169,169,169\t1\t183\t0\tENSG00000282950.1\tnone\tnone\t-1,\tAltProt\tENSG00000282950.1\tENSG00000282950.1\tmisc_RNA\tncRNA\t0\t0\t-\t4\t1\tATG\tWeak\t0.6100\t0,128,0"
+    },
+    "IP_623708": {
+      "blocks": [
+        [
+          120368006,
+          120368126
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_623708\t0\t-\t120368006\t120368126\t91,155,213\t1\t120\t0\tENSG00000282950.1\tnone\tnone\t-1,\tAltProt\tENSG00000282950.1\tENSG00000282950.1\tmisc_RNA\tncRNA\t0\t0\t-\t0\t3\tATG\tModerate\t1.0100\t255,0,0"
+    }
+  },
+  "O21": {},
+  "O22": {},
+  "O23": {
+    "IP_4451489": {
+      "blocks": [
+        [
+          134053502,
+          134053590
+        ],
+        [
+          134054553,
+          134054651
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_4451489\t0\t-\t134053502\t134054651\t91,155,213\t2\t88,98\t0,1051\tBRD3\tnone\tnone\t-1,-1,\tAltProt\tBRD3\tBRD3\tmRNA\t5'UTR\t1\t0\t-\t0\t2\tATG\tModerate\t1.0000\t255,0,0"
+    },
+    "IP_4451491": {
+      "blocks": [
+        [
+          134054605,
+          134054743
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_4451491\t0\t-\t134054605\t134054743\t169,169,169\t1\t138\t0\tBRD3\tnone\tnone\t-1,\tAltProt\tBRD3\tBRD3\tmRNA\t5'UTR\t1\t0\t-\t0\t3\tATG\tWeak\t0.8600\t255,0,0"
+    },
+    "IP_3753559": {
+      "blocks": [
+        [
+          134053492,
+          134053590
+        ],
+        [
+          134067944,
+          134068023
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_3753559\t0\t-\t134053492\t134068023\t91,155,213\t2\t98,79\t0,14452\tBRD3\tnone\tnone\t-1,-1,\tAltProt\tBRD3\tBRD3\tmRNA\t5'UTR\t2\t6\t-\t1\t1\tATG\tModerate\t0.7600\t255,165,0"
+    }
+  },
+  "O24": {
+    "IP_693545": {
+      "blocks": [
+        [
+          44088569,
+          44088692
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_693545\t0\t+\t44088569\t44088692\t169,169,169\t1\t123\t0\tZNF284\tnone\tnone\t-1,\tAltProt\tZNF284\tZNF284\tmRNA\t3'UTR\t1\t0\t-\t0\t3\tATG\tWeak\t0.3000\t0,0,255"
+    },
+    "IP_693543": {
+      "blocks": [
+        [
+          44088577,
+          44088700
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "IP_693543\t0\t+\t44088577\t44088700\t91,155,213\t1\t123\t0\tZNF284\tnone\tnone\t-1,\tAltProt\tZNF284\tZNF284\tmRNA\t3'UTR\t0\t0\t-\t3\t2\tATG\tModerate\t0.8100\t255,0,0"
+    }
+  },
+  "O25": {
+    "IP_164555": {
+      "blocks": [
+        [
+          64580540,
+          64580723
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "IP_164555\t0\t+\t64580540\t64580723\t91,155,213\t1\t183\t0\tBHLHE22\tnone\tnone\t-1,\tAltProt\tBHLHE22\tBHLHE22\tmRNA\t5'UTR\t1\t0\t-\t2\t3\tATG\tModerate\t0.4900\t0,0,255"
+    }
+  },
+  "O26": {
+    "IP_727677": {
+      "blocks": [
+        [
+          73058892,
+          73059111
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_727677\t0\t-\t73058892\t73059111\t91,155,213\t1\t219\t0\tZFHX3\tnone\tnone\t-1,\tAltProt\tZFHX3\tZFHX3\tmRNA\t5'UTR\t1\t0\t-\t2\t3\tATG\tModerate\t0.7200\t255,165,0"
+    }
+  },
+  "O27": {
+    "IP_617694": {
+      "blocks": [
+        [
+          56909224,
+          56909335
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_617694\t0\t+\t56909224\t56909335\t169,169,169\t1\t111\t0\tREST\tnone\tnone\t-1,\tAltProt\tREST\tREST\tmRNA\t5'UTR\t1\t1\t-\t0\t1\tATG\tWeak\t0.7400\t255,165,0"
+    },
+    "IP_617693": {
+      "blocks": [
+        [
+          56909310,
+          56909430
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_617693\t0\t+\t56909310\t56909430\t245,166,35\t1\t120\t0\tREST\tnone\tnone\t-1,\tAltProt\tREST\tREST\tmRNA\t5'UTR\t2\t0\t+\t0\t3\tATG\tStrong\t1.1900\t255,0,0"
+    },
+    "IP_617692": {
+      "blocks": [
+        [
+          56909318,
+          56909471
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "IP_617692\t0\t+\t56909318\t56909471\t169,169,169\t1\t153\t0\tREST\tnone\tnone\t-1,\tAltProt\tREST\tREST\tmRNA\t5'UTR\t0\t0\t-\t1\t2\tATG\tWeak\t0.6100\t0,128,0"
+    }
+  },
+  "O28": {
+    "IP_102905": {
+      "blocks": [
+        [
+          42654570,
+          42654672
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "IP_102905\t0\t+\t42654570\t42654672\t245,166,35\t1\t102\t0\tZBTB47\tnone\tnone\t-1,\tAltProt\tZBTB47\tZBTB47\tmRNA\t5'UTR\t0\t0\t+\t0\t1\tATG\tStrong\t0.7300\t255,165,0"
+    },
+    "IP_102906": {
+      "blocks": [
+        [
+          42654616,
+          42654695
+        ],
+        [
+          42658274,
+          42658285
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_102906\t0\t+\t42654616\t42658285\t91,155,213\t2\t79,11\t0,3658\tZBTB47\tnone\tnone\t-1,-1,\tAltProt\tZBTB47\tZBTB47\tmRNA\t5'UTR\t3\t0\t-\t1\t2\tATG\tModerate\t0.4900\t0,0,255"
+    }
+  },
+  "O29": {},
+  "O30": {},
+  "O31": {},
+  "O32": {
+    "IP_571482": {
+      "blocks": [
+        [
+          80485434,
+          80485524
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_571482\t0\t-\t80485434\t80485524\t245,166,35\t1\t90\t0\tENSG00000251867.4\tnone\tnone\t-1,\tAltProt\tENSG00000251867.4\tENSG00000251867.4\tmisc_RNA\tncRNA\t0\t0\t+\t0\t1\tATG\tStrong\t0.9400\t255,0,0"
+    }
+  },
+  "O33": {
+    "IP_704179": {
+      "blocks": [
+        [
+          75211595,
+          75211850
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "IP_704179\t0\t+\t75211595\t75211850\t91,155,213\t1\t255\t0\tTSHZ1\tnone\tnone\t-1,\tAltProt\tTSHZ1\tTSHZ1\tmRNA\t5'UTR\t1\t0\t-\t1\t2\tATG\tModerate\t0.9900\t255,0,0"
+    }
+  },
+  "O34": {
+    "IP_3755909": {
+      "blocks": [
+        [
+          78980144,
+          78980270
+        ]
+      ],
+      "strand": "+",
+      "exact": true,
+      "raw": "IP_3755909\t0\t+\t78980144\t78980270\t169,169,169\t1\t126\t0\tSALL3\tnone\tnone\t-1,\tAltProt\tSALL3\tSALL3\tmRNA\t5'UTR\t0\t0\t-\t3\t1\tATG\tWeak\t0.7200\t255,165,0"
+    }
+  },
+  "O35": {},
+  "O36": {
+    "IP_3750075": {
+      "blocks": [
+        [
+          166166320,
+          166167001
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_3750075\t0\t-\t166166320\t166167001\t91,155,213\t1\t681\t0\tFAM78B\tnone\tnone\t-1,\tAltProt\tFAM78B\tFAM78B\tmRNA\t5'UTR\t4\t0\t-\t2\t1\tATG\tModerate\t1.0200\t255,0,0"
+    },
+    "IP_073415": {
+      "blocks": [
+        [
+          166166502,
+          166166646
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_073415\t0\t-\t166166502\t166166646\t169,169,169\t1\t144\t0\tFAM78B\tnone\tnone\t-1,\tAltProt\tFAM78B\tFAM78B\tmRNA\t5'UTR\t0\t0\t-\t1\t1\tATG\tWeak\t0.6200\t0,128,0"
+    },
+    "IP_2395006": {
+      "blocks": [
+        [
+          166166502,
+          166166736
+        ]
+      ],
+      "strand": "-",
+      "exact": true,
+      "raw": "IP_2395006\t0\t-\t166166502\t166166736\t169,169,169\t1\t234\t0\tFAM78B\tnone\tnone\t-1,\tAltProt\tFAM78B\tFAM78B\tmRNA\t5'UTR\t1\t0\t-\t3\t2\tATG\tWeak\t0.4500\t0,0,255"
+    }
+  },
+  "O37": {},
+  "O38": {},
+  "O39": {
+    "IP_725120": {
+      "blocks": [
+        [
+          31709350,
+          31709533
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_725120\t0\t+\t31709350\t31709533\t91,155,213\t1\t183\t0\tCLUHP3\tnone\tnone\t-1,\tAltProt\tCLUHP3\tCLUHP3\tmisc_RNA\tncRNA\t0\t0\t-\t2\t3\tATG\tModerate\t0.6100\t0,128,0"
+    }
+  },
+  "O40": {
+    "IP_2328844": {
+      "blocks": [
+        [
+          40574967,
+          40575159
+        ],
+        [
+          40575243,
+          40575432
+        ],
+        [
+          40578183,
+          40578261
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_2328844\t0\t-\t40574967\t40578261\t91,155,213\t3\t192,189,78\t0,276,3216\tBMS1P14\tnone\tnone\t-1,-1,-1,\tAltProt\tBMS1P14\tBMS1P14\tmisc_RNA\tncRNA\t0\t0\t-\t3\t3\tATG\tModerate\t1.0600\t255,0,0"
+    },
+    "IP_3399114": {
+      "blocks": [
+        [
+          40574967,
+          40575159
+        ],
+        [
+          40578183,
+          40578261
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_3399114\t0\t-\t40574967\t40578261\t91,155,213\t2\t192,78\t0,3216\tBMS1P14\tnone\tnone\t-1,-1,\tAltProt\tBMS1P14\tBMS1P14\tmisc_RNA\tncRNA\t0\t0\t-\t2\t2\tATG\tModerate\t1.0600\t255,0,0"
+    },
+    "IP_3399097": {
+      "blocks": [
+        [
+          40578224,
+          40578395
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_3399097\t0\t+\t40578224\t40578395\t91,155,213\t1\t171\t0\tLOC102724580\tnone\tnone\t-1,\tAltProt\tLOC102724580\tLOC102724580\tmisc_RNA\tncRNA\t0\t0\t-\t0\t3\tATG\tModerate\t0.8300\t255,0,0"
+    }
+  },
+  "O41": {
+    "IP_2273088": {
+      "blocks": [
+        [
+          39318339,
+          39318358
+        ],
+        [
+          39320489,
+          39320662
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_2273088\t0\t-\t39318339\t39320662\t169,169,169\t2\t19,173\t0,2150\tLRFN1\tnone\tnone\t-1,-1,\tAltProt\tLRFN1\tLRFN1\tmRNA\t5'UTR\t0\t0\t-\t1\t1\tATG\tWeak\t0.7400\t255,165,0"
+    }
+  },
+  "O42": {},
+  "O43": {
+    "IP_242678": {
+      "blocks": [
+        [
+          25692215,
+          25692500
+        ]
+      ],
+      "strand": "+",
+      "exact": false,
+      "raw": "IP_242678\t0\t+\t25692215\t25692500\t91,155,213\t1\t285\t0\tHS3ST4\tnone\tnone\t-1,\tAltProt\tHS3ST4\tHS3ST4\tmRNA\t5'UTR\t5\t0\t-\t3\t3\tATG\tModerate\t0.7700\t255,165,0"
+    }
+  },
+  "O44": {},
+  "O45": {},
+  "O46": {},
+  "O47": {
+    "IP_3759162": {
+      "blocks": [
+        [
+          180057793,
+          180057803
+        ],
+        [
+          180059552,
+          180059656
+        ]
+      ],
+      "strand": "-",
+      "exact": false,
+      "raw": "IP_3759162\t0\t-\t180057793\t180059656\t169,169,169\t2\t10,104\t0,1759\tENSG00000287083.1\tnone\tnone\t-1,-1,\tAltProt\tENSG00000287083.1\tENSG00000287083.1\tmisc_RNA\tncRNA\t1\t0\t-\t5\t2\tATG\tWeak\t0.5100\t0,128,128"
+    }
+  },
+  "O48": {},
+  "O49": {},
+  "O50": {}
+}

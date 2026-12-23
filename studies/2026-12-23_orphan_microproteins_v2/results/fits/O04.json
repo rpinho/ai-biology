@@ -1,0 +1,15 @@
+{
+  "intact": {
+    "n": 1,
+    "variable_sites": 0,
+    "masked": 0
+  },
+  "species": [
+    "hg38"
+  ],
+  "ungapped_sensitivity": {
+    "n": 1,
+    "variable_sites": 0,
+    "masked": 0
+  }
+}

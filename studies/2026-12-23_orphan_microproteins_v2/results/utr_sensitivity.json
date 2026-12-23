@@ -1,0 +1,712 @@
+[
+  {
+    "id": "O41",
+    "chrom": "chr19",
+    "strand": "-",
+    "blocks": [
+      [
+        39318339,
+        39318358
+      ],
+      [
+        39320792,
+        39320848
+      ]
+    ],
+    "gene": "LRFN1",
+    "gene_id": "ENSG00000128011.7",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000248668.5",
+      "ENST00000923094.2",
+      "ENST00001136356.1",
+      "ENST00001116154.1"
+    ],
+    "aa": "MARSEAAAAGPGPGPPRAGCWPRP",
+    "naa": 24,
+    "cds": "ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGCTGGCCCAGGCCCTGA",
+    "pccr_codons": 18,
+    "pccr_frac": 0.75,
+    "rank": 14712,
+    "psi": 25.0,
+    "upstream_pccr": 5,
+    "upstream_open": 5,
+    "has_upstream_stop": false,
+    "kozak": "CCCACCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": [],
+    "assembly": "GRCh38",
+    "blocks_format": "0-based, half-open, includes stop",
+    "regions_1based_inclusive": [
+      "chr19:39318340-39318358",
+      "chr19:39320793-39320848"
+    ],
+    "status": "sensitivity only, overlaps a coding transcript UTR exon",
+    "gate1": {
+      "strict_pass": false,
+      "live_ensembl_release": [
+        116
+      ],
+      "hits": [
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000248668",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000878521",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000923094",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318151,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000923095",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39320029
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000948095",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000948096",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000948097",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000948098",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00001116154",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00001116155",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00001136356",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "RefSeq",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "XM_017027033.2",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39318340-39318358",
+          "source": "RefSeq",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "NM_020862.2",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39318325,
+          "end0": 39318358
+        },
+        {
+          "block": "19:39320793-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000248668",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320863
+        },
+        {
+          "block": "19:39320793-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000923094",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320966
+        },
+        {
+          "block": "19:39320793-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000948095",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320746,
+          "end0": 39320851
+        },
+        {
+          "block": "19:39320793-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00001116154",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320966
+        },
+        {
+          "block": "19:39320793-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00001136356",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320966
+        },
+        {
+          "block": "19:39320793-39320848",
+          "source": "RefSeq",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "XM_017027033.2",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320489,
+          "end0": 39320863
+        },
+        {
+          "block": "19:39320793-39320848",
+          "source": "RefSeq",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "NM_020862.2",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320863
+        }
+      ],
+      "pseudogene_hits": [],
+      "receipts": [
+        "raw/overlap_19:39318340-39318358.json.gz",
+        "raw/dna_19:39318340-39318358.json.gz",
+        "raw/ref_19:39318340-39318358.json.gz",
+        "raw/ncbiRefSeqOther_19:39318340-39318358.json.gz",
+        "raw/wgEncodeGencodePseudoGeneV50_19:39318340-39318358.json.gz",
+        "raw/overlap_19:39320793-39320848.json.gz",
+        "raw/dna_19:39320793-39320848.json.gz",
+        "raw/ref_19:39320793-39320848.json.gz",
+        "raw/ncbiRefSeqOther_19:39320793-39320848.json.gz",
+        "raw/wgEncodeGencodePseudoGeneV50_19:39320793-39320848.json.gz"
+      ]
+    },
+    "gate2": {
+      "dN_dS": 0.33350039162623357,
+      "multiz470way": {
+        "n": 180,
+        "variable_sites": 21,
+        "masked": 33,
+        "tree_length": 9.543182,
+        "omega": 0.33350039162623357,
+        "kappa": 5.910843382552442,
+        "scale": 0.5269597990229618,
+        "logL": -827.5895395305804,
+        "logL_neutral": -842.3273698410524,
+        "LR": 29.475660620943927,
+        "p": 5.6623345487637944e-08,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "bonferroni_p": 2.8311672743818973e-06,
+      "sensitivity": {
+        "n": 153,
+        "variable_sites": 21,
+        "masked": 1,
+        "tree_length": 8.127747,
+        "omega": 0.33374471256117805,
+        "kappa": 6.29666711972508,
+        "scale": 0.5376463366683135,
+        "logL": -750.4545963043106,
+        "logL_neutral": -763.2992414179096,
+        "LR": 25.689290227197944,
+        "p": 4.0104652040641433e-07,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "ensembl_epo_extended": {
+        "n": 9,
+        "variable_sites": 8,
+        "masked": 0
+      },
+      "cactus447way": {
+        "n": 80,
+        "variable_sites": 18,
+        "masked": 9,
+        "tree_length": 6.957922,
+        "omega": 0.2660238937394648,
+        "kappa": 6.019873674427949,
+        "scale": 0.4701874164918619,
+        "logL": -519.2796707405785,
+        "logL_neutral": -532.9416242801374,
+        "LR": 27.323907079117816,
+        "p": 1.7207075124327186e-07,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "species_file": "results/fits/O41.json",
+      "taxon_map": "results/taxa.json",
+      "alignments": "results/alignments.json"
+    },
+    "gate3": {
+      "interpretation": "No exact peptide characterization located in the screened sources. No guarantee of global novelty or translation.",
+      "literature": {
+        "ep_alias_O41": {
+          "hits": 6,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22SALM2%22+OR+%22IP_2273088%22+OR+%22ORF1163850%22+OR+%22LRFN1%22+OR+%22ENSG00000128011%22+OR+%22ENST00000248668%22+OR+%22ENST00000923094%22+OR+%22ENST00001136356%22+OR+%22ENST00001116154%22%29+AND+%28%22microprotein%22+OR+%22micropeptide%22+OR+%22smORF%22+OR+%22uORF%22+OR+%22sORF%22+OR+%22altORF%22+OR+%22upstream+ORF%22+OR+%22small+ORF%22+OR+%22small+open+reading+frame%22+OR+%22noncanonical+translation%22+OR+%22peptide+encoded%22+OR+%22short+peptide%22+OR+%22small+peptide%22+OR+%22encoded+peptide%22+OR+%22miniprotein%22+OR+%22alternative+protein%22+OR+%22noncanonical+peptide%22+OR+%22cryptic+peptide%22+OR+%22nascent+peptide%22+OR+%22microproteins%22+OR+%22micropeptides%22+OR+%22uORFs%22+OR+%22upstream+open+reading+frames%22+OR+%22non-canonical+ORF%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:55:09.053220+00:00",
+          "path": "raw/ep_alias_O41.json.gz"
+        },
+        "ep_host_O41": {
+          "hits": 1,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22LRFN1%22+OR+%22ENSG00000128011%22+OR+%22ENST00000248668%22+OR+%22ENST00000923094%22+OR+%22ENST00001136356%22+OR+%22ENST00001116154%22%29+AND+%28%22microprotein%22+OR+%22micropeptide%22+OR+%22sORF%22+OR+%22smORF%22+OR+%22uORF%22+OR+%22dORF%22+OR+%22small+open+reading+frame%22+OR+%22upstream+open+reading+frame%22+OR+%22downstream+open+reading+frame%22+OR+%22alternative+ORF%22+OR+%22small+ORF%22+OR+%22noncanonical+ORF%22+OR+%22microproteins%22+OR+%22micropeptides%22+OR+%22uORFs%22+OR+%22altORF%22+OR+%22miniprotein%22+OR+%22short+open+reading+frame%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:50:51.431333+00:00",
+          "path": "raw/ep_host_O41.json.gz"
+        },
+        "ep_peptide_O41": {
+          "hits": 0,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22MARSEAAAAGPGPGPPRAGCWPRP%22+OR+%22ARSEAAAAGPGPGPPRAGCWPRP%22+OR+%22MARSEAAAAG%22+OR+%22PPRAGCWPRP%22+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGCTGGCCCAGGCCCTGA%22+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGCTGGCCCAGGCCC%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:57:01.184528+00:00",
+          "path": "raw/ep_peptide_O41.json.gz"
+        },
+        "ep_probe_O41": {
+          "hits": 4,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22ARSEAAAAGPGPGPPRAGCWPRP%22+OR+%22MARSEAAAAGPG%22+OR+%22PGPPRAGCWPRP%22+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGCTGGCCCAGGCCCTGA%22+OR+%2239318339%22+OR+%2239318340%22+OR+%2239318358%22+OR+%2239320792%22+OR+%2239320793%22+OR+%2239320848%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:55:08.872952+00:00",
+          "path": "raw/ep_probe_O41.json.gz"
+        },
+        "ep_seq_O41": {
+          "hits": 0,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22MARSEAAAAGPGPGPPRAGCWPRP%22&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:50:51.052553+00:00",
+          "path": "raw/ep_seq_O41.json.gz"
+        },
+        "ep_stable_O41": {
+          "hits": 3,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22ENSG00000128011%22+OR+%22ENST00000248668%22+OR+%22ENST00000923094%22+OR+%22ENST00001136356%22+OR+%22ENST00001116154%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:57:01.476012+00:00",
+          "path": "raw/ep_stable_O41.json.gz"
+        },
+        "pm_alias_O41": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22SALM2%22%5BAll+Fields%5D+OR+%22IP_2273088%22%5BAll+Fields%5D+OR+%22ORF1163850%22%5BAll+Fields%5D+OR+%22LRFN1%22%5BAll+Fields%5D+OR+%22ENSG00000128011%22%5BAll+Fields%5D+OR+%22ENST00000248668%22%5BAll+Fields%5D+OR+%22ENST00000923094%22%5BAll+Fields%5D+OR+%22ENST00001136356%22%5BAll+Fields%5D+OR+%22ENST00001116154%22%5BAll+Fields%5D%29+AND+%28%22microprotein%22%5BAll+Fields%5D+OR+%22micropeptide%22%5BAll+Fields%5D+OR+%22smORF%22%5BAll+Fields%5D+OR+%22uORF%22%5BAll+Fields%5D+OR+%22sORF%22%5BAll+Fields%5D+OR+%22altORF%22%5BAll+Fields%5D+OR+%22upstream+ORF%22%5BAll+Fields%5D+OR+%22small+ORF%22%5BAll+Fields%5D+OR+%22small+open+reading+frame%22%5BAll+Fields%5D+OR+%22noncanonical+translation%22%5BAll+Fields%5D+OR+%22peptide+encoded%22%5BAll+Fields%5D+OR+%22short+peptide%22%5BAll+Fields%5D+OR+%22small+peptide%22%5BAll+Fields%5D+OR+%22encoded+peptide%22%5BAll+Fields%5D+OR+%22miniprotein%22%5BAll+Fields%5D+OR+%22alternative+protein%22%5BAll+Fields%5D+OR+%22noncanonical+peptide%22%5BAll+Fields%5D+OR+%22cryptic+peptide%22%5BAll+Fields%5D+OR+%22nascent+peptide%22%5BAll+Fields%5D+OR+%22microproteins%22%5BAll+Fields%5D+OR+%22micropeptides%22%5BAll+Fields%5D+OR+%22uORFs%22%5BAll+Fields%5D+OR+%22upstream+open+reading+frames%22%5BAll+Fields%5D+OR+%22non-canonical+ORF%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:55:08.327638+00:00",
+          "path": "raw/pm_alias_O41.json.gz"
+        },
+        "pm_host_O41": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22LRFN1%22%5BAll+Fields%5D+OR+%22ENSG00000128011%22%5BAll+Fields%5D+OR+%22ENST00000248668%22%5BAll+Fields%5D+OR+%22ENST00000923094%22%5BAll+Fields%5D+OR+%22ENST00001136356%22%5BAll+Fields%5D+OR+%22ENST00001116154%22%5BAll+Fields%5D%29+AND+%28%22microprotein%22%5BAll+Fields%5D+OR+%22micropeptide%22%5BAll+Fields%5D+OR+%22sORF%22%5BAll+Fields%5D+OR+%22smORF%22%5BAll+Fields%5D+OR+%22uORF%22%5BAll+Fields%5D+OR+%22dORF%22%5BAll+Fields%5D+OR+%22small+open+reading+frame%22%5BAll+Fields%5D+OR+%22upstream+open+reading+frame%22%5BAll+Fields%5D+OR+%22downstream+open+reading+frame%22%5BAll+Fields%5D+OR+%22alternative+ORF%22%5BAll+Fields%5D+OR+%22small+ORF%22%5BAll+Fields%5D+OR+%22noncanonical+ORF%22%5BAll+Fields%5D+OR+%22microproteins%22%5BAll+Fields%5D+OR+%22micropeptides%22%5BAll+Fields%5D+OR+%22uORFs%22%5BAll+Fields%5D+OR+%22altORF%22%5BAll+Fields%5D+OR+%22miniprotein%22%5BAll+Fields%5D+OR+%22short+open+reading+frame%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:50:52.858292+00:00",
+          "path": "raw/pm_host_O41.json.gz"
+        },
+        "pm_peptide_O41": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22MARSEAAAAGPGPGPPRAGCWPRP%22%5BAll+Fields%5D+OR+%22ARSEAAAAGPGPGPPRAGCWPRP%22%5BAll+Fields%5D+OR+%22MARSEAAAAG%22%5BAll+Fields%5D+OR+%22PPRAGCWPRP%22%5BAll+Fields%5D+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGCTGGCCCAGGCCCTGA%22%5BAll+Fields%5D+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGCTGGCCCAGGCCC%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:57:01.377820+00:00",
+          "path": "raw/pm_peptide_O41.json.gz"
+        },
+        "pm_probe_O41": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22ARSEAAAAGPGPGPPRAGCWPRP%22%5BAll+Fields%5D+OR+%22MARSEAAAAGPG%22%5BAll+Fields%5D+OR+%22PGPPRAGCWPRP%22%5BAll+Fields%5D+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGCTGGCCCAGGCCCTGA%22%5BAll+Fields%5D+OR+%2239318339%22%5BAll+Fields%5D+OR+%2239318340%22%5BAll+Fields%5D+OR+%2239318358%22%5BAll+Fields%5D+OR+%2239320792%22%5BAll+Fields%5D+OR+%2239320793%22%5BAll+Fields%5D+OR+%2239320848%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:55:07.974691+00:00",
+          "path": "raw/pm_probe_O41.json.gz"
+        },
+        "pm_seq_O41": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%22MARSEAAAAGPGPGPPRAGCWPRP%22%5BAll+Fields%5D&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:50:52.451230+00:00",
+          "path": "raw/pm_seq_O41.json.gz"
+        },
+        "pm_stable_O41": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22ENSG00000128011%22%5BAll+Fields%5D+OR+%22ENST00000248668%22%5BAll+Fields%5D+OR+%22ENST00000923094%22%5BAll+Fields%5D+OR+%22ENST00001136356%22%5BAll+Fields%5D+OR+%22ENST00001116154%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:57:01.749037+00:00",
+          "path": "raw/pm_stable_O41.json.gz"
+        }
+      },
+      "UniProt": {
+        "release": "2026_04",
+        "matches": [],
+        "source": "https://rest.uniprot.org/uniprotkb/stream?format=fasta&includeIsoform=true&query=organism_id%3A9606&compressed=true",
+        "counts": {
+          "tr": 306643,
+          "sp": 42560
+        },
+        "sha256": "87255095d407f79d3f4a7bb7ec7818607752863446943159ed4256c0edaf434b"
+      },
+      "openprot_exact": [],
+      "stable_id_review": "results/papers.json"
+    }
+  },
+  {
+    "id": "O42",
+    "chrom": "chr19",
+    "strand": "-",
+    "blocks": [
+      [
+        39320788,
+        39320848
+      ]
+    ],
+    "gene": "LRFN1",
+    "gene_id": "ENSG00000128011.7",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000948095.2"
+    ],
+    "aa": "MARSEAAAAGPGPGPPRAG",
+    "naa": 19,
+    "cds": "ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGA",
+    "pccr_codons": 19,
+    "pccr_frac": 1.0,
+    "rank": 14712,
+    "psi": 25.0,
+    "upstream_pccr": 1,
+    "upstream_open": 1,
+    "has_upstream_stop": false,
+    "kozak": "ACCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": [],
+    "assembly": "GRCh38",
+    "blocks_format": "0-based, half-open, includes stop",
+    "regions_1based_inclusive": [
+      "chr19:39320789-39320848"
+    ],
+    "status": "sensitivity only, overlaps a coding transcript UTR exon",
+    "gate1": {
+      "strict_pass": false,
+      "live_ensembl_release": [
+        116
+      ],
+      "hits": [
+        {
+          "block": "19:39320789-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000248668",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320863
+        },
+        {
+          "block": "19:39320789-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000923094",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320966
+        },
+        {
+          "block": "19:39320789-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00000948095",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320746,
+          "end0": 39320851
+        },
+        {
+          "block": "19:39320789-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00001116154",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320966
+        },
+        {
+          "block": "19:39320789-39320848",
+          "source": "Ensembl",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "ENST00001136356",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320966
+        },
+        {
+          "block": "19:39320789-39320848",
+          "source": "RefSeq",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "XM_017027033.2",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320489,
+          "end0": 39320863
+        },
+        {
+          "block": "19:39320789-39320848",
+          "source": "RefSeq",
+          "kind": "UTR exon",
+          "gene": "LRFN1",
+          "id": "NM_020862.2",
+          "strand": "-",
+          "relative": "same",
+          "start0": 39320792,
+          "end0": 39320863
+        }
+      ],
+      "pseudogene_hits": [],
+      "receipts": [
+        "raw/overlap_19:39320789-39320848.json.gz",
+        "raw/dna_19:39320789-39320848.json.gz",
+        "raw/ref_19:39320789-39320848.json.gz",
+        "raw/ncbiRefSeqOther_19:39320789-39320848.json.gz",
+        "raw/wgEncodeGencodePseudoGeneV50_19:39320789-39320848.json.gz"
+      ]
+    },
+    "gate2": {
+      "dN_dS": 0.24825643920304077,
+      "multiz470way": {
+        "n": 187,
+        "variable_sites": 16,
+        "masked": 35,
+        "tree_length": 9.823053,
+        "omega": 0.24825643920304077,
+        "kappa": 5.855970428323488,
+        "scale": 0.512559294578526,
+        "logL": -650.2385611461784,
+        "logL_neutral": -669.1554201378515,
+        "LR": 37.833717983346105,
+        "p": 7.703867523976828e-10,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "bonferroni_p": 3.851933761988414e-08,
+      "sensitivity": {
+        "n": 157,
+        "variable_sites": 16,
+        "masked": 0,
+        "tree_length": 8.268843,
+        "omega": 0.243408066985635,
+        "kappa": 5.874438192989606,
+        "scale": 0.5158999360040959,
+        "logL": -582.2900385761398,
+        "logL_neutral": -598.8562832486328,
+        "LR": 33.1324893449862,
+        "p": 8.608816588756217e-09,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "ensembl_epo_extended": {
+        "n": 9,
+        "variable_sites": 6,
+        "masked": 0
+      },
+      "cactus447way": {
+        "n": 85,
+        "variable_sites": 14,
+        "masked": 11,
+        "tree_length": 7.0729370000000005,
+        "omega": 0.1483803460891482,
+        "kappa": 4.502684059827483,
+        "scale": 0.41578753671973023,
+        "logL": -360.0842275456018,
+        "logL_neutral": -379.28875548088865,
+        "LR": 38.40905587057375,
+        "p": 5.736558010204769e-10,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "species_file": "results/fits/O42.json",
+      "taxon_map": "results/taxa.json",
+      "alignments": "results/alignments.json"
+    },
+    "gate3": {
+      "interpretation": "No exact peptide characterization located in the screened sources. No guarantee of global novelty or translation.",
+      "literature": {
+        "ep_alias_O42": {
+          "hits": 6,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22SALM2%22+OR+%22LRFN1%22+OR+%22ENSG00000128011%22+OR+%22ENST00000948095%22%29+AND+%28%22microprotein%22+OR+%22micropeptide%22+OR+%22smORF%22+OR+%22uORF%22+OR+%22sORF%22+OR+%22altORF%22+OR+%22upstream+ORF%22+OR+%22small+ORF%22+OR+%22small+open+reading+frame%22+OR+%22noncanonical+translation%22+OR+%22peptide+encoded%22+OR+%22short+peptide%22+OR+%22small+peptide%22+OR+%22encoded+peptide%22+OR+%22miniprotein%22+OR+%22alternative+protein%22+OR+%22noncanonical+peptide%22+OR+%22cryptic+peptide%22+OR+%22nascent+peptide%22+OR+%22microproteins%22+OR+%22micropeptides%22+OR+%22uORFs%22+OR+%22upstream+open+reading+frames%22+OR+%22non-canonical+ORF%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:55:09.590640+00:00",
+          "path": "raw/ep_alias_O42.json.gz"
+        },
+        "ep_host_O42": {
+          "hits": 1,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22LRFN1%22+OR+%22ENSG00000128011%22+OR+%22ENST00000948095%22%29+AND+%28%22microprotein%22+OR+%22micropeptide%22+OR+%22sORF%22+OR+%22smORF%22+OR+%22uORF%22+OR+%22dORF%22+OR+%22small+open+reading+frame%22+OR+%22upstream+open+reading+frame%22+OR+%22downstream+open+reading+frame%22+OR+%22alternative+ORF%22+OR+%22small+ORF%22+OR+%22noncanonical+ORF%22+OR+%22microproteins%22+OR+%22micropeptides%22+OR+%22uORFs%22+OR+%22altORF%22+OR+%22miniprotein%22+OR+%22short+open+reading+frame%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:50:52.343742+00:00",
+          "path": "raw/ep_host_O42.json.gz"
+        },
+        "ep_peptide_O42": {
+          "hits": 0,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22MARSEAAAAGPGPGPPRAG%22+OR+%22ARSEAAAAGPGPGPPRAG%22+OR+%22MARSEAAAAG%22+OR+%22GPGPGPPRAG%22+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGA%22+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGG%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:57:02.008877+00:00",
+          "path": "raw/ep_peptide_O42.json.gz"
+        },
+        "ep_probe_O42": {
+          "hits": 1,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22ARSEAAAAGPGPGPPRAG%22+OR+%22MARSEAAAAGPG%22+OR+%22AAGPGPGPPRAG%22+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGA%22+OR+%2239320788%22+OR+%2239320789%22+OR+%2239320848%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:55:09.362228+00:00",
+          "path": "raw/ep_probe_O42.json.gz"
+        },
+        "ep_seq_O42": {
+          "hits": 0,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22MARSEAAAAGPGPGPPRAG%22&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:50:51.876264+00:00",
+          "path": "raw/ep_seq_O42.json.gz"
+        },
+        "ep_stable_O42": {
+          "hits": 2,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22ENSG00000128011%22+OR+%22ENST00000948095%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:57:02.337008+00:00",
+          "path": "raw/ep_stable_O42.json.gz"
+        },
+        "pm_alias_O42": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22SALM2%22%5BAll+Fields%5D+OR+%22LRFN1%22%5BAll+Fields%5D+OR+%22ENSG00000128011%22%5BAll+Fields%5D+OR+%22ENST00000948095%22%5BAll+Fields%5D%29+AND+%28%22microprotein%22%5BAll+Fields%5D+OR+%22micropeptide%22%5BAll+Fields%5D+OR+%22smORF%22%5BAll+Fields%5D+OR+%22uORF%22%5BAll+Fields%5D+OR+%22sORF%22%5BAll+Fields%5D+OR+%22altORF%22%5BAll+Fields%5D+OR+%22upstream+ORF%22%5BAll+Fields%5D+OR+%22small+ORF%22%5BAll+Fields%5D+OR+%22small+open+reading+frame%22%5BAll+Fields%5D+OR+%22noncanonical+translation%22%5BAll+Fields%5D+OR+%22peptide+encoded%22%5BAll+Fields%5D+OR+%22short+peptide%22%5BAll+Fields%5D+OR+%22small+peptide%22%5BAll+Fields%5D+OR+%22encoded+peptide%22%5BAll+Fields%5D+OR+%22miniprotein%22%5BAll+Fields%5D+OR+%22alternative+protein%22%5BAll+Fields%5D+OR+%22noncanonical+peptide%22%5BAll+Fields%5D+OR+%22cryptic+peptide%22%5BAll+Fields%5D+OR+%22nascent+peptide%22%5BAll+Fields%5D+OR+%22microproteins%22%5BAll+Fields%5D+OR+%22micropeptides%22%5BAll+Fields%5D+OR+%22uORFs%22%5BAll+Fields%5D+OR+%22upstream+open+reading+frames%22%5BAll+Fields%5D+OR+%22non-canonical+ORF%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:55:09.533758+00:00",
+          "path": "raw/pm_alias_O42.json.gz"
+        },
+        "pm_host_O42": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22LRFN1%22%5BAll+Fields%5D+OR+%22ENSG00000128011%22%5BAll+Fields%5D+OR+%22ENST00000948095%22%5BAll+Fields%5D%29+AND+%28%22microprotein%22%5BAll+Fields%5D+OR+%22micropeptide%22%5BAll+Fields%5D+OR+%22sORF%22%5BAll+Fields%5D+OR+%22smORF%22%5BAll+Fields%5D+OR+%22uORF%22%5BAll+Fields%5D+OR+%22dORF%22%5BAll+Fields%5D+OR+%22small+open+reading+frame%22%5BAll+Fields%5D+OR+%22upstream+open+reading+frame%22%5BAll+Fields%5D+OR+%22downstream+open+reading+frame%22%5BAll+Fields%5D+OR+%22alternative+ORF%22%5BAll+Fields%5D+OR+%22small+ORF%22%5BAll+Fields%5D+OR+%22noncanonical+ORF%22%5BAll+Fields%5D+OR+%22microproteins%22%5BAll+Fields%5D+OR+%22micropeptides%22%5BAll+Fields%5D+OR+%22uORFs%22%5BAll+Fields%5D+OR+%22altORF%22%5BAll+Fields%5D+OR+%22miniprotein%22%5BAll+Fields%5D+OR+%22short+open+reading+frame%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:50:53.653750+00:00",
+          "path": "raw/pm_host_O42.json.gz"
+        },
+        "pm_peptide_O42": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22MARSEAAAAGPGPGPPRAG%22%5BAll+Fields%5D+OR+%22ARSEAAAAGPGPGPPRAG%22%5BAll+Fields%5D+OR+%22MARSEAAAAG%22%5BAll+Fields%5D+OR+%22GPGPGPPRAG%22%5BAll+Fields%5D+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGA%22%5BAll+Fields%5D+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGG%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:57:02.139999+00:00",
+          "path": "raw/pm_peptide_O42.json.gz"
+        },
+        "pm_probe_O42": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22ARSEAAAAGPGPGPPRAG%22%5BAll+Fields%5D+OR+%22MARSEAAAAGPG%22%5BAll+Fields%5D+OR+%22AAGPGPGPPRAG%22%5BAll+Fields%5D+OR+%22ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGA%22%5BAll+Fields%5D+OR+%2239320788%22%5BAll+Fields%5D+OR+%2239320789%22%5BAll+Fields%5D+OR+%2239320848%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:55:09.078836+00:00",
+          "path": "raw/pm_probe_O42.json.gz"
+        },
+        "pm_seq_O42": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%22MARSEAAAAGPGPGPPRAG%22%5BAll+Fields%5D&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:50:53.322340+00:00",
+          "path": "raw/pm_seq_O42.json.gz"
+        },
+        "pm_stable_O42": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22ENSG00000128011%22%5BAll+Fields%5D+OR+%22ENST00000948095%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:57:02.523385+00:00",
+          "path": "raw/pm_stable_O42.json.gz"
+        }
+      },
+      "UniProt": {
+        "release": "2026_04",
+        "matches": [],
+        "source": "https://rest.uniprot.org/uniprotkb/stream?format=fasta&includeIsoform=true&query=organism_id%3A9606&compressed=true",
+        "counts": {
+          "tr": 306643,
+          "sp": 42560
+        },
+        "sha256": "87255095d407f79d3f4a7bb7ec7818607752863446943159ed4256c0edaf434b"
+      },
+      "openprot_exact": [],
+      "stable_id_review": "results/papers.json"
+    }
+  }
+]

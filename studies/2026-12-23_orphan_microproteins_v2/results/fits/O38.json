@@ -1,0 +1,16 @@
+{
+  "intact": {
+    "n": 2,
+    "variable_sites": 1,
+    "masked": 1
+  },
+  "species": [
+    "hg38",
+    "HLornAna3"
+  ],
+  "ungapped_sensitivity": {
+    "n": 1,
+    "variable_sites": 0,
+    "masked": 0
+  }
+}

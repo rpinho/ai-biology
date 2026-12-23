@@ -1,0 +1,7193 @@
+{
+  "O01": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon",
+      "other coding-gene exon"
+    ],
+    "hits": [
+      {
+        "block": "6:167996931-167996948",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000955753",
+        "strand": "+",
+        "relative": "same",
+        "start0": 167996914,
+        "end0": 167996948
+      },
+      {
+        "block": "6:167999232-167999320",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000643607",
+        "strand": "+",
+        "relative": "same",
+        "start0": 167999091,
+        "end0": 167999320
+      },
+      {
+        "block": "6:167999232-167999320",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000443060",
+        "strand": "+",
+        "relative": "same",
+        "start0": 167999091,
+        "end0": 167999320
+      },
+      {
+        "block": "6:167999232-167999320",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000955753",
+        "strand": "+",
+        "relative": "same",
+        "start0": 167999231,
+        "end0": 167999320
+      },
+      {
+        "block": "6:167999232-167999320",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00001140512",
+        "strand": "+",
+        "relative": "same",
+        "start0": 167999091,
+        "end0": 167999320
+      },
+      {
+        "block": "6:167999232-167999320",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "NM_005355.5",
+        "strand": "+",
+        "relative": "same",
+        "start0": 167999091,
+        "end0": 167999320
+      },
+      {
+        "block": "6:167999232-167999320",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "NM_030615.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 167999091,
+        "end0": 167999320
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000515361",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000643607",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000443060",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000652547",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "Ensembl",
+        "kind": "other coding-gene exon",
+        "gene": "KIF25",
+        "id": "ENST00000644536",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017872,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "Ensembl",
+        "kind": "other coding-gene exon",
+        "gene": "KIF25",
+        "id": "ENST00000645382",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017900,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00000955753",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "ENST00001140512",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "NM_005355.5",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "NM_030615.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "XM_047418749.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      },
+      {
+        "block": "6:168017973-168017988",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "KIF25",
+        "id": "XM_011535803.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 168017972,
+        "end0": 168018040
+      }
+    ],
+    "genes": [
+      {
+        "gene_id": "ENSG00000229921",
+        "description": "KIF25 antisense RNA 1 [Source:HGNC Symbol;Acc:HGNC:20953]",
+        "logic_name": "havana_homo_sapiens",
+        "end": 167997110,
+        "seq_region_name": "6",
+        "source": "havana",
+        "external_name": "KIF25-AS1",
+        "version": 8,
+        "start": 167970316,
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA",
+        "id": "ENSG00000229921",
+        "feature_type": "gene",
+        "canonical_transcript": "ENST00000732089.1"
+      },
+      {
+        "external_name": "KIF25",
+        "strand": 1,
+        "gene_id": "ENSG00000125337",
+        "assembly_name": "GRCh38",
+        "source": "ensembl_havana",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 168045109,
+        "description": "kinesin family member 25 [Source:HGNC Symbol;Acc:HGNC:6390]",
+        "feature_type": "gene",
+        "start": 167996241,
+        "version": 23,
+        "id": "ENSG00000125337",
+        "biotype": "protein_coding",
+        "canonical_transcript": "ENST00000643607.3",
+        "seq_region_name": "6"
+      }
+    ]
+  },
+  "O02": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "pseudogene"
+    ],
+    "hits": [
+      {
+        "block": "15:22523108-22523201",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "HERC2P2",
+        "id": "ENSG00000276550",
+        "strand": "+",
+        "relative": "same",
+        "start0": 22495569,
+        "end0": 22579813
+      },
+      {
+        "block": "15:22523108-22523201",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "HERC2P2",
+        "id": "ENST00000613386",
+        "strand": "+",
+        "relative": "same",
+        "start0": 22495569,
+        "end0": 22579813
+      },
+      {
+        "block": "15:22523347-22523519",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "HERC2P2",
+        "id": "ENSG00000276550",
+        "strand": "+",
+        "relative": "same",
+        "start0": 22495569,
+        "end0": 22579813
+      },
+      {
+        "block": "15:22523347-22523519",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "HERC2P2",
+        "id": "ENST00000613386",
+        "strand": "+",
+        "relative": "same",
+        "start0": 22495569,
+        "end0": 22579813
+      }
+    ],
+    "genes": [
+      {
+        "biotype": "transcribed_unprocessed_pseudogene",
+        "description": "HERC2 pseudogene 2 [Source:HGNC Symbol;Acc:HGNC:4870]",
+        "feature_type": "gene",
+        "seq_region_name": "15",
+        "end": 22579813,
+        "external_name": "HERC2P2",
+        "version": 6,
+        "gene_id": "ENSG00000276550",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "id": "ENSG00000276550",
+        "canonical_transcript": "ENST00000613386.4",
+        "logic_name": "havana_homo_sapiens",
+        "start": 22495570,
+        "source": "havana"
+      },
+      {
+        "biotype": "lncRNA",
+        "description": "novel transcript",
+        "feature_type": "gene",
+        "seq_region_name": "15",
+        "end": 22590832,
+        "version": 2,
+        "gene_id": "ENSG00000291003",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "id": "ENSG00000291003",
+        "canonical_transcript": "ENST00000619021.5",
+        "logic_name": "havana_homo_sapiens",
+        "start": 22494864,
+        "source": "havana"
+      }
+    ]
+  },
+  "O03": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "5:170911529-170911678",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "RANBP17",
+        "id": "ENST00001108846",
+        "strand": "+",
+        "relative": "same",
+        "start0": 170910968,
+        "end0": 170912947
+      },
+      {
+        "block": "5:170911529-170911678",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RANBP17",
+        "id": "ENST00001108847",
+        "strand": "+",
+        "relative": "same",
+        "start0": 170910968,
+        "end0": 170912973
+      },
+      {
+        "block": "5:170911529-170911678",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RANBP17",
+        "id": "ENST00001108848",
+        "strand": "+",
+        "relative": "same",
+        "start0": 170910968,
+        "end0": 170912711
+      }
+    ],
+    "genes": [
+      {
+        "seq_region_name": "5",
+        "version": 16,
+        "external_name": "RANBP17",
+        "end": 171300015,
+        "feature_type": "gene",
+        "biotype": "protein_coding",
+        "description": "RAN binding protein 17 [Source:HGNC Symbol;Acc:HGNC:14428]",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "canonical_transcript": "ENST00000523189.6",
+        "id": "ENSG00000204764",
+        "source": "ensembl_havana",
+        "start": 170861855,
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "gene_id": "ENSG00000204764"
+      }
+    ]
+  },
+  "O04": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS",
+      "CDS-bearing exon",
+      "UTR exon",
+      "other coding-gene exon"
+    ],
+    "hits": [
+      {
+        "block": "22:45328195-45328377",
+        "source": "Ensembl",
+        "kind": "other coding-gene exon",
+        "gene": "FAM118A",
+        "id": "ENST00000477714",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328241
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "FAM118A",
+        "id": "ENST00001116083",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328777
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM118A",
+        "id": "XM_047441436.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45328085,
+        "end0": 45328499
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS",
+        "gene": "FAM118A",
+        "id": "XM_047441436.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45328085,
+        "end0": 45328295
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM118A",
+        "id": "XM_047441435.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328499
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS",
+        "gene": "FAM118A",
+        "id": "XM_047441435.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328213
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM118A",
+        "id": "XM_047441434.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328499
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS",
+        "gene": "FAM118A",
+        "id": "XM_047441434.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328213
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM118A",
+        "id": "XM_047441431.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328499
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS",
+        "gene": "FAM118A",
+        "id": "XM_047441431.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328213
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM118A",
+        "id": "XM_024452255.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328227
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS",
+        "gene": "FAM118A",
+        "id": "XM_024452255.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45327841,
+        "end0": 45328213
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM118A",
+        "id": "XM_047441437.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45328208,
+        "end0": 45328391
+      },
+      {
+        "block": "22:45328195-45328377",
+        "source": "RefSeq",
+        "kind": "CDS",
+        "gene": "FAM118A",
+        "id": "XM_047441437.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45328358,
+        "end0": 45328391
+      }
+    ],
+    "genes": [
+      {
+        "description": "family with sequence similarity 118 member A [Source:HGNC Symbol;Acc:HGNC:1313]",
+        "gene_id": "ENSG00000100376",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "external_name": "FAM118A",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 45342828,
+        "source": "ensembl_havana",
+        "seq_region_name": "22",
+        "canonical_transcript": "ENST00000441876.7",
+        "feature_type": "gene",
+        "id": "ENSG00000100376",
+        "biotype": "protein_coding",
+        "version": 14,
+        "start": 45308968
+      }
+    ]
+  },
+  "O05": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "6:130019133-130019237",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858924",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130019055,
+        "end0": 130019237
+      },
+      {
+        "block": "6:130019133-130019237",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858930",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130019055,
+        "end0": 130019237
+      },
+      {
+        "block": "6:130019133-130019237",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "NM_001346551.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130019059,
+        "end0": 130019237
+      },
+      {
+        "block": "6:130019133-130019237",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_011536180.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130019059,
+        "end0": 130019237
+      },
+      {
+        "block": "6:130019133-130019237",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419400.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130019059,
+        "end0": 130019237
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000674039",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000361794",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000526087",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000533560",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000528385",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000526019",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000368136",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858923",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858924",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858925",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858926",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858927",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858928",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858929",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858930",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858931",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858932",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858933",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000858934",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130021423,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000966136",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00000966137",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "ENST00001133241",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "NM_001007102.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "NM_032438.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_006715576.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419410.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_011536184.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419407.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419401.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419408.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_011536181.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "NM_001346551.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_011536180.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419400.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_006715578.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419412.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419404.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "NM_001346550.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_011536179.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419405.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419409.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_005267161.5",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419403.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      },
+      {
+        "block": "6:130022227-130022235",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "L3MBTL3",
+        "id": "XM_047419402.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 130022226,
+        "end0": 130022305
+      }
+    ],
+    "genes": [
+      {
+        "description": "L3MBTL histone methyl-lysine binding protein 3 [Source:HGNC Symbol;Acc:HGNC:23035]",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 130141449,
+        "source": "ensembl_havana",
+        "strand": 1,
+        "gene_id": "ENSG00000198945",
+        "assembly_name": "GRCh38",
+        "external_name": "L3MBTL3",
+        "seq_region_name": "6",
+        "canonical_transcript": "ENST00000361794.7",
+        "id": "ENSG00000198945",
+        "biotype": "protein_coding",
+        "start": 130013699,
+        "version": 10,
+        "feature_type": "gene"
+      }
+    ]
+  },
+  "O06": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000851004",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000284073",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000674522",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000674964",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000902708",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000902709",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000902710",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000902711",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000902712",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000940605",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000990799",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000990800",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000990803",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256467,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000990804",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00000990805",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00001061563",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00001108114",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00001121025",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00001121026",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00001121027",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00001126625",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "ENST00001138328",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256446,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "NM_001322251.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "XM_017024148.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "XM_047435312.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "XM_047435311.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "NM_138962.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "XM_005257015.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "XM_047435314.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      },
+      {
+        "block": "17:57256460-57256564",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MSI2",
+        "id": "XM_047435313.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 57256522,
+        "end0": 57256804
+      }
+    ],
+    "genes": [
+      {
+        "description": "novel transcript, antisense to MSI2",
+        "gene_id": "ENSG00000286732",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "end": 57257050,
+        "seq_region_name": "17",
+        "source": "havana_tagene",
+        "version": 2,
+        "start": 57253236,
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA",
+        "canonical_transcript": "ENST00000836488.1",
+        "id": "ENSG00000286732",
+        "feature_type": "gene"
+      },
+      {
+        "feature_type": "gene",
+        "id": "ENSG00000153944",
+        "canonical_transcript": "ENST00000284073.7",
+        "biotype": "protein_coding",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "external_name": "MSI2",
+        "start": 57255851,
+        "version": 14,
+        "source": "ensembl_havana",
+        "seq_region_name": "17",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "gene_id": "ENSG00000153944",
+        "end": 57684689,
+        "description": "musashi RNA binding protein 2 [Source:HGNC Symbol;Acc:HGNC:18585]"
+      }
+    ]
+  },
+  "O07": {
+    "ucsc_translation_verified": true,
+    "strict_pass": true,
+    "cds_exon_pass": true,
+    "reasons": [],
+    "hits": [],
+    "genes": [
+      {
+        "source": "havana",
+        "external_name": "LINC00345",
+        "start": 52482804,
+        "version": 3,
+        "gene_id": "ENSG00000235660",
+        "logic_name": "havana_homo_sapiens",
+        "description": "long intergenic non-protein coding RNA 345 [Source:HGNC Symbol;Acc:HGNC:42503]",
+        "end": 52600613,
+        "seq_region_name": "13",
+        "feature_type": "gene",
+        "id": "ENSG00000235660",
+        "canonical_transcript": "ENST00000740150.1",
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA"
+      },
+      {
+        "feature_type": "gene",
+        "id": "ENSG00000291255",
+        "canonical_transcript": "ENST00000740286.1",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA",
+        "source": "havana",
+        "start": 52551768,
+        "version": 2,
+        "description": "novel transcript",
+        "gene_id": "ENSG00000291255",
+        "logic_name": "havana_homo_sapiens",
+        "end": 52622120,
+        "seq_region_name": "13"
+      },
+      {
+        "feature_type": "gene",
+        "id": "ENSG00000273784",
+        "canonical_transcript": "ENST00000614537.4",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA",
+        "source": "havana",
+        "version": 6,
+        "start": 52599609,
+        "gene_id": "ENSG00000273784",
+        "description": "novel transcript",
+        "logic_name": "havana_homo_sapiens",
+        "end": 52651268,
+        "seq_region_name": "13"
+      }
+    ]
+  },
+  "O08": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "pseudogene"
+    ],
+    "hits": [
+      {
+        "block": "13:52552175-52552179",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "TPTE2P3",
+        "id": "ENSG00000244471",
+        "strand": "+",
+        "relative": "opposite",
+        "start0": 52503319,
+        "end0": 52586906
+      },
+      {
+        "block": "13:52552175-52552179",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "TPTE2P3",
+        "id": "ENST00000441562",
+        "strand": "+",
+        "relative": "opposite",
+        "start0": 52503319,
+        "end0": 52586906
+      }
+    ],
+    "genes": [
+      {
+        "biotype": "transcribed_unprocessed_pseudogene",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "canonical_transcript": "ENST00000441562.2",
+        "id": "ENSG00000244471",
+        "feature_type": "gene",
+        "seq_region_name": "13",
+        "description": "TPTE2 pseudogene 3 [Source:HGNC Symbol;Acc:HGNC:27345]",
+        "gene_id": "ENSG00000244471",
+        "logic_name": "havana_homo_sapiens",
+        "end": 52586906,
+        "external_name": "TPTE2P3",
+        "version": 7,
+        "start": 52503320,
+        "source": "havana"
+      },
+      {
+        "source": "havana",
+        "external_name": "LINC00345",
+        "start": 52482804,
+        "version": 3,
+        "gene_id": "ENSG00000235660",
+        "logic_name": "havana_homo_sapiens",
+        "description": "long intergenic non-protein coding RNA 345 [Source:HGNC Symbol;Acc:HGNC:42503]",
+        "end": 52600613,
+        "seq_region_name": "13",
+        "feature_type": "gene",
+        "id": "ENSG00000235660",
+        "canonical_transcript": "ENST00000740150.1",
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA"
+      },
+      {
+        "feature_type": "gene",
+        "id": "ENSG00000291255",
+        "canonical_transcript": "ENST00000740286.1",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA",
+        "source": "havana",
+        "start": 52551768,
+        "version": 2,
+        "description": "novel transcript",
+        "gene_id": "ENSG00000291255",
+        "logic_name": "havana_homo_sapiens",
+        "end": 52622120,
+        "seq_region_name": "13"
+      },
+      {
+        "feature_type": "gene",
+        "id": "ENSG00000273784",
+        "canonical_transcript": "ENST00000614537.4",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA",
+        "source": "havana",
+        "version": 6,
+        "start": 52599609,
+        "gene_id": "ENSG00000273784",
+        "description": "novel transcript",
+        "logic_name": "havana_homo_sapiens",
+        "end": 52651268,
+        "seq_region_name": "13"
+      }
+    ]
+  },
+  "O09": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "17:653165-653203",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "VPS53",
+        "id": "ENST00000576019",
+        "strand": "-",
+        "relative": "same",
+        "start0": 651059,
+        "end0": 653410
+      },
+      {
+        "block": "17:653165-653203",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "VPS53",
+        "id": "ENST00000679961",
+        "strand": "-",
+        "relative": "same",
+        "start0": 652205,
+        "end0": 653410
+      },
+      {
+        "block": "17:653165-653203",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "VPS53",
+        "id": "ENST00000681120",
+        "strand": "-",
+        "relative": "same",
+        "start0": 652261,
+        "end0": 653410
+      },
+      {
+        "block": "17:653165-653203",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "VPS53",
+        "id": "XM_047436348.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 653107,
+        "end0": 653208
+      }
+    ],
+    "genes": [
+      {
+        "description": "VPS53 subunit of GARP complex [Source:HGNC Symbol;Acc:HGNC:25608]",
+        "id": "ENSG00000141252",
+        "external_name": "VPS53",
+        "canonical_transcript": "ENST00000437048.7",
+        "strand": -1,
+        "start": 508503,
+        "version": 22,
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana",
+        "gene_id": "ENSG00000141252",
+        "biotype": "protein_coding",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "17",
+        "feature_type": "gene",
+        "end": 721717
+      }
+    ]
+  },
+  "O10": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon",
+      "other coding-gene exon"
+    ],
+    "hits": [
+      {
+        "block": "2:135024733-135024741",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MAP3K19",
+        "id": "ENST00000662522",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135024625,
+        "end0": 135024741
+      },
+      {
+        "block": "2:135024733-135024741",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MAP3K19",
+        "id": "ENST00000392915",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135024625,
+        "end0": 135024741
+      },
+      {
+        "block": "2:135024733-135024741",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "MAP3K19",
+        "id": "ENST00001143349",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135024625,
+        "end0": 135024741
+      },
+      {
+        "block": "2:135024733-135024741",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MAP3K19",
+        "id": "NM_001400438.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135024625,
+        "end0": 135024741
+      },
+      {
+        "block": "2:135024733-135024741",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "MAP3K19",
+        "id": "NM_025052.5",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135024625,
+        "end0": 135024741
+      },
+      {
+        "block": "2:135030312-135030368",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "MAP3K19",
+        "id": "ENST00000392915",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135030311,
+        "end0": 135030500
+      },
+      {
+        "block": "2:135030312-135030368",
+        "source": "Ensembl",
+        "kind": "other coding-gene exon",
+        "gene": "MAP3K19",
+        "id": "ENST00000468155",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135030311,
+        "end0": 135030500
+      },
+      {
+        "block": "2:135030312-135030368",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "MAP3K19",
+        "id": "ENST00000656750",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135030311,
+        "end0": 135030486
+      },
+      {
+        "block": "2:135030312-135030368",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "MAP3K19",
+        "id": "ENST00000486077",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135030351,
+        "end0": 135030500
+      },
+      {
+        "block": "2:135030312-135030368",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "MAP3K19",
+        "id": "ENST00001143349",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135030311,
+        "end0": 135030500
+      },
+      {
+        "block": "2:135030312-135030368",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "MAP3K19",
+        "id": "NM_001400438.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135030311,
+        "end0": 135030500
+      },
+      {
+        "block": "2:135030312-135030368",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "MAP3K19",
+        "id": "NM_025052.5",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135030311,
+        "end0": 135030500
+      },
+      {
+        "block": "2:135030312-135030368",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "MAP3K19",
+        "id": "XM_017005004.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 135030311,
+        "end0": 135030500
+      }
+    ],
+    "genes": [
+      {
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "gene_id": "ENSG00000176601",
+        "source": "ensembl_havana",
+        "start": 134964485,
+        "canonical_transcript": "ENST00000392915.7",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "id": "ENSG00000176601",
+        "feature_type": "gene",
+        "description": "mitogen-activated protein kinase kinase kinase 19 [Source:HGNC Symbol;Acc:HGNC:26249]",
+        "biotype": "protein_coding",
+        "version": 15,
+        "end": 135047468,
+        "external_name": "MAP3K19",
+        "seq_region_name": "2"
+      }
+    ]
+  },
+  "O11": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000339872",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464160,
+        "end0": 30464791
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000399489",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897845",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897847",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463814,
+        "end0": 30464791
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897848",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464167,
+        "end0": 30464816
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897850",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463785,
+        "end0": 30464870
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897852",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464141,
+        "end0": 30464755
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897854",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464042,
+        "end0": 30464762
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897857",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464160,
+        "end0": 30464791
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000970318",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464160,
+        "end0": 30464791
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998939",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464160,
+        "end0": 30464791
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998940",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463814,
+        "end0": 30464791
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998941",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463785,
+        "end0": 30464870
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001073231",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00001103902",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464167,
+        "end0": 30464816
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "XM_047430285.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464167,
+        "end0": 30464890
+      },
+      {
+        "block": "13:30464604-30464876",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "XM_024449341.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30464167,
+        "end0": 30464890
+      }
+    ],
+    "genes": [
+      {
+        "canonical_transcript": "ENST00000819189.1",
+        "seq_region_name": "13",
+        "version": 3,
+        "start": 30445206,
+        "biotype": "lncRNA",
+        "id": "ENSG00000285840",
+        "feature_type": "gene",
+        "description": "novel transcript, antisense to HMGB1",
+        "source": "havana_tagene",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "end": 30482312,
+        "assembly_name": "GRCh38",
+        "gene_id": "ENSG00000285840",
+        "strand": 1
+      },
+      {
+        "description": "high mobility group box 1 [Source:HGNC Symbol;Acc:HGNC:4983]",
+        "source": "ensembl_havana",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 30618872,
+        "external_name": "HMGB1",
+        "gene_id": "ENSG00000189403",
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "canonical_transcript": "ENST00000341423.10",
+        "seq_region_name": "13",
+        "start": 30456704,
+        "version": 17,
+        "id": "ENSG00000189403",
+        "biotype": "protein_coding",
+        "feature_type": "gene"
+      }
+    ]
+  },
+  "O12": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000341423",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000405805",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000339872",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000399489",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000399494",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000326004",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000468384",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463310,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897840",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897841",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897842",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897843",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897844",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897845",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897846",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897847",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897848",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897849",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897850",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897851",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897852",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897853",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897854",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897855",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897856",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897857",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927781",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927782",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927783",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927784",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927785",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927786",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927787",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927788",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927789",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927790",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927791",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000927792",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000970317",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000970318",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998929",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998935",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998936",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998939",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998940",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998941",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001073181",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001073202",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001073213",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001073218",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001073225",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001073231",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001103898",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001103899",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463537,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001103900",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001103901",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463537,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001103902",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001131911",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "NM_001313892.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "XM_047430285.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "XM_024449341.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "NM_001370341.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "NM_001370339.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "NM_001363661.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "NM_002128.7",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "NM_001370340.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "NM_001313893.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30463683-30463694",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "XM_047430284.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30463694
+      },
+      {
+        "block": "13:30465073-30465153",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000399489",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30465073-30465153",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000399494",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30465072,
+        "end0": 30465242
+      },
+      {
+        "block": "13:30465073-30465153",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00000897845",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30465073-30465153",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998935",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30465072,
+        "end0": 30465242
+      },
+      {
+        "block": "13:30465073-30465153",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "ENST00000998936",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30465072,
+        "end0": 30465242
+      },
+      {
+        "block": "13:30465073-30465153",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HMGB1",
+        "id": "ENST00001073231",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30463530,
+        "end0": 30465241
+      },
+      {
+        "block": "13:30465073-30465153",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "HMGB1",
+        "id": "NM_001370341.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 30465072,
+        "end0": 30465240
+      }
+    ],
+    "genes": [
+      {
+        "biotype": "lncRNA",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "canonical_transcript": "ENST00000819189.1",
+        "id": "ENSG00000285840",
+        "feature_type": "gene",
+        "seq_region_name": "13",
+        "end": 30482312,
+        "gene_id": "ENSG00000285840",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "description": "novel transcript, antisense to HMGB1",
+        "version": 3,
+        "start": 30445206,
+        "source": "havana_tagene"
+      },
+      {
+        "seq_region_name": "13",
+        "gene_id": "ENSG00000189403",
+        "end": 30618872,
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "description": "high mobility group box 1 [Source:HGNC Symbol;Acc:HGNC:4983]",
+        "start": 30456704,
+        "external_name": "HMGB1",
+        "version": 17,
+        "source": "ensembl_havana",
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "strand": -1,
+        "canonical_transcript": "ENST00000341423.10",
+        "feature_type": "gene",
+        "id": "ENSG00000189403"
+      }
+    ]
+  },
+  "O13": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "16:3880124-3880174",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "ENST00000262367",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "ENST00000382070",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880734
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "ENST00001140266",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880734
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "NM_004380.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "XM_006720848.4",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "XM_017022944.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "XM_005255125.5",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "XM_005255124.5",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "XM_047433624.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "XM_047433625.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      },
+      {
+        "block": "16:3880124-3880174",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CREBBP",
+        "id": "XM_011522382.4",
+        "strand": "-",
+        "relative": "same",
+        "start0": 3879831,
+        "end0": 3880713
+      }
+    ],
+    "genes": [
+      {
+        "description": "CREB binding lysine acetyltransferase  [Source:HGNC Symbol;Acc:HGNC:2348]",
+        "gene_id": "ENSG00000005339",
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "external_name": "CREBBP",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 3880734,
+        "source": "ensembl_havana",
+        "seq_region_name": "16",
+        "canonical_transcript": "ENST00000262367.10",
+        "feature_type": "gene",
+        "biotype": "protein_coding",
+        "id": "ENSG00000005339",
+        "version": 16,
+        "start": 3725054
+      }
+    ]
+  },
+  "O14": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "11:5514595-5514714",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "UBQLNL",
+        "id": "ENST00000380184",
+        "strand": "-",
+        "relative": "same",
+        "start0": 5514392,
+        "end0": 5516699
+      },
+      {
+        "block": "11:5514595-5514714",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "UBQLNL",
+        "id": "ENST00000673910",
+        "strand": "-",
+        "relative": "same",
+        "start0": 5514392,
+        "end0": 5516412
+      },
+      {
+        "block": "11:5514595-5514714",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "UBQLNL",
+        "id": "NM_145053.5",
+        "strand": "-",
+        "relative": "same",
+        "start0": 5514392,
+        "end0": 5516699
+      }
+    ],
+    "genes": [
+      {
+        "id": "ENSG00000239920",
+        "feature_type": "gene",
+        "canonical_transcript": "ENST00000380259.7",
+        "strand": -1,
+        "biotype": "protein_coding",
+        "assembly_name": "GRCh38",
+        "source": "havana",
+        "version": 2,
+        "start": 5254392,
+        "description": "novel transcript",
+        "gene_id": "ENSG00000239920",
+        "logic_name": "havana_homo_sapiens",
+        "end": 5678434,
+        "seq_region_name": "11"
+      },
+      {
+        "seq_region_name": "11",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "gene_id": "ENSG00000175518",
+        "end": 5518431,
+        "description": "ubiquilin like [Source:HGNC Symbol;Acc:HGNC:28294]",
+        "start": 5514393,
+        "external_name": "UBQLNL",
+        "version": 8,
+        "source": "ensembl_havana",
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "strand": -1,
+        "id": "ENSG00000175518",
+        "feature_type": "gene",
+        "canonical_transcript": "ENST00000380184.2"
+      }
+    ]
+  },
+  "O15": {
+    "ucsc_translation_verified": true,
+    "strict_pass": true,
+    "cds_exon_pass": true,
+    "reasons": [],
+    "hits": [],
+    "genes": [
+      {
+        "source": "havana_tagene",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "strand": 1,
+        "canonical_transcript": "ENST00000849137.1",
+        "start": 84482421,
+        "version": 1,
+        "description": "novel transcript",
+        "id": "ENSG00000310336",
+        "end": 84491665,
+        "assembly_name": "GRCh38",
+        "seq_region_name": "15",
+        "feature_type": "gene",
+        "biotype": "lncRNA",
+        "gene_id": "ENSG00000310336"
+      },
+      {
+        "gene_id": "ENSG00000310306",
+        "biotype": "lncRNA",
+        "feature_type": "gene",
+        "seq_region_name": "15",
+        "assembly_name": "GRCh38",
+        "end": 84501275,
+        "id": "ENSG00000310306",
+        "description": "novel transcript",
+        "canonical_transcript": "ENST00000848932.1",
+        "strand": -1,
+        "start": 84484828,
+        "version": 1,
+        "logic_name": "havana_tagene_homo_sapiens",
+        "source": "havana_tagene"
+      },
+      {
+        "source": "havana",
+        "logic_name": "havana_homo_sapiens",
+        "canonical_transcript": "ENST00000849473.1",
+        "start": 84443425,
+        "strand": 1,
+        "version": 2,
+        "id": "ENSG00000259551",
+        "description": "novel transcript",
+        "end": 84510812,
+        "feature_type": "gene",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "15",
+        "biotype": "lncRNA",
+        "gene_id": "ENSG00000259551"
+      }
+    ]
+  },
+  "O16": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "4:576172-576222",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TMEM271",
+        "id": "ENST00000610212",
+        "strand": "-",
+        "relative": "same",
+        "start0": 573879,
+        "end0": 576295
+      },
+      {
+        "block": "4:576172-576222",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TMEM271",
+        "id": "NM_001362796.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 573879,
+        "end0": 576295
+      }
+    ],
+    "genes": [
+      {
+        "canonical_transcript": "ENST00000610212.3",
+        "id": "ENSG00000273238",
+        "feature_type": "gene",
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "source": "havana",
+        "external_name": "TMEM271",
+        "start": 573880,
+        "version": 3,
+        "gene_id": "ENSG00000273238",
+        "end": 576295,
+        "logic_name": "havana_homo_sapiens",
+        "description": "transmembrane protein 271 [Source:HGNC Symbol;Acc:HGNC:53639]",
+        "seq_region_name": "4"
+      }
+    ]
+  },
+  "O17": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "12:112410338-112410405",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00000550238",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410370
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00000551291",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410405
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00000895614",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410401
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00000955984",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410405
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00001096285",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410405
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00001096286",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410401
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "NM_001320142.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410405
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "XM_047429302.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410405
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "XM_047429304.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410405
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "XM_047429303.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410401
+      },
+      {
+        "block": "12:112410338-112410405",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "NM_001320141.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112410319,
+        "end0": 112410405
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00000551291",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411442
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00000895614",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411442
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00000955984",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411442
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00001096285",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411670
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "ENST00001096286",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411670
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "NM_001320142.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411442
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "XM_047429302.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411442
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "XM_047429304.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411442
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "XM_047429303.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411442
+      },
+      {
+        "block": "12:112411301-112411331",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "RPL6",
+        "id": "NM_001320141.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 112411300,
+        "end0": 112411442
+      }
+    ],
+    "genes": [
+      {
+        "source": "havana_tagene",
+        "version": 1,
+        "start": 112409711,
+        "description": "novel transcript, antisense to RPL6",
+        "gene_id": "ENSG00000305463",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "end": 112411705,
+        "seq_region_name": "12",
+        "canonical_transcript": "ENST00000811155.1",
+        "id": "ENSG00000305463",
+        "feature_type": "gene",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA"
+      },
+      {
+        "biotype": "protein_coding",
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "feature_type": "gene",
+        "id": "ENSG00000089009",
+        "canonical_transcript": "ENST00000202773.14",
+        "seq_region_name": "12",
+        "gene_id": "ENSG00000089009",
+        "description": "ribosomal protein L6 [Source:HGNC Symbol;Acc:HGNC:10362]",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 112418844,
+        "start": 112403955,
+        "external_name": "RPL6",
+        "version": 18,
+        "source": "ensembl_havana"
+      }
+    ]
+  },
+  "O18": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "3:53494773-53494835",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "ENST00000636627",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494591,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "ENST00000481478",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494591,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "ENST00000288139",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494610,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "ENST00000350061",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494610,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "ENST00000636938",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494591,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "XM_047448874.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494610,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "XM_005265448.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494610,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "NM_000720.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494610,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "NM_001128839.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494610,
+        "end0": 53495233
+      },
+      {
+        "block": "3:53494773-53494835",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "CACNA1D",
+        "id": "NM_001128840.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 53494610,
+        "end0": 53495233
+      }
+    ],
+    "genes": [
+      {
+        "canonical_transcript": "ENST00000350061.11",
+        "seq_region_name": "3",
+        "feature_type": "gene",
+        "version": 21,
+        "start": 53328963,
+        "id": "ENSG00000157388",
+        "biotype": "protein_coding",
+        "description": "calcium voltage-gated channel subunit alpha1 D [Source:HGNC Symbol;Acc:HGNC:1391]",
+        "external_name": "CACNA1D",
+        "gene_id": "ENSG00000157388",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "source": "ensembl_havana",
+        "end": 53813733,
+        "logic_name": "ensembl_havana_gene_homo_sapiens"
+      }
+    ]
+  },
+  "O19": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "pseudogene"
+    ],
+    "hits": [
+      {
+        "block": "3:120367959-120368085",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "BTNL12P",
+        "id": "ENSG00000293512",
+        "strand": "+",
+        "relative": "same",
+        "start0": 120349448,
+        "end0": 120423826
+      },
+      {
+        "block": "3:120405921-120406054",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "BTNL12P",
+        "id": "ENSG00000293512",
+        "strand": "+",
+        "relative": "same",
+        "start0": 120349448,
+        "end0": 120423826
+      }
+    ],
+    "genes": [
+      {
+        "canonical_transcript": "ENST00000494869.2",
+        "id": "ENSG00000293512",
+        "feature_type": "gene",
+        "assembly_name": "GRCh38",
+        "biotype": "lncRNA",
+        "strand": 1,
+        "external_name": "BTNL12P",
+        "start": 120349449,
+        "version": 2,
+        "source": "havana",
+        "seq_region_name": "3",
+        "gene_id": "ENSG00000293512",
+        "logic_name": "havana_homo_sapiens",
+        "end": 120423826,
+        "description": "butyrophilin like 12, pseudogene [Source:NCBI gene (formerly Entrezgene);Acc:100130701]"
+      },
+      {
+        "description": "novel transcript",
+        "id": "ENSG00000282950",
+        "canonical_transcript": "ENST00000732658.1",
+        "version": 2,
+        "strand": -1,
+        "start": 120357285,
+        "logic_name": "havana_homo_sapiens",
+        "source": "havana",
+        "gene_id": "ENSG00000282950",
+        "biotype": "lncRNA",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "3",
+        "feature_type": "gene",
+        "end": 120378645
+      },
+      {
+        "external_name": "FSTL1",
+        "start": 120392293,
+        "version": 15,
+        "source": "ensembl_havana",
+        "seq_region_name": "3",
+        "gene_id": "ENSG00000163430",
+        "end": 120596764,
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "description": "follistatin like 1 [Source:HGNC Symbol;Acc:HGNC:3972]",
+        "id": "ENSG00000163430",
+        "feature_type": "gene",
+        "canonical_transcript": "ENST00000295633.8",
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "strand": -1
+      }
+    ]
+  },
+  "O20": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "pseudogene"
+    ],
+    "hits": [
+      {
+        "block": "3:120367959-120368165",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "BTNL12P",
+        "id": "ENSG00000293512",
+        "strand": "+",
+        "relative": "same",
+        "start0": 120349448,
+        "end0": 120423826
+      }
+    ],
+    "genes": [
+      {
+        "source": "havana",
+        "start": 120349449,
+        "external_name": "BTNL12P",
+        "version": 2,
+        "end": 120423826,
+        "gene_id": "ENSG00000293512",
+        "logic_name": "havana_homo_sapiens",
+        "description": "butyrophilin like 12, pseudogene [Source:NCBI gene (formerly Entrezgene);Acc:100130701]",
+        "seq_region_name": "3",
+        "canonical_transcript": "ENST00000494869.2",
+        "id": "ENSG00000293512",
+        "feature_type": "gene",
+        "strand": 1,
+        "biotype": "lncRNA",
+        "assembly_name": "GRCh38"
+      },
+      {
+        "id": "ENSG00000282950",
+        "feature_type": "gene",
+        "canonical_transcript": "ENST00000732658.1",
+        "biotype": "lncRNA",
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "start": 120357285,
+        "version": 2,
+        "source": "havana",
+        "seq_region_name": "3",
+        "description": "novel transcript",
+        "gene_id": "ENSG00000282950",
+        "logic_name": "havana_homo_sapiens",
+        "end": 120378645
+      }
+    ]
+  },
+  "O21": {
+    "ucsc_translation_verified": true,
+    "strict_pass": true,
+    "cds_exon_pass": true,
+    "reasons": [],
+    "hits": [],
+    "genes": [
+      {
+        "description": "long intergenic non-protein coding RNA 2175 [Source:HGNC Symbol;Acc:HGNC:27550]",
+        "logic_name": "havana_homo_sapiens",
+        "end": 25088618,
+        "source": "havana",
+        "assembly_name": "GRCh38",
+        "gene_id": "ENSG00000262155",
+        "strand": 1,
+        "external_name": "LINC02175",
+        "seq_region_name": "16",
+        "canonical_transcript": "ENST00000668238.1",
+        "id": "ENSG00000262155",
+        "biotype": "lncRNA",
+        "version": 3,
+        "start": 25066891,
+        "feature_type": "gene"
+      },
+      {
+        "seq_region_name": "16",
+        "canonical_transcript": "ENST00000563962.6",
+        "feature_type": "gene",
+        "biotype": "lncRNA",
+        "id": "ENSG00000260448",
+        "start": 25085168,
+        "version": 8,
+        "description": "LCMT1 antisense RNA 1 [Source:HGNC Symbol;Acc:HGNC:51177]",
+        "gene_id": "ENSG00000260448",
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "external_name": "LCMT1-AS1",
+        "end": 25111584,
+        "logic_name": "havana_homo_sapiens",
+        "source": "havana"
+      }
+    ]
+  },
+  "O22": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "8:118111825-118111890",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "EXT1",
+        "id": "ENST00000378204",
+        "strand": "-",
+        "relative": "same",
+        "start0": 118110084,
+        "end0": 118111826
+      },
+      {
+        "block": "8:118111825-118111890",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "EXT1",
+        "id": "ENST00001134727",
+        "strand": "-",
+        "relative": "same",
+        "start0": 118110084,
+        "end0": 118111899
+      },
+      {
+        "block": "8:118111825-118111890",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "EXT1",
+        "id": "NM_000127.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 118110084,
+        "end0": 118111826
+      }
+    ],
+    "genes": [
+      {
+        "feature_type": "gene",
+        "id": "ENSG00000182197",
+        "canonical_transcript": "ENST00000378204.7",
+        "biotype": "protein_coding",
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "start": 117794490,
+        "external_name": "EXT1",
+        "version": 14,
+        "source": "ensembl_havana",
+        "seq_region_name": "8",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "gene_id": "ENSG00000182197",
+        "end": 118111899,
+        "description": "exostosin glycosyltransferase 1 [Source:HGNC Symbol;Acc:HGNC:3512]"
+      }
+    ]
+  },
+  "O23": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "9:134054606-134054714",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00000884001",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134054553,
+        "end0": 134054714
+      },
+      {
+        "block": "9:134054606-134054714",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "BRD3",
+        "id": "ENST00001112766",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134053264,
+        "end0": 134055816
+      },
+      {
+        "block": "9:134054606-134054714",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "XM_047423904.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134054553,
+        "end0": 134057229
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00000303407",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068026
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00000883997",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00000884001",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00000884002",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00000933195",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00000933196",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00000933197",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001002794",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068056
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001002795",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134067999
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001002797",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068021
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001061545",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068055
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001061546",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001061547",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001061548",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068015
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001061549",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001061550",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134067998
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "ENST00001133242",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068123
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "NM_007371.4",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068026
+      },
+      {
+        "block": "9:134067945-134068054",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "BRD3",
+        "id": "XM_017015165.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 134067944,
+        "end0": 134068026
+      }
+    ],
+    "genes": [
+      {
+        "canonical_transcript": "ENST00000412181.1",
+        "seq_region_name": "9",
+        "feature_type": "gene",
+        "start": 134054290,
+        "version": 1,
+        "id": "ENSG00000235138",
+        "biotype": "lncRNA",
+        "description": "novel transcript, antisense to BRD3",
+        "gene_id": "ENSG00000235138",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "source": "havana",
+        "logic_name": "havana_homo_sapiens",
+        "end": 134058805
+      },
+      {
+        "gene_id": "ENSG00000169925",
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "start": 134030305,
+        "source": "ensembl_havana",
+        "id": "ENSG00000169925",
+        "canonical_transcript": "ENST00000303407.12",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "description": "bromodomain containing 3 [Source:HGNC Symbol;Acc:HGNC:1104]",
+        "biotype": "protein_coding",
+        "feature_type": "gene",
+        "external_name": "BRD3",
+        "end": 134068560,
+        "version": 19,
+        "seq_region_name": "9"
+      }
+    ]
+  },
+  "O24": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "19:44088578-44088700",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "ENST00000421176",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "ENST00000851662",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "ENST00000851663",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "ENST00000929281",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "ENST00000929282",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "ENST00000929283",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "ENST00000929284",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "ENST00001140044",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "NM_001037813.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "XM_011526908.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "XM_011526907.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      },
+      {
+        "block": "19:44088578-44088700",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF284",
+        "id": "XM_024451486.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 44085713,
+        "end0": 44089613
+      }
+    ],
+    "genes": [
+      {
+        "biotype": "protein_coding",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "feature_type": "gene",
+        "id": "ENSG00000186026",
+        "canonical_transcript": "ENST00000421176.4",
+        "seq_region_name": "19",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "gene_id": "ENSG00000186026",
+        "description": "zinc finger protein 284 [Source:HGNC Symbol;Acc:HGNC:13078]",
+        "end": 44089613,
+        "external_name": "ZNF284",
+        "version": 9,
+        "start": 44072138,
+        "source": "ensembl_havana"
+      }
+    ]
+  },
+  "O25": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "8:64580541-64580723",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "BHLHE22",
+        "id": "ENST00000321870",
+        "strand": "+",
+        "relative": "same",
+        "start0": 64580364,
+        "end0": 64583627
+      },
+      {
+        "block": "8:64580541-64580723",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "BHLHE22",
+        "id": "NM_152414.5",
+        "strand": "+",
+        "relative": "same",
+        "start0": 64580364,
+        "end0": 64583627
+      }
+    ],
+    "genes": [
+      {
+        "gene_id": "ENSG00000180828",
+        "biotype": "protein_coding",
+        "feature_type": "gene",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "8",
+        "end": 64583627,
+        "id": "ENSG00000180828",
+        "description": "basic helix-loop-helix family member e22 [Source:HGNC Symbol;Acc:HGNC:11963]",
+        "strand": 1,
+        "canonical_transcript": "ENST00000321870.3",
+        "start": 64580365,
+        "version": 3,
+        "external_name": "BHLHE22",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana"
+      },
+      {
+        "biotype": "lncRNA",
+        "gene_id": "ENSG00000254102",
+        "feature_type": "gene",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "8",
+        "end": 64582108,
+        "id": "ENSG00000254102",
+        "description": "BHLHE22 antisense RNA 1 [Source:HGNC Symbol;Acc:HGNC:56147]",
+        "strand": -1,
+        "canonical_transcript": "ENST00000517909.1",
+        "start": 64574306,
+        "version": 3,
+        "external_name": "BHLHE22-AS1",
+        "logic_name": "havana_homo_sapiens",
+        "source": "havana"
+      }
+    ]
+  },
+  "O26": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "16:73058893-73059111",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "ZFHX3",
+        "id": "ENST00000397992",
+        "strand": "-",
+        "relative": "same",
+        "start0": 73058529,
+        "end0": 73059698
+      },
+      {
+        "block": "16:73058893-73059111",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "ZFHX3",
+        "id": "ENST00000641206",
+        "strand": "-",
+        "relative": "same",
+        "start0": 73058529,
+        "end0": 73059012
+      },
+      {
+        "block": "16:73058893-73059111",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "ZFHX3",
+        "id": "ENST00000558842",
+        "strand": "-",
+        "relative": "same",
+        "start0": 73058880,
+        "end0": 73059012
+      },
+      {
+        "block": "16:73058893-73059111",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "ZFHX3",
+        "id": "NM_001164766.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 73058529,
+        "end0": 73059021
+      }
+    ],
+    "genes": [
+      {
+        "seq_region_name": "16",
+        "end": 73891871,
+        "gene_id": "ENSG00000140836",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "description": "zinc finger homeobox 3 [Source:HGNC Symbol;Acc:HGNC:777]",
+        "start": 72782885,
+        "external_name": "ZFHX3",
+        "version": 18,
+        "source": "ensembl_havana",
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "strand": -1,
+        "canonical_transcript": "ENST00000268489.10",
+        "feature_type": "gene",
+        "id": "ENSG00000140836"
+      }
+    ]
+  },
+  "O27": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "4:56909319-56909471",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "REST",
+        "id": "ENST00000675105",
+        "strand": "+",
+        "relative": "same",
+        "start0": 56909189,
+        "end0": 56909587
+      },
+      {
+        "block": "4:56909319-56909471",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "REST",
+        "id": "ENST00000675341",
+        "strand": "+",
+        "relative": "same",
+        "start0": 56909189,
+        "end0": 56909587
+      },
+      {
+        "block": "4:56909319-56909471",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "REST",
+        "id": "ENST00000931530",
+        "strand": "+",
+        "relative": "same",
+        "start0": 56908460,
+        "end0": 56911536
+      },
+      {
+        "block": "4:56909319-56909471",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "REST",
+        "id": "NM_001363453.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 56908909,
+        "end0": 56909587
+      }
+    ],
+    "genes": [
+      {
+        "external_name": "REST",
+        "strand": 1,
+        "canonical_transcript": "ENST00000309042.12",
+        "start": 56907853,
+        "version": 21,
+        "description": "RE1 silencing transcription factor [Source:HGNC Symbol;Acc:HGNC:9966]",
+        "id": "ENSG00000084093",
+        "source": "ensembl_havana",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000084093",
+        "end": 56967011,
+        "seq_region_name": "4",
+        "assembly_name": "GRCh38",
+        "feature_type": "gene"
+      }
+    ]
+  },
+  "O28": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "3:42654571-42654672",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZBTB47",
+        "id": "ENST00000680014",
+        "strand": "+",
+        "relative": "same",
+        "start0": 42654470,
+        "end0": 42654695
+      },
+      {
+        "block": "3:42654571-42654672",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "ZBTB47",
+        "id": "ENST00000889822",
+        "strand": "+",
+        "relative": "same",
+        "start0": 42654479,
+        "end0": 42654695
+      },
+      {
+        "block": "3:42654571-42654672",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "ZBTB47",
+        "id": "ENST00000889823",
+        "strand": "+",
+        "relative": "same",
+        "start0": 42654557,
+        "end0": 42654695
+      },
+      {
+        "block": "3:42654571-42654672",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ZBTB47",
+        "id": "NM_001410746.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 42654504,
+        "end0": 42654695
+      }
+    ],
+    "genes": [
+      {
+        "feature_type": "gene",
+        "id": "ENSG00000114853",
+        "canonical_transcript": "ENST00000232974.11",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "source": "ensembl_havana",
+        "version": 16,
+        "external_name": "ZBTB47",
+        "start": 42652900,
+        "description": "zinc finger and BTB domain containing 47 [Source:HGNC Symbol;Acc:HGNC:26955]",
+        "gene_id": "ENSG00000114853",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 42667580,
+        "seq_region_name": "3"
+      }
+    ]
+  },
+  "O29": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "10:133088817-133088849",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ADGRA1",
+        "id": "ENST00000392607",
+        "strand": "+",
+        "relative": "same",
+        "start0": 133088707,
+        "end0": 133088912
+      },
+      {
+        "block": "10:133088817-133088849",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ADGRA1",
+        "id": "ENST00000864054",
+        "strand": "+",
+        "relative": "same",
+        "start0": 133088190,
+        "end0": 133088912
+      },
+      {
+        "block": "10:133088817-133088849",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ADGRA1",
+        "id": "ENST00001123129",
+        "strand": "+",
+        "relative": "same",
+        "start0": 133088707,
+        "end0": 133088912
+      },
+      {
+        "block": "10:133088817-133088849",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ADGRA1",
+        "id": "ENST00001141384",
+        "strand": "+",
+        "relative": "same",
+        "start0": 133088707,
+        "end0": 133088912
+      },
+      {
+        "block": "10:133088817-133088849",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ADGRA1",
+        "id": "NM_001083909.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 133088707,
+        "end0": 133088912
+      },
+      {
+        "block": "10:133088817-133088849",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ADGRA1",
+        "id": "XM_017016779.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 133088707,
+        "end0": 133088912
+      }
+    ],
+    "genes": [
+      {
+        "feature_type": "gene",
+        "biotype": "protein_coding",
+        "description": "adhesion G protein-coupled receptor A1 [Source:HGNC Symbol;Acc:HGNC:13838]",
+        "version": 18,
+        "external_name": "ADGRA1",
+        "end": 133131675,
+        "seq_region_name": "10",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "gene_id": "ENSG00000197177",
+        "source": "ensembl_havana",
+        "start": 133087814,
+        "id": "ENSG00000197177",
+        "canonical_transcript": "ENST00000392607.8",
+        "logic_name": "ensembl_havana_gene_homo_sapiens"
+      }
+    ]
+  },
+  "O30": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "12:78863851-78864096",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "SYT1",
+        "id": "ENST00000393240",
+        "strand": "+",
+        "relative": "same",
+        "start0": 78863992,
+        "end0": 78864335
+      },
+      {
+        "block": "12:78863851-78864096",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "SYT1",
+        "id": "ENST00000918196",
+        "strand": "+",
+        "relative": "same",
+        "start0": 78863649,
+        "end0": 78864114
+      },
+      {
+        "block": "12:78863851-78864096",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "SYT1",
+        "id": "NM_001135805.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 78863981,
+        "end0": 78864335
+      }
+    ],
+    "genes": [
+      {
+        "start": 78858928,
+        "version": 2,
+        "biotype": "lncRNA",
+        "id": "ENSG00000257191",
+        "feature_type": "gene",
+        "canonical_transcript": "ENST00000795597.1",
+        "seq_region_name": "12",
+        "source": "havana",
+        "end": 79045651,
+        "logic_name": "havana_homo_sapiens",
+        "assembly_name": "GRCh38",
+        "gene_id": "ENSG00000257191",
+        "strand": -1,
+        "description": "novel transcript, antisense to SYT1"
+      },
+      {
+        "description": "synaptotagmin 1 [Source:HGNC Symbol;Acc:HGNC:11509]",
+        "assembly_name": "GRCh38",
+        "gene_id": "ENSG00000067715",
+        "strand": 1,
+        "external_name": "SYT1",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 79452009,
+        "source": "ensembl_havana",
+        "seq_region_name": "12",
+        "canonical_transcript": "ENST00000261205.9",
+        "feature_type": "gene",
+        "biotype": "protein_coding",
+        "id": "ENSG00000067715",
+        "version": 17,
+        "start": 78863650
+      }
+    ]
+  },
+  "O31": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "2:219060863-219060979",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "IHH",
+        "id": "ENST00000295731",
+        "strand": "-",
+        "relative": "same",
+        "start0": 219060152,
+        "end0": 219060921
+      },
+      {
+        "block": "2:219060863-219060979",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "IHH",
+        "id": "ENST00001116127",
+        "strand": "-",
+        "relative": "same",
+        "start0": 219060152,
+        "end0": 219061064
+      },
+      {
+        "block": "2:219060863-219060979",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "IHH",
+        "id": "ENST00001144799",
+        "strand": "-",
+        "relative": "same",
+        "start0": 219060152,
+        "end0": 219061064
+      },
+      {
+        "block": "2:219060863-219060979",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "IHH",
+        "id": "NM_002181.4",
+        "strand": "-",
+        "relative": "same",
+        "start0": 219060152,
+        "end0": 219060921
+      }
+    ],
+    "genes": [
+      {
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "gene_id": "ENSG00000163501",
+        "id": "ENSG00000163501",
+        "canonical_transcript": "ENST00000295731.7",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana",
+        "start": 219054424,
+        "feature_type": "gene",
+        "biotype": "protein_coding",
+        "description": "Indian hedgehog signaling molecule [Source:HGNC Symbol;Acc:HGNC:5956]",
+        "seq_region_name": "2",
+        "version": 8,
+        "end": 219061064,
+        "external_name": "IHH"
+      }
+    ]
+  },
+  "O32": {
+    "ucsc_translation_verified": true,
+    "strict_pass": true,
+    "cds_exon_pass": true,
+    "reasons": [],
+    "hits": [],
+    "genes": [
+      {
+        "biotype": "lncRNA",
+        "gene_id": "ENSG00000251867",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "8",
+        "feature_type": "gene",
+        "end": 80486699,
+        "description": "novel transcript, antisense to ZBTB10",
+        "id": "ENSG00000251867",
+        "strand": -1,
+        "canonical_transcript": "ENST00000605948.2",
+        "version": 4,
+        "start": 80484561,
+        "logic_name": "havana_homo_sapiens",
+        "source": "havana"
+      }
+    ]
+  },
+  "O33": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "18:75211596-75211850",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TSHZ1",
+        "id": "ENST00000580243",
+        "strand": "+",
+        "relative": "same",
+        "start0": 75210796,
+        "end0": 75211916
+      },
+      {
+        "block": "18:75211596-75211850",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TSHZ1",
+        "id": "ENST00001132575",
+        "strand": "+",
+        "relative": "same",
+        "start0": 75210775,
+        "end0": 75211916
+      },
+      {
+        "block": "18:75211596-75211850",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TSHZ1",
+        "id": "NM_001308210.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 75210796,
+        "end0": 75211916
+      }
+    ],
+    "genes": [
+      {
+        "source": "ensembl_havana",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "canonical_transcript": "ENST00000580243.3",
+        "start": 75210755,
+        "strand": 1,
+        "version": 12,
+        "external_name": "TSHZ1",
+        "id": "ENSG00000179981",
+        "description": "teashirt zinc finger homeobox 1 [Source:HGNC Symbol;Acc:HGNC:10669]",
+        "end": 75290129,
+        "feature_type": "gene",
+        "seq_region_name": "18",
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000179981"
+      }
+    ]
+  },
+  "O34": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "18:78980145-78980270",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "SALL3",
+        "id": "ENST00000537592",
+        "strand": "+",
+        "relative": "same",
+        "start0": 78979817,
+        "end0": 78980356
+      },
+      {
+        "block": "18:78980145-78980270",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "SALL3",
+        "id": "ENST00000925065",
+        "strand": "+",
+        "relative": "same",
+        "start0": 78979418,
+        "end0": 78980356
+      },
+      {
+        "block": "18:78980145-78980270",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "SALL3",
+        "id": "ENST00001131967",
+        "strand": "+",
+        "relative": "same",
+        "start0": 78979418,
+        "end0": 78980356
+      },
+      {
+        "block": "18:78980145-78980270",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "SALL3",
+        "id": "NM_171999.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 78979817,
+        "end0": 78980356
+      }
+    ],
+    "genes": [
+      {
+        "seq_region_name": "18",
+        "canonical_transcript": "ENST00000537592.7",
+        "feature_type": "gene",
+        "id": "ENSG00000256463",
+        "biotype": "protein_coding",
+        "start": 78979419,
+        "version": 12,
+        "description": "spalt like transcription factor 3 [Source:HGNC Symbol;Acc:HGNC:10527]",
+        "gene_id": "ENSG00000256463",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "external_name": "SALL3",
+        "end": 79002677,
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana"
+      }
+    ]
+  },
+  "O35": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00000606738",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00000878671",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00000878672",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00000878673",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00000878674",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00001020092",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00001114091",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00001114092",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00001114093",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "ENST00001145283",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997391
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_006710640.5",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_017001260.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "NM_001194986.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_017001261.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_017001262.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_024446933.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_024446935.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_011541443.4",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_011541445.4",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      },
+      {
+        "block": "1:47997307-47997354",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "TRABD2B",
+        "id": "XM_011541444.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 47996687,
+        "end0": 47997385
+      }
+    ],
+    "genes": [
+      {
+        "gene_id": "ENSG00000296755",
+        "biotype": "lncRNA",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "1",
+        "feature_type": "gene",
+        "end": 48011811,
+        "description": "novel transcript, antisense to TRABD2B",
+        "id": "ENSG00000296755",
+        "strand": 1,
+        "canonical_transcript": "ENST00000741621.1",
+        "version": 1,
+        "start": 47996114,
+        "logic_name": "havana_tagene_homo_sapiens",
+        "source": "havana_tagene"
+      },
+      {
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000269113",
+        "end": 47997391,
+        "feature_type": "gene",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "1",
+        "start": 47760528,
+        "canonical_transcript": "ENST00000606738.3",
+        "strand": -1,
+        "version": 6,
+        "external_name": "TRABD2B",
+        "id": "ENSG00000269113",
+        "description": "TraB domain containing 2B [Source:HGNC Symbol;Acc:HGNC:44200]",
+        "source": "ensembl_havana",
+        "logic_name": "ensembl_havana_gene_homo_sapiens"
+      }
+    ]
+  },
+  "O36": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "1:166166503-166166736",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM78B",
+        "id": "ENST00000354422",
+        "strand": "-",
+        "relative": "same",
+        "start0": 166165985,
+        "end0": 166167001
+      },
+      {
+        "block": "1:166166503-166166736",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM78B",
+        "id": "ENST00000338353",
+        "strand": "-",
+        "relative": "same",
+        "start0": 166165985,
+        "end0": 166166740
+      },
+      {
+        "block": "1:166166503-166166736",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM78B",
+        "id": "ENST00001145814",
+        "strand": "-",
+        "relative": "same",
+        "start0": 166165985,
+        "end0": 166167006
+      },
+      {
+        "block": "1:166166503-166166736",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM78B",
+        "id": "NM_001320302.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 166165985,
+        "end0": 166167001
+      },
+      {
+        "block": "1:166166503-166166736",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "FAM78B",
+        "id": "NM_001017961.5",
+        "strand": "-",
+        "relative": "same",
+        "start0": 166165985,
+        "end0": 166167001
+      }
+    ],
+    "genes": [
+      {
+        "canonical_transcript": "ENST00000653824.3",
+        "id": "ENSG00000229588",
+        "logic_name": "havana_homo_sapiens",
+        "start": 166165835,
+        "source": "havana",
+        "gene_id": "ENSG00000229588",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "seq_region_name": "1",
+        "end": 166340902,
+        "version": 4,
+        "description": "novel transcript",
+        "biotype": "lncRNA",
+        "feature_type": "gene"
+      },
+      {
+        "gene_id": "ENSG00000188859",
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "start": 166057426,
+        "source": "ensembl_havana",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "canonical_transcript": "ENST00000354422.4",
+        "id": "ENSG00000188859",
+        "description": "family with sequence similarity 78 member B [Source:HGNC Symbol;Acc:HGNC:13495]",
+        "biotype": "protein_coding",
+        "feature_type": "gene",
+        "external_name": "FAM78B",
+        "end": 166167006,
+        "version": 8,
+        "seq_region_name": "1"
+      }
+    ]
+  },
+  "O37": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "3:156291387-156291470",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "KCNAB1",
+        "id": "ENST00000302490",
+        "strand": "+",
+        "relative": "same",
+        "start0": 156291036,
+        "end0": 156292128
+      },
+      {
+        "block": "3:156291387-156291470",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "KCNAB1",
+        "id": "NM_172159.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 156290986,
+        "end0": 156292128
+      },
+      {
+        "block": "3:156291387-156291470",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "KCNAB1",
+        "id": "NM_001308222.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 156291036,
+        "end0": 156292128
+      }
+    ],
+    "genes": [
+      {
+        "canonical_transcript": "ENST00000661961.1",
+        "strand": 1,
+        "version": 1,
+        "start": 156143570,
+        "id": "ENSG00000287916",
+        "description": "novel transcript, antisense to SSR3",
+        "source": "havana_tagene",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "gene_id": "ENSG00000287916",
+        "biotype": "lncRNA",
+        "end": 156540627,
+        "feature_type": "gene",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "3"
+      },
+      {
+        "id": "ENSG00000169282",
+        "description": "potassium voltage-gated channel subfamily A regulatory beta subunit 1 [Source:HGNC Symbol;Acc:HGNC:6228]",
+        "strand": 1,
+        "canonical_transcript": "ENST00000490337.6",
+        "start": 156037701,
+        "version": 20,
+        "external_name": "KCNAB1",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana",
+        "biotype": "protein_coding",
+        "gene_id": "ENSG00000169282",
+        "feature_type": "gene",
+        "seq_region_name": "3",
+        "assembly_name": "GRCh38",
+        "end": 156538757
+      }
+    ]
+  },
+  "O38": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00000851072",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45728909,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "ARID2",
+        "id": "ENST00000700074",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45729705,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00000422737",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45728909,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00000334344",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45729705,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00000859902",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45728909,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00000859903",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45728909,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00000956309",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45728909,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00001012472",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45728909,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00001111746",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45728909,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "ENST00001129925",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45728909,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "XM_047428489.1",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45729705,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "NM_001347839.2",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45729705,
+        "end0": 45729928
+      },
+      {
+        "block": "12:45729714-45729794",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ARID2",
+        "id": "NM_152641.4",
+        "strand": "+",
+        "relative": "same",
+        "start0": 45729705,
+        "end0": 45729928
+      }
+    ],
+    "genes": [
+      {
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "canonical_transcript": "ENST00000334344.11",
+        "feature_type": "gene",
+        "id": "ENSG00000189079",
+        "gene_id": "ENSG00000189079",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 45908040,
+        "description": "AT-rich interaction domain 2 [Source:HGNC Symbol;Acc:HGNC:18037]",
+        "seq_region_name": "12",
+        "source": "ensembl_havana",
+        "external_name": "ARID2",
+        "version": 20,
+        "start": 45728910
+      }
+    ]
+  },
+  "O39": {
+    "ucsc_translation_verified": true,
+    "strict_pass": true,
+    "cds_exon_pass": true,
+    "reasons": [],
+    "hits": [],
+    "genes": [
+      {
+        "logic_name": "havana_homo_sapiens",
+        "source": "havana",
+        "id": "ENSG00000261731",
+        "description": "novel transcript, antisense to ZNF720",
+        "canonical_transcript": "ENST00000569175.2",
+        "version": 2,
+        "strand": -1,
+        "start": 31709113,
+        "feature_type": "gene",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "16",
+        "end": 31711984,
+        "biotype": "lncRNA",
+        "gene_id": "ENSG00000261731"
+      },
+      {
+        "end": 31711986,
+        "feature_type": "gene",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "16",
+        "gene_id": "ENSG00000290927",
+        "biotype": "lncRNA",
+        "source": "havana",
+        "logic_name": "havana_homo_sapiens",
+        "canonical_transcript": "ENST00000686087.2",
+        "strand": 1,
+        "version": 2,
+        "start": 31700536,
+        "id": "ENSG00000290927",
+        "description": "novel transcript"
+      }
+    ]
+  },
+  "O40": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "pseudogene"
+    ],
+    "hits": [
+      {
+        "block": "9:40577843-40577881",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "BMS1P14",
+        "id": "ENSG00000289843",
+        "strand": "-",
+        "relative": "same",
+        "start0": 40348466,
+        "end0": 40584307
+      },
+      {
+        "block": "9:40578184-40578261",
+        "source": "Ensembl",
+        "kind": "pseudogene",
+        "gene": "BMS1P14",
+        "id": "ENSG00000289843",
+        "strand": "-",
+        "relative": "same",
+        "start0": 40348466,
+        "end0": 40584307
+      }
+    ],
+    "genes": [
+      {
+        "gene_id": "ENSG00000289843",
+        "biotype": "lncRNA",
+        "feature_type": "gene",
+        "seq_region_name": "9",
+        "assembly_name": "GRCh38",
+        "end": 40584307,
+        "id": "ENSG00000289843",
+        "description": "BMS1 pseudogene 14 [Source:NCBI gene (formerly Entrezgene);Acc:101929959]",
+        "version": 2,
+        "canonical_transcript": "ENST00000808735.1",
+        "strand": -1,
+        "start": 40348467,
+        "external_name": "BMS1P14",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "source": "havana_tagene"
+      },
+      {
+        "description": "novel transcript",
+        "id": "ENSG00000290546",
+        "canonical_transcript": "ENST00000808050.1",
+        "strand": 1,
+        "start": 40497807,
+        "version": 2,
+        "logic_name": "havana_homo_sapiens",
+        "source": "havana",
+        "biotype": "lncRNA",
+        "gene_id": "ENSG00000290546",
+        "assembly_name": "GRCh38",
+        "seq_region_name": "9",
+        "feature_type": "gene",
+        "end": 40635227
+      }
+    ]
+  },
+  "O41": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000248668",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000878521",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000923094",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318151,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000923095",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39320029
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000948095",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000948096",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000948097",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000948098",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00001116154",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00001116155",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00001136356",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "XM_017027033.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39318340-39318358",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "NM_020862.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39318325,
+        "end0": 39318358
+      },
+      {
+        "block": "19:39320793-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000248668",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320863
+      },
+      {
+        "block": "19:39320793-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000923094",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320966
+      },
+      {
+        "block": "19:39320793-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000948095",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320746,
+        "end0": 39320851
+      },
+      {
+        "block": "19:39320793-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00001116154",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320966
+      },
+      {
+        "block": "19:39320793-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00001136356",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320966
+      },
+      {
+        "block": "19:39320793-39320848",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "XM_017027033.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320489,
+        "end0": 39320863
+      },
+      {
+        "block": "19:39320793-39320848",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "NM_020862.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320863
+      }
+    ],
+    "genes": [
+      {
+        "end": 39320966,
+        "gene_id": "ENSG00000128011",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "description": "leucine rich repeat and fibronectin type III domain containing 1 [Source:HGNC Symbol;Acc:HGNC:29290]",
+        "seq_region_name": "19",
+        "source": "ensembl_havana",
+        "start": 39306566,
+        "external_name": "LRFN1",
+        "version": 7,
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "id": "ENSG00000128011",
+        "feature_type": "gene",
+        "canonical_transcript": "ENST00000248668.5"
+      },
+      {
+        "canonical_transcript": "ENST00000807976.1",
+        "id": "ENSG00000305034",
+        "feature_type": "gene",
+        "biotype": "lncRNA",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "version": 1,
+        "start": 39319843,
+        "source": "havana_tagene",
+        "seq_region_name": "19",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "gene_id": "ENSG00000305034",
+        "end": 39324654,
+        "description": "novel transcript, antisense to LRFN1"
+      }
+    ]
+  },
+  "O42": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "19:39320789-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000248668",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320863
+      },
+      {
+        "block": "19:39320789-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000923094",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320966
+      },
+      {
+        "block": "19:39320789-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00000948095",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320746,
+        "end0": 39320851
+      },
+      {
+        "block": "19:39320789-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00001116154",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320966
+      },
+      {
+        "block": "19:39320789-39320848",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "ENST00001136356",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320966
+      },
+      {
+        "block": "19:39320789-39320848",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "XM_017027033.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320489,
+        "end0": 39320863
+      },
+      {
+        "block": "19:39320789-39320848",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "LRFN1",
+        "id": "NM_020862.2",
+        "strand": "-",
+        "relative": "same",
+        "start0": 39320792,
+        "end0": 39320863
+      }
+    ],
+    "genes": [
+      {
+        "seq_region_name": "19",
+        "gene_id": "ENSG00000305034",
+        "description": "novel transcript, antisense to LRFN1",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "end": 39324654,
+        "start": 39319843,
+        "version": 1,
+        "source": "havana_tagene",
+        "biotype": "lncRNA",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "feature_type": "gene",
+        "id": "ENSG00000305034",
+        "canonical_transcript": "ENST00000807976.1"
+      },
+      {
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "biotype": "protein_coding",
+        "id": "ENSG00000128011",
+        "feature_type": "gene",
+        "canonical_transcript": "ENST00000248668.5",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "gene_id": "ENSG00000128011",
+        "end": 39320966,
+        "description": "leucine rich repeat and fibronectin type III domain containing 1 [Source:HGNC Symbol;Acc:HGNC:29290]",
+        "seq_region_name": "19",
+        "source": "ensembl_havana",
+        "version": 7,
+        "external_name": "LRFN1",
+        "start": 39306566
+      }
+    ]
+  },
+  "O43": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "16:25692284-25692352",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "HS3ST4",
+        "id": "ENST00000331351",
+        "strand": "+",
+        "relative": "same",
+        "start0": 25691958,
+        "end0": 25693151
+      },
+      {
+        "block": "16:25692284-25692352",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "HS3ST4",
+        "id": "NM_006040.3",
+        "strand": "+",
+        "relative": "same",
+        "start0": 25691958,
+        "end0": 25693151
+      }
+    ],
+    "genes": [
+      {
+        "external_name": "HS3ST4",
+        "end": 26137685,
+        "version": 7,
+        "seq_region_name": "16",
+        "description": "heparan sulfate-glucosamine 3-sulfotransferase 4 [Source:HGNC Symbol;Acc:HGNC:5200]",
+        "biotype": "protein_coding",
+        "feature_type": "gene",
+        "start": 25691959,
+        "source": "havana",
+        "logic_name": "havana_homo_sapiens",
+        "canonical_transcript": "ENST00000331351.6",
+        "id": "ENSG00000182601",
+        "gene_id": "ENSG00000182601",
+        "assembly_name": "GRCh38",
+        "strand": 1
+      },
+      {
+        "biotype": "lncRNA",
+        "description": "novel transcript, antisense to HS3ST4",
+        "feature_type": "gene",
+        "seq_region_name": "16",
+        "end": 25692701,
+        "version": 1,
+        "gene_id": "ENSG00000310159",
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "id": "ENSG00000310159",
+        "canonical_transcript": "ENST00000847723.1",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "start": 25689018,
+        "source": "havana_tagene"
+      }
+    ]
+  },
+  "O44": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00000263381",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449951
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00000673675",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00000864799",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15450038
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00000864800",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15450038
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00000643092",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15450038
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00000864804",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15450038
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00000926416",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15450038
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00001038766",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15450038
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00001038767",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449954
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00001038768",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15450038
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "ENST00001141569",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15450038
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_001371589.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_001439242.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "XM_005260005.5",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_001439243.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_001439245.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_001439246.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_001439251.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_001439244.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "XM_047439178.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_001439249.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      },
+      {
+        "block": "19:15449950-15450027",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "WIZ",
+        "id": "NM_021241.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 15449797,
+        "end0": 15449956
+      }
+    ],
+    "genes": [
+      {
+        "id": "ENSG00000011451",
+        "description": "WIZ zinc finger [Source:HGNC Symbol;Acc:HGNC:30917]",
+        "strand": -1,
+        "canonical_transcript": "ENST00000673675.1",
+        "version": 23,
+        "start": 15419978,
+        "external_name": "WIZ",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana",
+        "gene_id": "ENSG00000011451",
+        "biotype": "protein_coding",
+        "feature_type": "gene",
+        "seq_region_name": "19",
+        "assembly_name": "GRCh38",
+        "end": 15450038
+      }
+    ]
+  },
+  "O45": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00000360843",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00000879063",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00000928546",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00000967137",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001000649",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161138
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001000650",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171160956
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001000651",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161170
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001000653",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001000654",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001054494",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001054495",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001054496",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161137
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001054497",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171160942
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001054498",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001082225",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161153
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001111890",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001130207",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      },
+      {
+        "block": "2:171160917-171161051",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "TLK1",
+        "id": "ENST00001141893",
+        "strand": "-",
+        "relative": "same",
+        "start0": 171160289,
+        "end0": 171161191
+      }
+    ],
+    "genes": [
+      {
+        "description": "novel transcript, antisense to TLK1",
+        "biotype": "lncRNA",
+        "feature_type": "gene",
+        "seq_region_name": "2",
+        "end": 171161534,
+        "version": 1,
+        "gene_id": "ENSG00000300772",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "canonical_transcript": "ENST00000773918.1",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "id": "ENSG00000300772",
+        "start": 171159891,
+        "source": "havana_tagene"
+      },
+      {
+        "feature_type": "gene",
+        "description": "tousled like kinase 1 [Source:HGNC Symbol;Acc:HGNC:11841]",
+        "biotype": "protein_coding",
+        "seq_region_name": "2",
+        "version": 16,
+        "external_name": "TLK1",
+        "end": 171231314,
+        "strand": -1,
+        "assembly_name": "GRCh38",
+        "gene_id": "ENSG00000198586",
+        "canonical_transcript": "ENST00000431350.7",
+        "id": "ENSG00000198586",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana",
+        "start": 170990823
+      }
+    ]
+  },
+  "O46": {
+    "ucsc_translation_verified": true,
+    "strict_pass": true,
+    "cds_exon_pass": true,
+    "reasons": [],
+    "hits": [],
+    "genes": [
+      {
+        "gene_id": "ENSG00000296881",
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "source": "havana_tagene",
+        "end": 23401760,
+        "logic_name": "havana_tagene_homo_sapiens",
+        "description": "novel transcript",
+        "feature_type": "gene",
+        "version": 1,
+        "start": 23385857,
+        "biotype": "lncRNA",
+        "id": "ENSG00000296881",
+        "canonical_transcript": "ENST00000743326.1",
+        "seq_region_name": "15"
+      },
+      {
+        "seq_region_name": "15",
+        "canonical_transcript": "ENST00000743423.1",
+        "feature_type": "gene",
+        "id": "ENSG00000296899",
+        "biotype": "lncRNA",
+        "start": 23372006,
+        "version": 1,
+        "description": "novel transcript",
+        "strand": 1,
+        "gene_id": "ENSG00000296899",
+        "assembly_name": "GRCh38",
+        "end": 23386705,
+        "logic_name": "havana_tagene_homo_sapiens",
+        "source": "havana_tagene"
+      }
+    ]
+  },
+  "O47": {
+    "ucsc_translation_verified": true,
+    "strict_pass": true,
+    "cds_exon_pass": true,
+    "reasons": [],
+    "hits": [],
+    "genes": [
+      {
+        "gene_id": "ENSG00000287083",
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "start": 179921636,
+        "source": "havana_tagene",
+        "id": "ENSG00000287083",
+        "canonical_transcript": "ENST00000826563.1",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "biotype": "lncRNA",
+        "description": "novel transcript",
+        "feature_type": "gene",
+        "end": 180059807,
+        "version": 2,
+        "seq_region_name": "4"
+      },
+      {
+        "gene_id": "ENSG00000307510",
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "canonical_transcript": "ENST00000826655.1",
+        "id": "ENSG00000307510",
+        "logic_name": "havana_tagene_homo_sapiens",
+        "start": 180059209,
+        "source": "havana_tagene",
+        "biotype": "lncRNA",
+        "description": "novel transcript",
+        "feature_type": "gene",
+        "seq_region_name": "4",
+        "end": 180178671,
+        "version": 1
+      }
+    ]
+  },
+  "O48": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon"
+    ],
+    "hits": [
+      {
+        "block": "15:65422943-65423062",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "IGDCC4",
+        "id": "ENST00000961838",
+        "strand": "-",
+        "relative": "same",
+        "start0": 65422792,
+        "end0": 65423083
+      },
+      {
+        "block": "15:65422943-65423062",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "IGDCC4",
+        "id": "ENST00000352385",
+        "strand": "-",
+        "relative": "same",
+        "start0": 65422792,
+        "end0": 65422947
+      },
+      {
+        "block": "15:65422943-65423062",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "IGDCC4",
+        "id": "ENST00000961839",
+        "strand": "-",
+        "relative": "same",
+        "start0": 65422792,
+        "end0": 65423083
+      },
+      {
+        "block": "15:65422943-65423062",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "IGDCC4",
+        "id": "ENST00000860245",
+        "strand": "-",
+        "relative": "same",
+        "start0": 65422792,
+        "end0": 65423083
+      },
+      {
+        "block": "15:65422943-65423062",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "IGDCC4",
+        "id": "ENST00001135234",
+        "strand": "-",
+        "relative": "same",
+        "start0": 65422792,
+        "end0": 65423083
+      },
+      {
+        "block": "15:65422943-65423062",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "IGDCC4",
+        "id": "XM_047432908.1",
+        "strand": "-",
+        "relative": "same",
+        "start0": 65422792,
+        "end0": 65422947
+      },
+      {
+        "block": "15:65422943-65423062",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "IGDCC4",
+        "id": "XM_011521846.4",
+        "strand": "-",
+        "relative": "same",
+        "start0": 65422792,
+        "end0": 65422947
+      },
+      {
+        "block": "15:65422943-65423062",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "IGDCC4",
+        "id": "NM_020962.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 65422792,
+        "end0": 65422947
+      }
+    ],
+    "genes": [
+      {
+        "seq_region_name": "15",
+        "version": 14,
+        "end": 65423083,
+        "external_name": "IGDCC4",
+        "feature_type": "gene",
+        "biotype": "protein_coding",
+        "description": "immunoglobulin superfamily DCC subclass member 4 [Source:HGNC Symbol;Acc:HGNC:13770]",
+        "id": "ENSG00000103742",
+        "canonical_transcript": "ENST00000352385.3",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana",
+        "start": 65381479,
+        "assembly_name": "GRCh38",
+        "strand": -1,
+        "gene_id": "ENSG00000103742"
+      }
+    ]
+  },
+  "O49": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": false,
+    "reasons": [
+      "CDS-bearing exon",
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "8:7363001-7363017",
+        "source": "Ensembl",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF705G",
+        "id": "ENST00000400156",
+        "strand": "-",
+        "relative": "same",
+        "start0": 7362934,
+        "end0": 7363017
+      },
+      {
+        "block": "8:7363001-7363017",
+        "source": "RefSeq",
+        "kind": "CDS-bearing exon",
+        "gene": "ZNF705G",
+        "id": "NM_001164457.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 7362934,
+        "end0": 7363017
+      },
+      {
+        "block": "8:7381452-7381509",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "ZNF705G",
+        "id": "ENST00000400156",
+        "strand": "-",
+        "relative": "same",
+        "start0": 7381451,
+        "end0": 7381601
+      },
+      {
+        "block": "8:7381452-7381509",
+        "source": "RefSeq",
+        "kind": "UTR exon",
+        "gene": "ZNF705G",
+        "id": "NM_001164457.3",
+        "strand": "-",
+        "relative": "same",
+        "start0": 7381451,
+        "end0": 7381601
+      }
+    ],
+    "genes": [
+      {
+        "description": "zinc finger protein 705G [Source:HGNC Symbol;Acc:HGNC:37134]",
+        "id": "ENSG00000215372",
+        "external_name": "ZNF705G",
+        "strand": -1,
+        "canonical_transcript": "ENST00000400156.4",
+        "start": 7355517,
+        "version": 6,
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "source": "ensembl_havana",
+        "gene_id": "ENSG00000215372",
+        "biotype": "protein_coding",
+        "seq_region_name": "8",
+        "assembly_name": "GRCh38",
+        "feature_type": "gene",
+        "end": 7385558
+      }
+    ]
+  },
+  "O50": {
+    "ucsc_translation_verified": true,
+    "strict_pass": false,
+    "cds_exon_pass": true,
+    "reasons": [
+      "UTR exon"
+    ],
+    "hits": [
+      {
+        "block": "6:7108273-7108500",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RREB1",
+        "id": "ENST00000923509",
+        "strand": "+",
+        "relative": "same",
+        "start0": 7107766,
+        "end0": 7108702
+      },
+      {
+        "block": "6:7108273-7108500",
+        "source": "Ensembl",
+        "kind": "UTR exon",
+        "gene": "RREB1",
+        "id": "ENST00001108602",
+        "strand": "+",
+        "relative": "same",
+        "start0": 7107766,
+        "end0": 7108702
+      }
+    ],
+    "genes": [
+      {
+        "gene_id": "ENSG00000124782",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "external_name": "RREB1",
+        "logic_name": "ensembl_havana_gene_homo_sapiens",
+        "end": 7251982,
+        "source": "ensembl_havana",
+        "description": "ras responsive element binding protein 1 [Source:HGNC Symbol;Acc:HGNC:10449]",
+        "feature_type": "gene",
+        "id": "ENSG00000124782",
+        "biotype": "protein_coding",
+        "version": 23,
+        "start": 7107418,
+        "seq_region_name": "6",
+        "canonical_transcript": "ENST00000379938.7"
+      }
+    ]
+  }
+}

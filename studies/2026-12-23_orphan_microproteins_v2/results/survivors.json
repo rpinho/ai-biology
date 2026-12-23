@@ -1,0 +1,251 @@
+[
+  {
+    "id": "O21",
+    "chrom": "chr16",
+    "strand": "-",
+    "blocks": [
+      [
+        25086326,
+        25086362
+      ]
+    ],
+    "gene": "LCMT1-AS1",
+    "gene_id": "ENSG00000260448.8",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000563962.6"
+    ],
+    "aa": "MIVMRKLHSIK",
+    "naa": 11,
+    "cds": "ATGATCGTCATGAGAAAGCTACACAGTATTAAGTAA",
+    "pccr_codons": 11,
+    "pccr_frac": 1.0,
+    "rank": 1060,
+    "psi": 30.5,
+    "upstream_pccr": 6,
+    "upstream_open": 6,
+    "has_upstream_stop": true,
+    "kozak": "TTTCAAATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": [],
+    "assembly": "GRCh38",
+    "blocks_format": "0-based, half-open, includes stop",
+    "regions_1based_inclusive": [
+      "chr16:25086327-25086362"
+    ],
+    "status": "provisional computational screen survivor",
+    "gate1": {
+      "strict_pass": true,
+      "live_ensembl_release": [
+        116
+      ],
+      "hits": [],
+      "pseudogene_hits": [],
+      "receipts": [
+        "raw/overlap_16:25086327-25086362.json.gz",
+        "raw/dna_16:25086327-25086362.json.gz",
+        "raw/ref_16:25086327-25086362.json.gz",
+        "raw/ncbiRefSeqOther_16:25086327-25086362.json.gz",
+        "raw/wgEncodeGencodePseudoGeneV50_16:25086327-25086362.json.gz"
+      ]
+    },
+    "gate2": {
+      "dN_dS": 0.13933551828299737,
+      "multiz470way": {
+        "n": 236,
+        "variable_sites": 10,
+        "masked": 0,
+        "tree_length": 11.448177999999999,
+        "omega": 0.13933551828299737,
+        "kappa": 2.628436546271661,
+        "scale": 1.1387369980029527,
+        "logL": -811.0248708618362,
+        "logL_neutral": -864.7076435160131,
+        "LR": 107.36554530835383,
+        "p": 3.701866691986843e-25,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "bonferroni_p": 1.8509333459934215e-23,
+      "sensitivity": {
+        "n": 314,
+        "variable_sites": 10,
+        "masked": 1,
+        "tree_length": 15.927327,
+        "omega": 0.23875207570806709,
+        "kappa": 2.836319619568041,
+        "scale": 1.4209369964066125,
+        "logL": -1339.1813788515813,
+        "logL_neutral": -1389.281165519415,
+        "LR": 100.19957333566754,
+        "p": 1.3778917570752658e-23,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "ensembl_epo_extended": {
+        "n": 14,
+        "variable_sites": 9,
+        "masked": 0,
+        "tree_length": 0.92468,
+        "omega": 0.1185399563974295,
+        "kappa": 2.0190675620654934,
+        "scale": 3.5860376646836,
+        "logL": -183.25407364004874,
+        "logL_neutral": -196.49966235115414,
+        "LR": 26.491177422210797,
+        "p": 2.647444672749062e-07,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "cactus447way": {
+        "n": 169,
+        "variable_sites": 10,
+        "masked": 0,
+        "tree_length": 10.778477,
+        "omega": 0.1378834323481302,
+        "kappa": 2.003395518830703,
+        "scale": 1.0687831678876114,
+        "logL": -716.864759892036,
+        "logL_neutral": -765.3697454181923,
+        "LR": 97.00997105231272,
+        "p": 6.897908211583188e-23,
+        "converged": true,
+        "at_omega_limit": false
+      },
+      "species_file": "results/fits/O21.json",
+      "taxon_map": "results/taxa.json",
+      "alignments": "results/alignments.json",
+      "residue_matches_to_human_out_of_11": {
+        "11": 1,
+        "10": 131,
+        "9": 95,
+        "8": 9
+      }
+    },
+    "gate3": {
+      "interpretation": "No exact peptide characterization located in the screened sources. No guarantee of global novelty or translation.",
+      "literature": {
+        "ep_alias_O21": {
+          "hits": 0,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22LINC02175%22+OR+%22LCMT1+antisense+RNA+1%22+OR+%22LCMT1-AS1%22+OR+%22ENSG00000260448%22+OR+%22ENST00000563962%22%29+AND+%28%22microprotein%22+OR+%22micropeptide%22+OR+%22smORF%22+OR+%22uORF%22+OR+%22sORF%22+OR+%22altORF%22+OR+%22upstream+ORF%22+OR+%22small+ORF%22+OR+%22small+open+reading+frame%22+OR+%22noncanonical+translation%22+OR+%22peptide+encoded%22+OR+%22short+peptide%22+OR+%22small+peptide%22+OR+%22encoded+peptide%22+OR+%22miniprotein%22+OR+%22alternative+protein%22+OR+%22noncanonical+peptide%22+OR+%22cryptic+peptide%22+OR+%22nascent+peptide%22+OR+%22microproteins%22+OR+%22micropeptides%22+OR+%22uORFs%22+OR+%22upstream+open+reading+frames%22+OR+%22non-canonical+ORF%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:55:04.955833+00:00",
+          "path": "raw/ep_alias_O21.json.gz"
+        },
+        "ep_host_O21": {
+          "hits": 0,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22LCMT1-AS1%22+OR+%22ENSG00000260448%22+OR+%22ENST00000563962%22%29+AND+%28%22microprotein%22+OR+%22micropeptide%22+OR+%22sORF%22+OR+%22smORF%22+OR+%22uORF%22+OR+%22dORF%22+OR+%22small+open+reading+frame%22+OR+%22upstream+open+reading+frame%22+OR+%22downstream+open+reading+frame%22+OR+%22alternative+ORF%22+OR+%22small+ORF%22+OR+%22noncanonical+ORF%22+OR+%22microproteins%22+OR+%22micropeptides%22+OR+%22uORFs%22+OR+%22altORF%22+OR+%22miniprotein%22+OR+%22short+open+reading+frame%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:50:35.589803+00:00",
+          "path": "raw/ep_host_O21.json.gz"
+        },
+        "ep_ids_O21": {
+          "hits": 22,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22LINC02175%22+OR+%22LCMT1+antisense+RNA+1%22+OR+%22LCMT1-AS1%22+OR+%22ENSG00000260448%22+OR+%22ENST00000563962%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:55:06.041363+00:00",
+          "path": "raw/ep_ids_O21.json.gz"
+        },
+        "ep_legacy_O21": {
+          "hits": 3,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22RP11-449H11.1%22+OR+%22LCMT1-AS1%22+OR+%22ENST00000563962%22%29+AND+%28%22micropeptide%22+OR+%22microprotein%22+OR+%22small+ORF%22+OR+%22sORF%22+OR+%22smORF%22+OR+%22peptide%22+OR+%22polypeptide%22+OR+%22short+open+reading+frame%22+OR+%22ribosome+profiling%22+OR+%22translation+product%22+OR+%22alternative+ORF%22+OR+%22translated+ORF%22+OR+%22small+protein%22+OR+%22Ribo-seq%22+OR+%22proteogenomics%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:59:23.312368+00:00",
+          "path": "raw/ep_legacy_O21.json.gz"
+        },
+        "ep_peptide_O21": {
+          "hits": 0,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22MIVMRKLHSIK%22+OR+%22IVMRKLHSIK%22+OR+%22MIVMRKLHSI%22+OR+%22ATGATCGTCATGAGAAAGCTACACAGTATTAAGTAA%22+OR+%22ATGATCGTCATGAGAAAGCTACACAGTATTAAG%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:56:59.233258+00:00",
+          "path": "raw/ep_peptide_O21.json.gz"
+        },
+        "ep_probe_O21": {
+          "hits": 3,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22IVMRKLHSIK%22+OR+%22MIVMRKLHSIK%22+OR+%22ATGATCGTCATGAGAAAGCTACACAGTATTAAGTAA%22+OR+%2225086326%22+OR+%2225086327%22+OR+%2225086362%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:55:06.570801+00:00",
+          "path": "raw/ep_probe_O21.json.gz"
+        },
+        "ep_seq_O21": {
+          "hits": 0,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22MIVMRKLHSIK%22&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:50:35.308780+00:00",
+          "path": "raw/ep_seq_O21.json.gz"
+        },
+        "ep_stable_O21": {
+          "hits": 2,
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22ENSG00000260448%22+OR+%22ENST00000563962%22%29&format=json&pageSize=500&resultType=lite",
+          "utc": "2026-12-23T18:56:59.350772+00:00",
+          "path": "raw/ep_stable_O21.json.gz"
+        },
+        "pm_alias_O21": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22LINC02175%22%5BAll+Fields%5D+OR+%22LCMT1+antisense+RNA+1%22%5BAll+Fields%5D+OR+%22LCMT1-AS1%22%5BAll+Fields%5D+OR+%22ENSG00000260448%22%5BAll+Fields%5D+OR+%22ENST00000563962%22%5BAll+Fields%5D%29+AND+%28%22microprotein%22%5BAll+Fields%5D+OR+%22micropeptide%22%5BAll+Fields%5D+OR+%22smORF%22%5BAll+Fields%5D+OR+%22uORF%22%5BAll+Fields%5D+OR+%22sORF%22%5BAll+Fields%5D+OR+%22altORF%22%5BAll+Fields%5D+OR+%22upstream+ORF%22%5BAll+Fields%5D+OR+%22small+ORF%22%5BAll+Fields%5D+OR+%22small+open+reading+frame%22%5BAll+Fields%5D+OR+%22noncanonical+translation%22%5BAll+Fields%5D+OR+%22peptide+encoded%22%5BAll+Fields%5D+OR+%22short+peptide%22%5BAll+Fields%5D+OR+%22small+peptide%22%5BAll+Fields%5D+OR+%22encoded+peptide%22%5BAll+Fields%5D+OR+%22miniprotein%22%5BAll+Fields%5D+OR+%22alternative+protein%22%5BAll+Fields%5D+OR+%22noncanonical+peptide%22%5BAll+Fields%5D+OR+%22cryptic+peptide%22%5BAll+Fields%5D+OR+%22nascent+peptide%22%5BAll+Fields%5D+OR+%22microproteins%22%5BAll+Fields%5D+OR+%22micropeptides%22%5BAll+Fields%5D+OR+%22uORFs%22%5BAll+Fields%5D+OR+%22upstream+open+reading+frames%22%5BAll+Fields%5D+OR+%22non-canonical+ORF%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:55:04.787513+00:00",
+          "path": "raw/pm_alias_O21.json.gz"
+        },
+        "pm_host_O21": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22LCMT1-AS1%22%5BAll+Fields%5D+OR+%22ENSG00000260448%22%5BAll+Fields%5D+OR+%22ENST00000563962%22%5BAll+Fields%5D%29+AND+%28%22microprotein%22%5BAll+Fields%5D+OR+%22micropeptide%22%5BAll+Fields%5D+OR+%22sORF%22%5BAll+Fields%5D+OR+%22smORF%22%5BAll+Fields%5D+OR+%22uORF%22%5BAll+Fields%5D+OR+%22dORF%22%5BAll+Fields%5D+OR+%22small+open+reading+frame%22%5BAll+Fields%5D+OR+%22upstream+open+reading+frame%22%5BAll+Fields%5D+OR+%22downstream+open+reading+frame%22%5BAll+Fields%5D+OR+%22alternative+ORF%22%5BAll+Fields%5D+OR+%22small+ORF%22%5BAll+Fields%5D+OR+%22noncanonical+ORF%22%5BAll+Fields%5D+OR+%22microproteins%22%5BAll+Fields%5D+OR+%22micropeptides%22%5BAll+Fields%5D+OR+%22uORFs%22%5BAll+Fields%5D+OR+%22altORF%22%5BAll+Fields%5D+OR+%22miniprotein%22%5BAll+Fields%5D+OR+%22short+open+reading+frame%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:50:37.142105+00:00",
+          "path": "raw/pm_host_O21.json.gz"
+        },
+        "pm_ids_O21": {
+          "hits": 1,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22LINC02175%22%5BAll+Fields%5D+OR+%22LCMT1+antisense+RNA+1%22%5BAll+Fields%5D+OR+%22LCMT1-AS1%22%5BAll+Fields%5D+OR+%22ENSG00000260448%22%5BAll+Fields%5D+OR+%22ENST00000563962%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:55:05.140834+00:00",
+          "path": "raw/pm_ids_O21.json.gz"
+        },
+        "pm_legacy_O21": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22RP11-449H11.1%22%5BAll+Fields%5D+OR+%22LCMT1-AS1%22%5BAll+Fields%5D+OR+%22ENST00000563962%22%5BAll+Fields%5D%29+AND+%28%22micropeptide%22%5BAll+Fields%5D+OR+%22microprotein%22%5BAll+Fields%5D+OR+%22small+ORF%22%5BAll+Fields%5D+OR+%22sORF%22%5BAll+Fields%5D+OR+%22smORF%22%5BAll+Fields%5D+OR+%22peptide%22%5BAll+Fields%5D+OR+%22polypeptide%22%5BAll+Fields%5D+OR+%22short+open+reading+frame%22%5BAll+Fields%5D+OR+%22ribosome+profiling%22%5BAll+Fields%5D+OR+%22translation+product%22%5BAll+Fields%5D+OR+%22alternative+ORF%22%5BAll+Fields%5D+OR+%22translated+ORF%22%5BAll+Fields%5D+OR+%22small+protein%22%5BAll+Fields%5D+OR+%22Ribo-seq%22%5BAll+Fields%5D+OR+%22proteogenomics%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:59:22.639574+00:00",
+          "path": "raw/pm_legacy_O21.json.gz"
+        },
+        "pm_peptide_O21": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22MIVMRKLHSIK%22%5BAll+Fields%5D+OR+%22IVMRKLHSIK%22%5BAll+Fields%5D+OR+%22MIVMRKLHSI%22%5BAll+Fields%5D+OR+%22ATGATCGTCATGAGAAAGCTACACAGTATTAAGTAA%22%5BAll+Fields%5D+OR+%22ATGATCGTCATGAGAAAGCTACACAGTATTAAG%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:56:59.109961+00:00",
+          "path": "raw/pm_peptide_O21.json.gz"
+        },
+        "pm_probe_O21": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22IVMRKLHSIK%22%5BAll+Fields%5D+OR+%22MIVMRKLHSIK%22%5BAll+Fields%5D+OR+%22ATGATCGTCATGAGAAAGCTACACAGTATTAAGTAA%22%5BAll+Fields%5D+OR+%2225086326%22%5BAll+Fields%5D+OR+%2225086327%22%5BAll+Fields%5D+OR+%2225086362%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:55:04.363523+00:00",
+          "path": "raw/pm_probe_O21.json.gz"
+        },
+        "pm_seq_O21": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%22MIVMRKLHSIK%22%5BAll+Fields%5D&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:50:36.726497+00:00",
+          "path": "raw/pm_seq_O21.json.gz"
+        },
+        "pm_stable_O21": {
+          "hits": 0,
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=500&term=%28%22ENSG00000260448%22%5BAll+Fields%5D+OR+%22ENST00000563962%22%5BAll+Fields%5D%29&tool=orf_literature_audit",
+          "utc": "2026-12-23T18:56:59.444382+00:00",
+          "path": "raw/pm_stable_O21.json.gz"
+        }
+      },
+      "UniProt": {
+        "release": "2026_04",
+        "matches": [],
+        "source": "https://rest.uniprot.org/uniprotkb/stream?format=fasta&includeIsoform=true&query=organism_id%3A9606&compressed=true",
+        "counts": {
+          "tr": 306643,
+          "sp": 42560
+        },
+        "sha256": "87255095d407f79d3f4a7bb7ec7818607752863446943159ed4256c0edaf434b"
+      },
+      "openprot_exact": [],
+      "stable_id_review": "results/papers.json",
+      "host_paper_review": "results/O21_literature.json",
+      "host_stable_id_pmids": [
+        "33850811",
+        "39896887"
+      ]
+    },
+    "caveats": [
+      "Only ten internal codons. The human peptide string was unique among retained Multiz rows.",
+      "The scoring interval extends upstream of the human start.",
+      "Conserved sequence does not demonstrate initiation, endogenous peptide detection or function."
+    ]
+  }
+]

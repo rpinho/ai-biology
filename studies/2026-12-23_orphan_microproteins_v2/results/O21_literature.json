@@ -1,0 +1,248 @@
+[
+  {
+    "id": "PPR1133727",
+    "title": "Construction and validation of an immunity-related prognostic signature for lung squamous cell carcinoma",
+    "pmcid": null,
+    "scope": "abstract",
+    "contexts": [
+      "tal of five PIR-lncRNAs (such as AC107884.1, LCMT1-AS1, AL163051.1, AC005730.3 and LINC02635). Surv"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "40386228",
+    "title": "Construction and validation of a prognostic model for colorectal cancer based on migrasome-related long non-coding RNAs.",
+    "pmcid": "PMC12085119",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12085119/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "reaction (RT-qPCR). Furthermore, the role of LCMT1-AS1 in colorectal cancer was examined through CC",
+      ".  In vitro  experiments further showed that LCMT1-AS1 promotes the proliferation and migration of ",
+      "GAC-3\u2032, reverse: 5\u2032-CTACTAAGGAGGCTGCTGGC-3\u2032; LCMT1-AS1, forward: 5\u2032-GTTTCTGCTTGCTGGTCGC-3\u2032, reverse"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "35237659",
+    "title": "Comprehensive Analysis of Necroptosis-Related Long Noncoding RNA Immune Infiltration and Prediction of Prognosis in Patients With Colon Cancer.",
+    "pmcid": "PMC8883231",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8883231/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      ", reverse: 5\u2032-AGC\u200bACC\u200bAGA\u200bAGA\u200bGAG\u200bCAA\u200bGC-3\u2032; LCMT1-AS1, forward: 5\u2032-GGC\u200bAGA\u200bGAA\u200bTCC\u200bAGC\u200bCAG\u200bAA-3\u2032, ",
+      " ZEB1-AS1, MYOSLID, MACORIS, ZKSCAN2-DT, and LCMT1-AS1 expression were tested by  t -tests. GraphPa",
+      "DT, PAXIP1-AS2, FALEC, ZEB1-AS1, ZKSCAN2-DT, LCMT1-AS1, LENG8-AS1, SEPTIN7-DT, TMED2-DT, SMG7-AS1, "
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "39114018",
+    "title": "A cuproptosis-related lncRNAs signature predicts prognosis and reveals pivotal interactions between immune cells in colon cancer.",
+    "pmcid": "PMC11305305",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11305305/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "138646.1 \u00a0\u00d7\u00a0(0.458)\u00a0+\u00a0LINC00513\u00a0\u00d7\u00a0(\u22120.296)\u00a0+\u00a0LCMT1-AS1\u00a0\u00d7\u00a0(0.977)\u00a0+\u00a0AC245884.8\u00a0\u00d7\u00a0(0.832)\u00a0+\u00a0CYP1B1-AS",
+      "005034.5, THCAT158,  AC138646.1 , LINC00513, LCMT1-AS1, AC245884.8, CYP1B1-AS1,  AC103591.3 ,  AC00",
+      "3550.1 , AC005034.5, THCAT158,  AC138646.1 , LCMT1-AS1,  AC103591.3 ,  AC009041.3 , and  AC106795.2"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "39896887",
+    "title": "The suppression of the SPHK1/S1P/S1PR3 signaling pathway diminishes EGFR activation and increases the sensitivity of non-small cell lung cancer to gefitinib.",
+    "pmcid": "PMC11787445",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11787445/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "1 \u22122.0991291 0.01379917 16 11254417 11256204 ENSG00000260448 LCMT1-AS1 \u22121.8897636 0.0303034 16 25085168 2",
+      "1379917 16 11254417 11256204 ENSG00000260448 LCMT1-AS1 \u22121.8897636 0.0303034 16 25085168 25111555 EN"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "33850811",
+    "title": "A long non-coding RNAs expression signature to improve prognostic prediction of Wilms tumor in children.",
+    "pmcid": "PMC8039786",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8039786/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "6 ENSG00000262039 \u20122.26552 0.103776 0.303579 LCMT1-AS1 ENSG00000260448 0.651954 1.919288 0.414851 A",
+      "0262039 \u20122.26552 0.103776 0.303579 LCMT1-AS1 ENSG00000260448 0.651954 1.919288 0.414851 AC226119.1 ENSG00"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "43087739",
+    "title": "Systematic Regulatory and Phenotypic Annotation of Candidate Chronic Post-Surgical Pain GWAS Loci.",
+    "pmcid": "PMC13799351",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13799351/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "one PAR-A11 rs79423608 LCMT1 (corrected from LINC02175, a lncRNA) 16 25066103 Parisien-Hysterectomy"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "37178411",
+    "title": "Identification of m6A-related lncRNAs as prognostic signature within colon tumor immune microenvironment.",
+    "pmcid": "PMC10242659",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10242659/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [],
+    "contains_peptide": false
+  },
+  {
+    "id": "38884366",
+    "title": "The fate and function of non-coding RNAs during necroptosis.",
+    "pmcid": "PMC11370912",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11370912/fullTextXML",
+    "scope": "abstract",
+    "contexts": [],
+    "contains_peptide": false
+  },
+  {
+    "id": "36092894",
+    "title": "Ferroptosis-related lncRNAs signature to predict the survival and immune evasion for lung squamous cell carcinoma.",
+    "pmcid": "PMC9459014",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9459014/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      " the other hand, RP11-1085N6.3, KB-1836B5.4, LCMT1-AS1, and LINC01426 were over-expressed in the lo",
+      "40J5.8) + (\u22120.331)*(KB-1836B5.4) + (\u22121.229)*(LCMT1-AS1) + 0.404*(RP11-535M15.1) + (\u22120.572)*(LINC014"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "39246994",
+    "title": "In-Silico and In-Vitro Investigation of Key Long Non-coding RNAs Involved in 5-Fluorouracil Resistance in Colorectal Cancer Cells: Analyses Highlighting NEAT1 and MALAT1 as Contributors.",
+    "pmcid": "PMC11379344",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11379344/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "S1 LINC02593 CTBP1-DT AC093010.2 THUMPD3-AS1 LINC02175 CKMT2-AS1 AC092747.4 TERC LINC02035 CCDC18-A"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "37674251",
+    "title": "A methylation- and immune-related lncRNA signature to predict ovarian cancer outcome and uncover mechanisms of chemoresistance.",
+    "pmcid": "PMC10483746",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10483746/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "S,  AP000662.4 , RP11-15E18.1, RP5-991G20.1, LCMT1-AS1, RP1-228H13.5,  AC145343.2 , CTD-2132N18.2, ",
+      " DUX4L50 (M), RPS12P23 (N), RP4-665N4.4 (O), LCMT1-AS1 (P), BNIP3P17 (Q). Additional file 10: \n Fig",
+      " DUX4L50 (M), RPS12P23 (N), RP4-665N4.4 (O), LCMT1-AS1 (P), BNIP3P17 (Q). Additional file 10: \n Fig"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "38213838",
+    "title": "Comprehensive analysis of disulfidptosis-related lncRNA features for prognosis and immune landscape prediction in colorectal cancer.",
+    "pmcid": "PMC10783935",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10783935/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "0.3 , ALMS1\u2212IT1,  AC012360.3 ,  AC239868.1 , LINC02175, ZKSCAN2\u2212DT, GABPB1\u2212AS1, L359878.1,  AC01365"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "36949898",
+    "title": "Prediction of the Prognosis of Clear Cell Renal Cell Carcinoma by Cuproptosis-Related lncRNA Signals Based on Machine Learning and Construction of ceRNA Network.",
+    "pmcid": "PMC10027463",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10027463/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      ")\u2009+\u2009(1.5752\u2009 \u2217 \u2009LINC01460 exp)\u2009+\u2009(0.9538\u2009 \u2217 \u2009LCMT1-AS1 exp)\u2009+\u2009(0.9434\u2009 \u2217 \u2009HMGA2-AS1 exp)\u2009+\u2009(2.0661\u2009"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "34276784",
+    "title": "A Prognostic Autophagy-Related Long Non-coding RNA (ARlncRNA) Signature in Acute Myeloid Leukemia (AML).",
+    "pmcid": "PMC8278057",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8278057/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "003 0.027 AC110792.3 0.000 0.509 0.001 0.016 LINC02175 0.002 0.651 0.001 0.016 AC078860.1 0.005 0.6"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "38862382",
+    "title": "Genome-wide association studies with experimental validation identify a protective role for B lymphocytes against chronic post-surgical pain.",
+    "pmcid": "PMC11282472",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11282472/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "s79423608 T 0.115 1.416 8.13E-09 LOC554206 | LINC02175 12 rs140299794 G 0.017 3.365 3.42E-08 LOC100"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "37072493",
+    "title": "A cuproptosis-related lncRNA signature to predict prognosis and immune microenvironment of colon adenocarcinoma.",
+    "pmcid": "PMC10113217",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10113217/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "IF2AK3-DT, GABPB1-IT1, LINC00205, LINC01138, LINC02175, SNHG26, ZEB1-AS1, ZKSCAN2-DT (Fig.\u00a0 3 B). F"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "39128945",
+    "title": "Platelet extracellular vesicles preserve lymphatic endothelial cell integrity and enhance lymphatic vessel function.",
+    "pmcid": "PMC11317532",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11317532/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      " NEURL3 -3.400 1.339 AC016747.4 -3.556 1.500 LCMT1-AS1 -3.590 1.549 PRCD -3.920 1.321 BX276092.9 -4"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "36105091",
+    "title": "A novel prognostic signature based on cuproptosis-related lncRNA mining in colorectal cancer.",
+    "pmcid": "PMC9465626",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9465626/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "280.2   AC012313.5   AC026979.4  PRKAR1B-AS2 LINC02175 NIFK-AS1 ( Figures 1B,C ). FIGURE 1 Screenin",
+      "26491 + ExpPRKAR1BAS2x0.301585745373072 + ExpLINC02175 \u00d7 0.471828759105413 + ExpZNF775AS1x0.2116011"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "36882769",
+    "title": "Cuproptosis: mechanisms and links with cancers.",
+    "pmcid": "PMC9990368",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9990368/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      ".1 ,  AC026979.4 ,  AC064836.3 , PRKAR1BAS2, LINC02175, ZNF775AS1,  AL161729.4 AC073896.3 higher ri"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "30518766",
+    "title": "Circulating small non-coding RNAs associated with age, sex, smoking, body mass and physical activity.",
+    "pmcid": "PMC6281647",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6281647/fullTextXML",
+    "scope": "PMC article XML",
+    "contexts": [
+      "-miR-486-5p 0,0024 piR-hsa-27133 4,61*10 \u221217 LCMT1-AS1 3,24*10 \u221206 21435_Lys_tRNA 3,87*10 \u221215 piR-h"
+    ],
+    "contains_peptide": false
+  },
+  {
+    "id": "PPR414885",
+    "title": "Screening the Hub Genes and Analyzing the Mechanisms in Discharged COVID-19 Patients Retesting Positive through Bioinformatics Analysis",
+    "pmcid": null,
+    "scope": "abstract",
+    "contexts": [],
+    "contains_peptide": false
+  }
+]

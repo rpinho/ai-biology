@@ -1,0 +1,26 @@
+{
+  "intact": {
+    "n": 2,
+    "variable_sites": 8,
+    "masked": 0
+  },
+  "species": [
+    "hg38",
+    "HLsagImp1"
+  ],
+  "ungapped_sensitivity": {
+    "n": 13,
+    "variable_sites": 18,
+    "masked": 0,
+    "tree_length": 0.322776,
+    "omega": 0.3417850942382707,
+    "kappa": 2.489958886264417,
+    "scale": 3.0448448233587633,
+    "logL": -290.3270511920701,
+    "logL_neutral": -293.9418203140631,
+    "LR": 7.229538243985985,
+    "p": 0.007171365045980641,
+    "converged": true,
+    "at_omega_limit": false
+  }
+}

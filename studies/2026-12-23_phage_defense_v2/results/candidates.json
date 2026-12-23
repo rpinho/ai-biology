@@ -1,0 +1,207 @@
+{
+  "method": "guilt-by-association defense-island neighborhood enrichment",
+  "window_bp": 5000,
+  "n_candidates_annotated": 6,
+  "n_novel": 0,
+  "candidates": [
+    {
+      "family": "DUF262",
+      "in_defense_nbhd": 10,
+      "in_hk_nbhd": 0,
+      "defense_nbhd_total": 1458,
+      "hk_nbhd_total": 15440,
+      "odds_ratio": 223.853,
+      "fisher_p": 2.22303132641065e-11,
+      "n_genomes": 6,
+      "n_defense_genera": 6,
+      "defense_genera": [
+        "Bacteroides",
+        "Citrobacter",
+        "Escherichia",
+        "Pseudomonas",
+        "Streptomyces",
+        "Vibrio"
+      ],
+      "example_products": [
+        "DUF262 domain-containing protein"
+      ],
+      "bh_q": 7.380464003683358e-09,
+      "interpro": {
+        "interpro_hit": false,
+        "accession": null,
+        "name": null,
+        "type": null,
+        "description_snippet": null,
+        "interpro_flags_defense": false
+      },
+      "known_defense_pfam_blocklist": false,
+      "former_duf_characterised": "GmrSD/BREX-adjacent nuclease domain",
+      "europepmc_defense_hits": 66,
+      "europepmc_total_hits": 69,
+      "novel_association": false
+    },
+    {
+      "family": "DUF1127",
+      "in_defense_nbhd": 3,
+      "in_hk_nbhd": 1,
+      "defense_nbhd_total": 1458,
+      "hk_nbhd_total": 15440,
+      "odds_ratio": 31.833,
+      "fisher_p": 0.0023988969164018426,
+      "n_genomes": 4,
+      "n_defense_genera": 2,
+      "defense_genera": [
+        "Escherichia",
+        "Salmonella"
+      ],
+      "example_products": [
+        "DUF1127 domain-containing protein YjiS",
+        "DUF1127 domain-containing protein"
+      ],
+      "bh_q": 0.30875945282181,
+      "interpro": {
+        "interpro_hit": false,
+        "accession": null,
+        "name": null,
+        "type": null,
+        "description_snippet": null,
+        "interpro_flags_defense": false
+      },
+      "known_defense_pfam_blocklist": false,
+      "former_duf_characterised": null,
+      "europepmc_defense_hits": 24,
+      "europepmc_total_hits": 38,
+      "novel_association": false
+    },
+    {
+      "family": "DUF4942",
+      "in_defense_nbhd": 2,
+      "in_hk_nbhd": 0,
+      "defense_nbhd_total": 1458,
+      "hk_nbhd_total": 15440,
+      "odds_ratio": 53.005,
+      "fisher_p": 0.007439986814983373,
+      "n_genomes": 2,
+      "n_defense_genera": 2,
+      "defense_genera": [
+        "Pectobacterium",
+        "Salmonella"
+      ],
+      "example_products": [
+        "DUF4942 domain-containing protein"
+      ],
+      "bh_q": 0.30875945282181,
+      "interpro": {
+        "interpro_hit": true,
+        "accession": "IPR031339",
+        "name": "Domain of unknown function DUF4942",
+        "type": "domain",
+        "description_snippet": "This is a domain of unknown function found in bacteria.",
+        "interpro_flags_defense": false,
+        "source": "interpro"
+      },
+      "known_defense_pfam_blocklist": false,
+      "former_duf_characterised": null,
+      "europepmc_defense_hits": 5,
+      "europepmc_total_hits": 7,
+      "novel_association": false
+    },
+    {
+      "family": "DUF1852",
+      "in_defense_nbhd": 2,
+      "in_hk_nbhd": 0,
+      "defense_nbhd_total": 1458,
+      "hk_nbhd_total": 15440,
+      "odds_ratio": 53.005,
+      "fisher_p": 0.007439986814983373,
+      "n_genomes": 2,
+      "n_defense_genera": 2,
+      "defense_genera": [
+        "Acinetobacter",
+        "Pectobacterium"
+      ],
+      "example_products": [
+        "DUF1852 domain-containing protein"
+      ],
+      "bh_q": 0.30875945282181,
+      "interpro": {
+        "interpro_hit": false,
+        "accession": null,
+        "name": null,
+        "type": null,
+        "description_snippet": null,
+        "interpro_flags_defense": false
+      },
+      "known_defense_pfam_blocklist": false,
+      "former_duf_characterised": null,
+      "europepmc_defense_hits": 7,
+      "europepmc_total_hits": 10,
+      "novel_association": false
+    },
+    {
+      "family": "DUF3800",
+      "in_defense_nbhd": 2,
+      "in_hk_nbhd": 0,
+      "defense_nbhd_total": 1458,
+      "hk_nbhd_total": 15440,
+      "odds_ratio": 53.005,
+      "fisher_p": 0.007439986814983373,
+      "n_genomes": 2,
+      "n_defense_genera": 2,
+      "defense_genera": [
+        "Bacillus",
+        "Bacteroides"
+      ],
+      "example_products": [
+        "DUF3800 domain-containing protein"
+      ],
+      "bh_q": 0.30875945282181,
+      "interpro": {
+        "interpro_hit": true,
+        "accession": "IPR024524",
+        "name": "Domain of unknown function DUF3800",
+        "type": "domain",
+        "description_snippet": "This domain is functionally uncharacterised. Some members possess a DE motif at their N-terminal and a QXXD motif at their C-terminal that may be functionally important. This entry includes Uncharacterized protein ORF2 from Methanothermobacter thermautotrophicus.",
+        "interpro_flags_defense": false,
+        "source": "interpro"
+      },
+      "known_defense_pfam_blocklist": false,
+      "former_duf_characterised": null,
+      "europepmc_defense_hits": 13,
+      "europepmc_total_hits": 17,
+      "novel_association": false
+    },
+    {
+      "family": "DUF4194",
+      "in_defense_nbhd": 2,
+      "in_hk_nbhd": 0,
+      "defense_nbhd_total": 1458,
+      "hk_nbhd_total": 15440,
+      "odds_ratio": 53.005,
+      "fisher_p": 0.007439986814983373,
+      "n_genomes": 2,
+      "n_defense_genera": 2,
+      "defense_genera": [
+        "Pseudomonas",
+        "Xylella"
+      ],
+      "example_products": [
+        "DUF4194 domain-containing protein"
+      ],
+      "bh_q": 0.30875945282181,
+      "interpro": {
+        "interpro_hit": false,
+        "accession": null,
+        "name": null,
+        "type": null,
+        "description_snippet": null,
+        "interpro_flags_defense": false
+      },
+      "known_defense_pfam_blocklist": false,
+      "former_duf_characterised": null,
+      "europepmc_defense_hits": 3,
+      "europepmc_total_hits": 3,
+      "novel_association": false
+    }
+  ]
+}

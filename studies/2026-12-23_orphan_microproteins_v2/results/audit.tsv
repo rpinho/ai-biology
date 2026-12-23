@@ -1,0 +1,51 @@
+id	gene	psi	aa	gate1	cds_bearing_only	overlaps	n	omega	p	gate2	epo_n	epo_omega	cactus_n	cactus_omega	ep_seq	pm_seq	ep_host	pm_host	uniprot	openprot	gate3_screen	decision
+O01	KIF25	53.0	40	False	True	UTR exon|other coding-gene exon	21	0.5056564450274392	0.13508535354402698	False	7		15	0.6220522756860165	0	0	0	0	0		no exact hit	exclude overlap
+O02	ENSG00000291003	48.7	88	False	False	pseudogene	1			False			1		0	0	0	0	0		no exact hit	exclude overlap
+O03	RANBP17	46.2	49	False	False	CDS-bearing exon|UTR exon	7			False	6		1		0	0	1	0	0		no exact hit	exclude overlap
+O04	FAM118A	44.3	60	False	False	CDS|CDS-bearing exon|UTR exon|other coding-gene exon	1			False	1		1		0	0	2	0	0	II_2262047	catalogued	exclude overlap
+O05	L3MBTL3	39.9	37	False	True	UTR exon	1			False	6		22	0.648123870091699	0	0	3	0	0	IP_2350039	catalogued	exclude overlap
+O06	MSI2	37.4	34	False	False	CDS-bearing exon	1			False	4		1		0	0	35	0	0		no exact hit	exclude overlap
+O07	LINC00345	36.8	72	False	False	MRPS31P4	1			False	1		2		0	0	0	0	0	IP_2298998	catalogued	exclude overlap
+O08	LINC00345	36.8	63	False	False	pseudogene	1			False	2		3		0	0	0	0	0	IP_2298995	catalogued	exclude overlap
+O09	VPS53	36.5	12	False	False	CDS-bearing exon	1			False	2		1		0	0	4	0	0		no exact hit	exclude overlap
+O10	MAP3K19	34.8	21	False	False	CDS-bearing exon|UTR exon|other coding-gene exon	322	0.2563344045438859	1.7484608172131698e-28	True	43	0.23837471875305946	172	0.23169796201748416	0	0	1	0	0		no exact hit	exclude overlap
+O11	HMGB1	34.6	90	False	False	CDS-bearing exon|UTR exon	1			False	2		3		0	0	175	2	0	IP_4457490	catalogued	exclude overlap
+O12	HMGB1	33.8	30	False	False	CDS-bearing exon|UTR exon	36	0.25804963229116135	0.25069121906310915	False	4		20	49.99999999999999	0	0	175	2	0	IP_219225	catalogued	exclude overlap
+O13	CREBBP	32.7	16	False	False	CDS-bearing exon	72	0.7414023378236895	0.6498341827087575	False	5		65	0.45184752759774455	0	0	76	0	0		no exact hit	exclude overlap
+O14	UBQLNL	32.4	39	False	False	CDS-bearing exon	309	0.35427303909160807	2.738456372612595e-49	True	24	0.25400558413807334	173	0.39326158487597823	0	0	4	0	0	IP_192318	catalogued	exclude overlap
+O15	ENSG00000310306	32.3	84	False	False	LOC102724191	2			False			1		0	0	0	0	0		no exact hit	exclude overlap
+O16	TMEM271	32.0	16	False	False	CDS-bearing exon	148	0.9571763720833906	0.8549202499375252	False	4		83	1.680679793651846	0	0	0	0	0		no exact hit	exclude overlap
+O17	RPL6	31.4	32	False	True	UTR exon	1			False	3		3		0	0	22	0	0	IP_215202	catalogued	exclude overlap
+O18	CACNA1D	31.3	20	False	False	CDS-bearing exon	1			False	12	0.39474604653053136	158	0.604459499017033	0	0	18	0	0		no exact hit	exclude overlap
+O19	BTNL12P	31.2	86	False	False	pseudogene	12	0.6866042888676465	0.3749419290103063	False	4		8		0	0	0	0	0		no exact hit	exclude overlap
+O20	BTNL12P	31.2	68	False	False	pseudogene	20	0.7563686253190643	0.14255006637848494	False	5		12	1.5134871039270996	0	0	0	0	0	IP_3433824	catalogued	exclude overlap
+O21	LCMT1-AS1	30.5	11	True	True		236	0.13933551828299737	3.701866691986843e-25	True	14	0.1185399563974295	169	0.1378834323481302	0	0	0	0	0		no characterization found	screen survivor
+O22	EXT1	30.5	21	False	False	CDS-bearing exon	318	0.6112715100663744	0.4157468459146866	False	44	0.22697372741369495	157	1.0310643392190644	0	0	24	0	0		no exact hit	exclude overlap
+O23	BRD3	30.5	72	False	False	CDS-bearing exon|UTR exon	7			False	3		3		0	0	30	2	0		no exact hit	exclude overlap
+O24	ZNF284	30.0	40	False	False	CDS-bearing exon	26	0.5497268443832753	0.1790346328016048	False	11	0.6327250631204995	24	0.4855536407994801	0	0	0	0	0	IP_693543	catalogued	exclude overlap
+O25	BHLHE22	29.8	60	False	False	CDS-bearing exon	1			False	13	0.6226860400257501	83	0.6688067990450595	0	0	7	1	0	IP_164555	catalogued	exclude overlap
+O26	ZFHX3	29.2	72	False	True	UTR exon	37	0.759354803627101	0.6746564377020566	False	11	2.214511916004606	10	49.99999999999999	0	0	15	0	0	IP_727677	catalogued	exclude overlap
+O27	REST	28.5	50	False	False	CDS-bearing exon|UTR exon	1			False	17	0.3318402476098356	33	0.3139734877718394	0	0	2253	14	0	IP_617692	catalogued	exclude overlap
+O28	ZBTB47	28.1	33	False	False	CDS-bearing exon|UTR exon	295	0.6218584542535623	0.002521373493930833	False	17	0.37064417965721086	147	0.6472334245958327	0	0	1	0	0	IP_102905	catalogued	exclude overlap
+O29	ADGRA1	27.7	10	False	False	CDS-bearing exon	370	0.28300986254524046	6.813962910896822e-23	True	24	0.14546023062344246	205	0.2624731977308774	0	0	1	0	0		no exact hit	exclude overlap
+O30	SYT1	27.2	81	False	True	UTR exon	1			False	13	1.4609163773075018	24	1.466846405845091	0	0	23	0	0		no exact hit	exclude overlap
+O31	IHH	27.1	38	False	False	CDS-bearing exon	302	0.503943623400291	0.00014436883135268146	True	39	0.5922685894518085	134	0.6507952442923788	0	0	36	0	0		no exact hit	exclude overlap
+O32	ENSG00000251867	26.9	29	True	True		341	0.5416106046815817	0.00011830948206944339	True	47	0.44030245366313664	185	0.5809746523428413	0	0	0	0	0	IP_571482	catalogued	catalogued
+O33	TSHZ1	26.9	84	False	False	CDS-bearing exon	1			False	2		1		0	0	4	0	0	IP_704179	catalogued	exclude overlap
+O34	SALL3	26.6	41	False	False	CDS-bearing exon	1			False	2		1		0	0	3	0	0	IP_3755909	catalogued	exclude overlap
+O35	TRABD2B	26.4	15	False	False	CDS-bearing exon	279	0.236841677452806	3.918147394308578e-05	True	12	0.5815727571362528	127	0.347171419217468	0	0	2	0	0		no exact hit	exclude overlap
+O36	FAM78B	26.2	77	False	False	CDS-bearing exon	76	0.7589261880570536	0.04792685301992792	False	7		40	0.6729537858751051	0	0	1	0	0	IP_2395006	catalogued	exclude overlap
+O37	KCNAB1	25.3	27	False	False	CDS-bearing exon	205	0.8833158645978212	0.4191229442090204	False	26	1.017157636844883	99	1.2246100665842525	0	0	2	0	0		no exact hit	exclude overlap
+O38	ARID2	25.3	26	False	False	CDS-bearing exon|UTR exon	2			False	14	0.1639690535229205	139	0.43203026288039265	0	0	25	0	0		no exact hit	exclude overlap
+O39	ENSG00000290927	25.1	20	False	False	CLUHP3	393	0.08514757286372532	7.92035314546476e-74	True	28	0.24221443809401522	227	0.10335667043679046	0	0	0	0	0		no exact hit	exclude overlap
+O40	BMS1P14	25.1	38	False	False	pseudogene	42	0.3370716140976208	5.786013865046058e-07	True			17	0.2775660406408177	0	0	0	0	0		no exact hit	exclude overlap
+O41	LRFN1	25.0	24	False	True	UTR exon	180	0.33350039162623357	5.6623345487637944e-08	True	9		80	0.2660238937394648	0	0	1	0	0		no characterization found	exclude overlap
+O42	LRFN1	25.0	19	False	True	UTR exon	187	0.24825643920304077	7.703867523976828e-10	True	9		85	0.1483803460891482	0	0	1	0	0		no characterization found	exclude overlap
+O43	HS3ST4	24.9	22	False	False	CDS-bearing exon	18	0.8878590671587369	0.9240832094960465	False	1		28	0.5730900220805718	0	0	3	0	0		no exact hit	exclude overlap
+O44	WIZ	24.3	25	False	True	UTR exon	209	0.5117638015021351	0.006260825610600362	False	33	0.1958488730017544	94	0.3951845070674722	0	0	11	0	0		no exact hit	exclude overlap
+O45	TLK1	24.0	44	False	False	CDS-bearing exon	1			False	1		2		0	0	4	1	0		no exact hit	exclude overlap
+O46	ENSG00000296881	23.9	44	True	True		11	0.35753112508052787	0.012211191423106985	False	5		7		0	0	0	0	0		no exact hit	selection unsupported
+O47	ENSG00000287083	23.9	32	True	True		2			False	1		2		0	0	0	0	0		no exact hit	insufficient taxa
+O48	IGDCC4	23.9	39	False	False	CDS-bearing exon	1			False	5		92	1.3812504138704471	0	0	1	0	0		no exact hit	exclude overlap
+O49	ZNF705G	23.7	24	False	False	CDS-bearing exon|UTR exon	3			False			2		0	0	1	0	0		no exact hit	exclude overlap
+O50	RREB1	23.7	75	False	True	UTR exon	79	1.0811530764119217	1.0	False	9		2		0	0	8	0	0		no exact hit	exclude overlap

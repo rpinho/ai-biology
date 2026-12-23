@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "O01",
+    "chrom": "chr6",
+    "strand": "+",
+    "blocks": [
+      [
+        167996930,
+        167996948
+      ],
+      [
+        167999231,
+        167999320
+      ],
+      [
+        168017972,
+        168017988
+      ]
+    ],
+    "gene": "KIF25",
+    "gene_id": "ENSG00000125337.23",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000955753.2"
+    ],
+    "aa": "MAAGGRELKRNIRVHCRIRPLLPFDSESDDPVLQSRKQFW",
+    "naa": 40,
+    "cds": "ATGGCAGCTGGAGGACGGGAGCTGAAACGAAATATCAGAGTTCACTGTCGGATTCGTCCTTTGTTGCCTTTTGATAGTGAATCCGACGATCCAGTTTTGCAGAGCAGGAAACAATTCTGGTGA",
+    "pccr_codons": 18,
+    "pccr_frac": 0.45,
+    "rank": 219,
+    "psi": 53.0,
+    "upstream_pccr": 0,
+    "upstream_open": 5,
+    "has_upstream_stop": false,
+    "kozak": "GAGGCGATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O02",
+    "chrom": "chr15",
+    "strand": "+",
+    "blocks": [
+      [
+        22523107,
+        22523201
+      ],
+      [
+        22523346,
+        22523519
+      ]
+    ],
+    "gene": "ENSG00000291003",
+    "gene_id": "ENSG00000291003.2",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000835731.1"
+    ],
+    "aa": "MASQSAGITGMSHHARPIYWFLYENYTGSVTDDSVEPSGTKKDLNDKEKKDEEETPAPIYRAKSILDSWVWGKQPGDLANFGTLERLI",
+    "naa": 88,
+    "cds": "ATGGCTTCCCAAAGTGCTGGGATTACAGGCATGAGCCACCACGCCCGGCCAATATATTGGTTTCTTTATGAAAATTATACTGGATCTGTTACAGATGATAGTGTCGAACCAAGTGGGACAAAGAAAGATCTGAATGACAAAGAGAAAAAAGATGAAGAAGAAACTCCTGCACCTATATATAGGGCCAAGTCAATTCTGGACAGCTGGGTATGGGGCAAGCAACCAGGTGATCTTGCGAATTTTGGCACTTTGGAAAGGTTGATCTGA",
+    "pccr_codons": 42,
+    "pccr_frac": 0.48,
+    "rank": 441,
+    "psi": 48.7,
+    "upstream_pccr": 0,
+    "upstream_open": 6,
+    "has_upstream_stop": true,
+    "kozak": "CCCGCCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O03",
+    "chrom": "chr5",
+    "strand": "+",
+    "blocks": [
+      [
+        170911528,
+        170911678
+      ]
+    ],
+    "gene": "RANBP17",
+    "gene_id": "ENSG00000204764.16",
+    "loc": "dORF",
+    "tx": [
+      "ENST00001108846.1",
+      "ENST00001108847.1",
+      "ENST00001108848.1"
+    ],
+    "aa": "MKVLKLVLNCLNFDFIGSSIGDSTNDLCTVQISTAWRSSKKKVQYEGSS",
+    "naa": 49,
+    "cds": "ATGAAGGTCTTGAAACTGGTCCTTAACTGCCTTAACTTTGACTTCATTGGCAGTTCAATAGGTGATTCTACAAATGATCTTTGCACAGTGCAGATTTCAACAGCTTGGAGATCAAGTAAGAAAAAAGTTCAGTATGAAGGGTCATCATGA",
+    "pccr_codons": 37,
+    "pccr_frac": 0.76,
+    "rank": 527,
+    "psi": 46.2,
+    "upstream_pccr": 4,
+    "upstream_open": 4,
+    "has_upstream_stop": true,
+    "kozak": "CTGGTAATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O04",
+    "chrom": "chr22",
+    "strand": "+",
+    "blocks": [
+      [
+        45328194,
+        45328377
+      ]
+    ],
+    "gene": "FAM118A",
+    "gene_id": "ENSG00000100376.14",
+    "loc": "dORF",
+    "tx": [
+      "ENST00001116083.1"
+    ],
+    "aa": "MESLDLKDKTKVWAGGAGGLWPAAEQAHGVPGLEGQDQGMGWGCGRPLAGGRTSPWSPWT",
+    "naa": 60,
+    "cds": "ATGGAGTCCCTGGACTTGAAGGACAAGACCAAGGTATGGGCTGGGGGTGCGGGAGGTCTTTGGCCGGCGGCAGAACAAGCCCATGGAGTCCCTGGACTTGAAGGACAAGACCAAGGTATGGGCTGGGGGTGCGGGAGGCCTTTGGCCGGCGGCAGAACAAGCCCATGGAGTCCCTGGACTTGA",
+    "pccr_codons": 12,
+    "pccr_frac": 0.2,
+    "rank": 222,
+    "psi": 44.3,
+    "upstream_pccr": 8,
+    "upstream_open": 21,
+    "has_upstream_stop": true,
+    "kozak": "AAGCCCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O05",
+    "chrom": "chr6",
+    "strand": "+",
+    "blocks": [
+      [
+        130019132,
+        130019237
+      ],
+      [
+        130022226,
+        130022235
+      ]
+    ],
+    "gene": "L3MBTL3",
+    "gene_id": "ENSG00000198945.10",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000858924.2",
+      "ENST00000858930.2"
+    ],
+    "aa": "MRVAPSPAPPELVTLVAFVTPGAGWGSAAAPGSTGNP",
+    "naa": 37,
+    "cds": "ATGCGTGTGGCCCCCTCCCCCGCGCCCCCCGAGCTTGTCACTTTGGTCGCTTTCGTGACACCGGGCGCGGGGTGGGGGAGCGCGGCGGCGCCGGGCTCCACCGGGAACCCTTAG",
+    "pccr_codons": 35,
+    "pccr_frac": 0.95,
+    "rank": 2141,
+    "psi": 39.9,
+    "upstream_pccr": 5,
+    "upstream_open": 25,
+    "has_upstream_stop": false,
+    "kozak": "GGCGGGATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O06",
+    "chrom": "chr17",
+    "strand": "+",
+    "blocks": [
+      [
+        57256459,
+        57256564
+      ]
+    ],
+    "gene": "MSI2",
+    "gene_id": "ENSG00000153944.14",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001126625.1",
+      "ENST00001121027.1",
+      "ENST00000990805.1",
+      "ENST00001108114.1",
+      "ENST00001121026.1",
+      "ENST00001121025.1",
+      "ENST00000990804.1",
+      "ENST00000902712.2",
+      "ENST00000902711.2",
+      "ENST00001061563.1",
+      "ENST00000902710.2",
+      "ENST00000902708.2",
+      "ENST00000990800.1",
+      "ENST00000940605.2",
+      "ENST00000902709.2",
+      "ENST00000851004.2",
+      "ENST00000674522.3",
+      "ENST00000674964.2",
+      "ENST00000990799.1",
+      "ENST00001138328.1"
+    ],
+    "aa": "MGVGRRRGRGGDGPGGRGRGGVRGSGAELSRAHV",
+    "naa": 34,
+    "cds": "ATGGGGGTGGGGAGGAGGAGGGGGAGAGGTGGGGATGGGCCGGGGGGGCGGGGACGGGGGGGTGTGCGAGGCAGCGGGGCTGAGCTAAGCCGAGCCCACGTGTGA",
+    "pccr_codons": 34,
+    "pccr_frac": 1.0,
+    "rank": 2251,
+    "psi": 37.4,
+    "upstream_pccr": 4,
+    "upstream_open": 4,
+    "has_upstream_stop": false,
+    "kozak": "GAGGAGATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O07",
+    "chrom": "chr13",
+    "strand": "-",
+    "blocks": [
+      [
+        52484252,
+        52484284
+      ],
+      [
+        52597172,
+        52597295
+      ],
+      [
+        52600217,
+        52600281
+      ]
+    ],
+    "gene": "LINC00345",
+    "gene_id": "ENSG00000235660.3",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000740151.1"
+    ],
+    "aa": "MARRGRWRISGSSASFPQCLPGYVVPVIRSSELPSTRPAEEWANVKSSPAAQAAIDLTAGAAGSCFSTPMTW",
+    "naa": 72,
+    "cds": "ATGGCCCGCCGGGGTCGCTGGAGAATCTCAGGGTCATCGGCCTCCTTCCCCCAGTGCCTACCTGGATATGTGGTGCCTGTCATAAGGTCCAGCGAGCTGCCTTCCACGAGACCAGCAGAAGAGTGGGCAAACGTGAAGTCCAGTCCTGCTGCCCAGGCTGCCATTGACCTCACGGCGGGGGCTGCAGGTTCCTGCTTCTCCACGCCAATGACATGGTGA",
+    "pccr_codons": 18,
+    "pccr_frac": 0.25,
+    "rank": 934,
+    "psi": 36.8,
+    "upstream_pccr": 0,
+    "upstream_open": 36,
+    "has_upstream_stop": false,
+    "kozak": "CCAGGGATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O08",
+    "chrom": "chr13",
+    "strand": "-",
+    "blocks": [
+      [
+        52552174,
+        52552179
+      ],
+      [
+        52597172,
+        52597295
+      ],
+      [
+        52600217,
+        52600281
+      ]
+    ],
+    "gene": "LINC00345",
+    "gene_id": "ENSG00000235660.3",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000740153.1"
+    ],
+    "aa": "MARRGRWRISGSSASFPQCLPGYVVPVIRSSELPSTRPAEEWANVKSSPAAQAAIDLTAGAAG",
+    "naa": 63,
+    "cds": "ATGGCCCGCCGGGGTCGCTGGAGAATCTCAGGGTCATCGGCCTCCTTCCCCCAGTGCCTACCTGGATATGTGGTGCCTGTCATAAGGTCCAGCGAGCTGCCTTCCACGAGACCAGCAGAAGAGTGGGCAAACGTGAAGTCCAGTCCTGCTGCCCAGGCTGCCATTGACCTCACGGCGGGGGCTGCAGGGTAG",
+    "pccr_codons": 18,
+    "pccr_frac": 0.29,
+    "rank": 934,
+    "psi": 36.8,
+    "upstream_pccr": 0,
+    "upstream_open": 28,
+    "has_upstream_stop": false,
+    "kozak": "CCAGGGATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O09",
+    "chrom": "chr17",
+    "strand": "-",
+    "blocks": [
+      [
+        653164,
+        653203
+      ]
+    ],
+    "gene": "VPS53",
+    "gene_id": "ENSG00000141252.22",
+    "loc": "dORF",
+    "tx": [
+      "ENST00000576019.7",
+      "ENST00000679961.2",
+      "ENST00000681120.1"
+    ],
+    "aa": "MGIPQIRQLSKR",
+    "naa": 12,
+    "cds": "ATGGGGATTCCGCAGATCCGGCAGCTTTCCAAAAGGTAA",
+    "pccr_codons": 12,
+    "pccr_frac": 1.0,
+    "rank": 926,
+    "psi": 36.5,
+    "upstream_pccr": 2,
+    "upstream_open": 56,
+    "has_upstream_stop": true,
+    "kozak": "AAGTATATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O10",
+    "chrom": "chr2",
+    "strand": "-",
+    "blocks": [
+      [
+        135024732,
+        135024741
+      ],
+      [
+        135030311,
+        135030368
+      ]
+    ],
+    "gene": "MAP3K19",
+    "gene_id": "ENSG00000176601.15",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001143349.1",
+      "ENST00000392915.7"
+    ],
+    "aa": "MQLLQSSWQGDLEQVQHLLRS",
+    "naa": 21,
+    "cds": "ATGCAACTTCTACAAAGTTCATGGCAAGGTGATCTTGAGCAAGTTCAACATTTACTGAGATCCTAA",
+    "pccr_codons": 19,
+    "pccr_frac": 0.9,
+    "rank": 571,
+    "psi": 34.8,
+    "upstream_pccr": 22,
+    "upstream_open": 35,
+    "has_upstream_stop": true,
+    "kozak": "CCCCAAATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O11",
+    "chrom": "chr13",
+    "strand": "-",
+    "blocks": [
+      [
+        30464603,
+        30464876
+      ]
+    ],
+    "gene": "HMGB1",
+    "gene_id": "ENSG00000189403.17",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000897845.2",
+      "ENST00000399489.6",
+      "ENST00001073231.1"
+    ],
+    "aa": "MAECVRQSAARTPPAAAAAPAPSHSHTLSYTHTHTHTHKGKEPYSRSRSPSRRRRRRRRRRAAAIPCAPAPAAAGGASPHFERGFSLRRA",
+    "naa": 90,
+    "cds": "ATGGCCGAGTGTGTGCGCCAGAGCGCGGCTCGCACCCCGCCCGCCGCCGCCGCCGCGCCCGCACCCTCGCACTCACACACTCTCTCATACACACACACACACACACACACACACAAAGGGAAGGAGCCATATTCTCGCTCGCGCTCGCCCTCGCGGCGGCGGCGGCGCAGGCGGAGAAGACGCGCAGCGGCCATTCCGTGCGCGCCGGCCCCGGCGGCCGCGGGCGGAGCCAGCCCCCATTTCGAGCGGGGCTTCTCCCTGCGCCGAGCCTGA",
+    "pccr_codons": 65,
+    "pccr_frac": 0.72,
+    "rank": 3616,
+    "psi": 34.6,
+    "upstream_pccr": 116,
+    "upstream_open": 121,
+    "has_upstream_stop": false,
+    "kozak": "GCCGTAATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O12",
+    "chrom": "chr13",
+    "strand": "-",
+    "blocks": [
+      [
+        30463682,
+        30463694
+      ],
+      [
+        30465072,
+        30465153
+      ]
+    ],
+    "gene": "HMGB1",
+    "gene_id": "ENSG00000189403.17",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000399494.5",
+      "ENST00000998935.1",
+      "ENST00000998936.1"
+    ],
+    "aa": "MADSGPALLAGEKTRRAGGGAGRSSSEKNN",
+    "naa": 30,
+    "cds": "ATGGCTGACTCGGGCCCGGCGCTGCTGGCTGGAGAGAAAACAAGGCGGGCGGGCGGGGGAGCTGGGCGCAGCAGTTCCGAGAAAAATAACTAA",
+    "pccr_codons": 27,
+    "pccr_frac": 0.9,
+    "rank": 3339,
+    "psi": 33.8,
+    "upstream_pccr": 24,
+    "upstream_open": 29,
+    "has_upstream_stop": false,
+    "kozak": "TGGAACATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O13",
+    "chrom": "chr16",
+    "strand": "-",
+    "blocks": [
+      [
+        3880123,
+        3880174
+      ]
+    ],
+    "gene": "CREBBP",
+    "gene_id": "ENSG00000005339.16",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000262367.10",
+      "ENST00000382070.8",
+      "ENST00001140266.1"
+    ],
+    "aa": "MRGPRPAAAAAAGGGR",
+    "naa": 16,
+    "cds": "ATGAGGGGGCCGCGGCCGGCGGCGGCGGCGGCGGCCGGGGGCGGGCGGTGA",
+    "pccr_codons": 16,
+    "pccr_frac": 1.0,
+    "rank": 4741,
+    "psi": 32.7,
+    "upstream_pccr": 168,
+    "upstream_open": 179,
+    "has_upstream_stop": false,
+    "kozak": "CAGGGGATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O14",
+    "chrom": "chr11",
+    "strand": "-",
+    "blocks": [
+      [
+        5514594,
+        5514714
+      ]
+    ],
+    "gene": "UBQLNL",
+    "gene_id": "ENSG00000175518.8",
+    "loc": "dORF",
+    "tx": [
+      "ENST00000380184.2",
+      "ENST00000673910.1"
+    ],
+    "aa": "MDSLQAMGFGNHHANLQALIATEGDTNAAIRKLKRSQRF",
+    "naa": 39,
+    "cds": "ATGGATTCTCTCCAGGCCATGGGATTTGGGAACCACCATGCCAATCTACAGGCACTCATTGCTACTGAAGGGGACACCAATGCTGCTATCCGCAAGCTCAAGAGATCCCAGAGATTCTAA",
+    "pccr_codons": 26,
+    "pccr_frac": 0.67,
+    "rank": 197,
+    "psi": 32.4,
+    "upstream_pccr": 38,
+    "upstream_open": 102,
+    "has_upstream_stop": true,
+    "kozak": "AAACAGATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O15",
+    "chrom": "chr15",
+    "strand": "-",
+    "blocks": [
+      [
+        84485264,
+        84485396
+      ],
+      [
+        84486570,
+        84486693
+      ]
+    ],
+    "gene": "ENSG00000310306",
+    "gene_id": "ENSG00000310306.1",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000848933.1",
+      "ENST00000848939.1",
+      "ENST00000848938.1",
+      "ENST00000848943.1",
+      "ENST00000848937.1",
+      "ENST00000848935.1",
+      "ENST00000848945.1",
+      "ENST00000848942.1"
+    ],
+    "aa": "MALTDIDLQLQFSMSQPEALLLLAAGPADHLLLQLYSGHLQNTEHLPGLPVPEQLAWLPSVTSRNFAKLRGTDQRILSYPLFQG",
+    "naa": 84,
+    "cds": "ATGGCTCTGACTGACATAGACCTGCAGCTGCAGTTCTCCATGTCCCAACCCGAAGCCCTCCTTCTCCTGGCAGCAGGCCCAGCTGACCACCTCCTGCTGCAGCTCTACTCTGGACACCTGCAGAACACAGAGCATCTGCCTGGGCTCCCTGTCCCTGAACAGTTAGCCTGGCTTCCTTCAGTGACCTCGAGAAACTTTGCCAAACTTAGGGGGACTGATCAACGGATTCTCAGTTACCCATTATTCCAGGGGTGA",
+    "pccr_codons": 41,
+    "pccr_frac": 0.49,
+    "rank": 2174,
+    "psi": 32.3,
+    "upstream_pccr": 8,
+    "upstream_open": 8,
+    "has_upstream_stop": true,
+    "kozak": "GTGGCCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O16",
+    "chrom": "chr4",
+    "strand": "-",
+    "blocks": [
+      [
+        576171,
+        576222
+      ]
+    ],
+    "gene": "TMEM271",
+    "gene_id": "ENSG00000273238.3",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000610212.3"
+    ],
+    "aa": "MRAPAAAARAREDAGG",
+    "naa": 16,
+    "cds": "ATGCGGGCTCCGGCGGCGGCGGCGCGGGCCCGGGAGGACGCGGGAGGATGA",
+    "pccr_codons": 16,
+    "pccr_frac": 1.0,
+    "rank": 9410,
+    "psi": 32.0,
+    "upstream_pccr": 5,
+    "upstream_open": 24,
+    "has_upstream_stop": false,
+    "kozak": "CGGAGGATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O17",
+    "chrom": "chr12",
+    "strand": "-",
+    "blocks": [
+      [
+        112410337,
+        112410405
+      ],
+      [
+        112411300,
+        112411331
+      ]
+    ],
+    "gene": "RPL6",
+    "gene_id": "ENSG00000089009.18",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001096285.1",
+      "ENST00000955984.2",
+      "ENST00000551291.6"
+    ],
+    "aa": "MEENGKRKLEDRVSFCRPGRRTGMRKAMYKRK",
+    "naa": 32,
+    "cds": "ATGGAGGAAAATGGAAAACGCAAGCTAGAAGACAGAGTCTCATTCTGTAGGCCAGGCCGGAGGACGGGAATGAGAAAGGCCATGTACAAGAGGAAGTAG",
+    "pccr_codons": 8,
+    "pccr_frac": 0.25,
+    "rank": 1624,
+    "psi": 31.4,
+    "upstream_pccr": 0,
+    "upstream_open": 9,
+    "has_upstream_stop": true,
+    "kozak": "AAACGAATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O18",
+    "chrom": "chr3",
+    "strand": "+",
+    "blocks": [
+      [
+        53494772,
+        53494835
+      ]
+    ],
+    "gene": "CACNA1D",
+    "gene_id": "ENSG00000157388.21",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000636627.3",
+      "ENST00000636938.2",
+      "ENST00000481478.3",
+      "ENST00000288139.11",
+      "ENST00000350061.11"
+    ],
+    "aa": "MGGAPSGPGGRAGITAASLR",
+    "naa": 20,
+    "cds": "ATGGGGGGAGCGCCGAGCGGCCCCGGCGGCCGGGCCGGCATCACCGCGGCGTCTCTCCGCTAG",
+    "pccr_codons": 13,
+    "pccr_frac": 0.65,
+    "rank": 8778,
+    "psi": 31.3,
+    "upstream_pccr": 60,
+    "upstream_open": 60,
+    "has_upstream_stop": false,
+    "kozak": "GCGGGCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O19",
+    "chrom": "chr3",
+    "strand": "+",
+    "blocks": [
+      [
+        120367958,
+        120368085
+      ],
+      [
+        120405920,
+        120406054
+      ]
+    ],
+    "gene": "BTNL12P",
+    "gene_id": "ENSG00000293512.2",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000732431.1"
+    ],
+    "aa": "MNGFYRVFSILKYPVKLNEKYLCHITETDVNNQLFRIIHKYPSSLMLLPWERISFPMLLSRWLPRWCKGFWKKHLSKFLDRRGRCS",
+    "naa": 86,
+    "cds": "ATGAATGGCTTCTACAGGGTGTTCTCCATCCTGAAATACCCTGTCAAGTTAAATGAGAAATATCTCTGCCACATAACAGAGACAGATGTGAACAACCAGCTCTTCAGAATCATCCACAAGTATCCAAGCTCCCTCATGCTGCTGCCCTGGGAAAGGATCAGCTTCCCCATGTTACTTTCAAGATGGCTCCCCAGATGGTGCAAGGGATTCTGGAAGAAACATCTATCCAAATTTCTAGATAGAAGGGGAAGATGTAGCTAA",
+    "pccr_codons": 32,
+    "pccr_frac": 0.37,
+    "rank": 539,
+    "psi": 31.2,
+    "upstream_pccr": 24,
+    "upstream_open": 24,
+    "has_upstream_stop": false,
+    "kozak": "GAGCAGATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O20",
+    "chrom": "chr3",
+    "strand": "+",
+    "blocks": [
+      [
+        120367958,
+        120368165
+      ]
+    ],
+    "gene": "BTNL12P",
+    "gene_id": "ENSG00000293512.2",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000637360.1"
+    ],
+    "aa": "MNGFYRVFSILKYPVKLNEKYLCHITETDVNNQLFRIIHKYPSKCKSERNSESGVHFTTEKSSFINIY",
+    "naa": 68,
+    "cds": "ATGAATGGCTTCTACAGGGTGTTCTCCATCCTGAAATACCCTGTCAAGTTAAATGAGAAATATCTCTGCCACATAACAGAGACAGATGTGAACAACCAGCTCTTCAGAATCATCCACAAGTATCCAAGTAAGTGCAAATCCGAAAGGAACAGTGAAAGTGGGGTGCATTTCACCACAGAAAAGTCATCATTCATTAATATTTACTGA",
+    "pccr_codons": 32,
+    "pccr_frac": 0.47,
+    "rank": 539,
+    "psi": 31.2,
+    "upstream_pccr": 24,
+    "upstream_open": 28,
+    "has_upstream_stop": true,
+    "kozak": "GAGCAGATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O21",
+    "chrom": "chr16",
+    "strand": "-",
+    "blocks": [
+      [
+        25086326,
+        25086362
+      ]
+    ],
+    "gene": "LCMT1-AS1",
+    "gene_id": "ENSG00000260448.8",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000563962.6"
+    ],
+    "aa": "MIVMRKLHSIK",
+    "naa": 11,
+    "cds": "ATGATCGTCATGAGAAAGCTACACAGTATTAAGTAA",
+    "pccr_codons": 11,
+    "pccr_frac": 1.0,
+    "rank": 1060,
+    "psi": 30.5,
+    "upstream_pccr": 6,
+    "upstream_open": 6,
+    "has_upstream_stop": true,
+    "kozak": "TTTCAAATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O22",
+    "chrom": "chr8",
+    "strand": "-",
+    "blocks": [
+      [
+        118111824,
+        118111890
+      ]
+    ],
+    "gene": "EXT1",
+    "gene_id": "ENSG00000182197.14",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001134727.1"
+    ],
+    "aa": "MDEVSAVVSGMECVSVTFRTG",
+    "naa": 21,
+    "cds": "ATGGATGAGGTCAGCGCTGTCGTGTCGGGAATGGAATGTGTAAGTGTAACATTCAGAACCGGGTAA",
+    "pccr_codons": 21,
+    "pccr_frac": 1.0,
+    "rank": 9045,
+    "psi": 30.5,
+    "upstream_pccr": 3,
+    "upstream_open": 3,
+    "has_upstream_stop": false,
+    "kozak": "GCGTGGATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O23",
+    "chrom": "chr9",
+    "strand": "-",
+    "blocks": [
+      [
+        134054605,
+        134054714
+      ],
+      [
+        134067944,
+        134068054
+      ]
+    ],
+    "gene": "BRD3",
+    "gene_id": "ENSG00000169925.19",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000884001.2"
+    ],
+    "aa": "MSPARLRRVYYAAGAGEPKRSRPRGPGGDGRRSREANLDCLPRASTSGRFWGRSRLLPWQSCCLCSEGSLQP",
+    "naa": 72,
+    "cds": "ATGAGCCCTGCTCGGCTCCGGCGCGTCTATTATGCTGCCGGGGCCGGCGAGCCAAAGAGGAGCCGGCCGCGCGGGCCGGGAGGGGACGGCCGCCGGAGCCGCGAGGCCAATCTTGACTGTCTGCCCCGAGCGTCTACAAGTGGCCGGTTCTGGGGCCGGAGCCGGCTCCTCCCATGGCAGAGCTGCTGCCTGTGCTCCGAGGGGAGCCTCCAGCCGTGA",
+    "pccr_codons": 36,
+    "pccr_frac": 0.5,
+    "rank": 11398,
+    "psi": 30.5,
+    "upstream_pccr": 23,
+    "upstream_open": 23,
+    "has_upstream_stop": false,
+    "kozak": "CAGCGCATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O24",
+    "chrom": "chr19",
+    "strand": "+",
+    "blocks": [
+      [
+        44088577,
+        44088700
+      ]
+    ],
+    "gene": "ZNF284",
+    "gene_id": "ENSG00000186026.9",
+    "loc": "dORF",
+    "tx": [
+      "ENST00000929281.1",
+      "ENST00000929282.2",
+      "ENST00001140044.1",
+      "ENST00000929283.2",
+      "ENST00000421176.4",
+      "ENST00000929284.2",
+      "ENST00000851662.2",
+      "ENST00000851663.2"
+    ],
+    "aa": "MHKRIYTGEKPWKCGDCGTCFSQGSHLQIQCLFCRETLIM",
+    "naa": 40,
+    "cds": "ATGCATAAGAGGATCTACACTGGAGAAAAACCATGGAAGTGTGGAGATTGTGGTACATGCTTCAGTCAGGGCTCACATCTTCAAATTCAGTGTCTGTTCTGTAGAGAAACCTTAATAATGTGA",
+    "pccr_codons": 17,
+    "pccr_frac": 0.42,
+    "rank": 484,
+    "psi": 30.0,
+    "upstream_pccr": 0,
+    "upstream_open": 25,
+    "has_upstream_stop": true,
+    "kozak": "GCTGATATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O25",
+    "chrom": "chr8",
+    "strand": "+",
+    "blocks": [
+      [
+        64580540,
+        64580723
+      ]
+    ],
+    "gene": "BHLHE22",
+    "gene_id": "ENSG00000180828.3",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000321870.3"
+    ],
+    "aa": "MVSPSSQHHRLETKKKKKRRRRARGKAKKKKKEGERAPGSTRTDARTSSGAQLARVCGAA",
+    "naa": 60,
+    "cds": "ATGGTGAGCCCCAGCAGCCAGCACCATCGGCTGGAGACGAAGAAGAAGAAGAAGAGGAGGCGGCGAGCGCGGGGGAAGGCGAAAAAGAAAAAGAAAGAAGGGGAGAGGGCTCCCGGCAGCACCAGGACCGACGCGCGCACCAGCTCCGGAGCCCAGCTCGCGCGCGTCTGTGGGGCCGCCTGA",
+    "pccr_codons": 38,
+    "pccr_frac": 0.63,
+    "rank": 7480,
+    "psi": 29.8,
+    "upstream_pccr": 55,
+    "upstream_open": 58,
+    "has_upstream_stop": false,
+    "kozak": "CGGCCCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O26",
+    "chrom": "chr16",
+    "strand": "-",
+    "blocks": [
+      [
+        73058892,
+        73059111
+      ]
+    ],
+    "gene": "ZFHX3",
+    "gene_id": "ENSG00000140836.18",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000397992.5"
+    ],
+    "aa": "MKHMRTELITAIFCRKLISRIKIQRLFFLFTHQLPLPARPLRPLQPPPPPPPPPPPPGRSRRRRLLCIPITA",
+    "naa": 72,
+    "cds": "ATGAAGCACATGCGCACTGAATTAATCACAGCCATTTTTTGCAGGAAACTAATTAGCAGAATAAAGATCCAAAGACTTTTTTTTCTTTTCACTCATCAGCTCCCACTTCCAGCGCGTCCCCTCCGACCGCTGCAGCCGCCACCGCCGCCGCCTCCTCCTCCTCCTCCTCCCGGCCGCAGCCGCCGCCGCCGCCTGCTTTGCATCCCAATTACAGCCTAG",
+    "pccr_codons": 34,
+    "pccr_frac": 0.47,
+    "rank": 10798,
+    "psi": 29.2,
+    "upstream_pccr": 0,
+    "upstream_open": 14,
+    "has_upstream_stop": true,
+    "kozak": "TGGGTAATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O27",
+    "chrom": "chr4",
+    "strand": "+",
+    "blocks": [
+      [
+        56909318,
+        56909471
+      ]
+    ],
+    "gene": "REST",
+    "gene_id": "ENSG00000084093.21",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000931530.2",
+      "ENST00000675105.1",
+      "ENST00000675341.2"
+    ],
+    "aa": "MPISVRNAAAEAGAGGSSTEEFVQHVGLSGCAWTVFLTIVKIPFGVAVRG",
+    "naa": 50,
+    "cds": "ATGCCTATTTCAGTTAGGAATGCCGCCGCCGAGGCAGGCGCTGGTGGCAGCAGCACGGAGGAATTCGTGCAGCACGTTGGGCTTTCGGGCTGTGCCTGGACGGTCTTCCTAACAATCGTTAAAATTCCATTTGGGGTGGCAGTTAGGGGTTAG",
+    "pccr_codons": 17,
+    "pccr_frac": 0.34,
+    "rank": 720,
+    "psi": 28.5,
+    "upstream_pccr": 0,
+    "upstream_open": 4,
+    "has_upstream_stop": true,
+    "kozak": "GGCCGAATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O28",
+    "chrom": "chr3",
+    "strand": "+",
+    "blocks": [
+      [
+        42654570,
+        42654672
+      ]
+    ],
+    "gene": "ZBTB47",
+    "gene_id": "ENSG00000114853.16",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000680014.2",
+      "ENST00000889822.2",
+      "ENST00000889823.2"
+    ],
+    "aa": "MVAGPCAGAAPSAALHGAALAWPPGAARSRGAL",
+    "naa": 33,
+    "cds": "ATGGTCGCGGGGCCCTGCGCGGGGGCGGCCCCCAGCGCGGCGCTTCATGGAGCGGCCCTGGCCTGGCCGCCGGGGGCAGCGCGATCCCGCGGGGCCCTGTGA",
+    "pccr_codons": 15,
+    "pccr_frac": 0.45,
+    "rank": 10099,
+    "psi": 28.1,
+    "upstream_pccr": 33,
+    "upstream_open": 33,
+    "has_upstream_stop": false,
+    "kozak": "GGGGCCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O29",
+    "chrom": "chr10",
+    "strand": "+",
+    "blocks": [
+      [
+        133088816,
+        133088849
+      ]
+    ],
+    "gene": "ADGRA1",
+    "gene_id": "ENSG00000197177.18",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001123129.1",
+      "ENST00001141384.1",
+      "ENST00000392607.8"
+    ],
+    "aa": "MEAGGEQGAT",
+    "naa": 10,
+    "cds": "ATGGAGGCTGGCGGGGAGCAGGGCGCCACCTGA",
+    "pccr_codons": 10,
+    "pccr_frac": 1.0,
+    "rank": 1262,
+    "psi": 27.7,
+    "upstream_pccr": 1,
+    "upstream_open": 77,
+    "has_upstream_stop": true,
+    "kozak": "GAGGCCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O30",
+    "chrom": "chr12",
+    "strand": "+",
+    "blocks": [
+      [
+        78863850,
+        78864096
+      ]
+    ],
+    "gene": "SYT1",
+    "gene_id": "ENSG00000067715.17",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000918196.1"
+    ],
+    "aa": "MLHLTQVYKLIGRCNGNSQCTLHGLAAAADGWSRAPGPTYGTELLLPHLGSTAPFAGSPQASSKAQLIPPPLPTRNPRRTA",
+    "naa": 81,
+    "cds": "ATGTTGCACTTGACCCAAGTGTACAAACTTATTGGTCGCTGCAATGGAAACTCCCAGTGCACTCTCCACGGCCTGGCAGCCGCCGCTGATGGGTGGAGTCGCGCTCCCGGCCCCACCTATGGGACGGAGCTGCTTCTCCCGCATCTCGGCTCCACCGCACCCTTCGCGGGAAGTCCCCAGGCTTCCAGCAAAGCTCAGCTTATCCCGCCCCCGCTTCCAACCCGGAACCCCAGAAGAACAGCATGA",
+    "pccr_codons": 11,
+    "pccr_frac": 0.14,
+    "rank": 1946,
+    "psi": 27.2,
+    "upstream_pccr": 0,
+    "upstream_open": 8,
+    "has_upstream_stop": true,
+    "kozak": "CCAACAATGT",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O31",
+    "chrom": "chr2",
+    "strand": "-",
+    "blocks": [
+      [
+        219060862,
+        219060979
+      ]
+    ],
+    "gene": "IHH",
+    "gene_id": "ENSG00000163501.8",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001144799.1",
+      "ENST00001116127.1"
+    ],
+    "aa": "MGRVRSARGPSPDLFHFPSHSAPGCAADGSSSRSARAA",
+    "naa": 38,
+    "cds": "ATGGGTAGGGTGCGGTCTGCGCGGGGCCCGAGCCCGGATCTCTTCCATTTCCCCTCTCACTCGGCCCCGGGCTGCGCCGCAGACGGCAGCAGCTCCCGCTCCGCCCGAGCCGCCTGA",
+    "pccr_codons": 11,
+    "pccr_frac": 0.29,
+    "rank": 9419,
+    "psi": 27.1,
+    "upstream_pccr": 0,
+    "upstream_open": 28,
+    "has_upstream_stop": false,
+    "kozak": "AGGGACATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O32",
+    "chrom": "chr8",
+    "strand": "-",
+    "blocks": [
+      [
+        80485434,
+        80485524
+      ]
+    ],
+    "gene": "ENSG00000251867",
+    "gene_id": "ENSG00000251867.4",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000605948.2"
+    ],
+    "aa": "MGVTSPAANQITPVVFILLQPPCEYYSMS",
+    "naa": 29,
+    "cds": "ATGGGTGTTACATCACCAGCAGCCAATCAGATAACTCCAGTCGTGTTTATACTTCTACAACCACCTTGTGAGTATTACAGTATGTCATAA",
+    "pccr_codons": 14,
+    "pccr_frac": 0.48,
+    "rank": 2404,
+    "psi": 26.9,
+    "upstream_pccr": 12,
+    "upstream_open": 12,
+    "has_upstream_stop": true,
+    "kozak": "ATTGACATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O33",
+    "chrom": "chr18",
+    "strand": "+",
+    "blocks": [
+      [
+        75211595,
+        75211850
+      ]
+    ],
+    "gene": "TSHZ1",
+    "gene_id": "ENSG00000179981.12",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001132575.1",
+      "ENST00000580243.3"
+    ],
+    "aa": "MTPGSAPRPRALRPQPGAGKRAARPPPPPPERPRARRSMRAAPRGPRRARSPEPAGTRPKLGAPRSCARARGPASPRPANSGGG",
+    "naa": 84,
+    "cds": "ATGACTCCGGGCTCGGCGCCCAGGCCCCGCGCGCTCCGCCCGCAGCCCGGCGCCGGGAAGCGGGCCGCGCGGCCGCCGCCGCCGCCTCCTGAGCGGCCCCGGGCGCGGCGGTCCATGCGAGCGGCTCCCCGCGGTCCGCGGCGCGCCCGGAGCCCGGAGCCCGCGGGGACGAGGCCAAAGTTGGGCGCGCCGCGGAGTTGCGCCCGCGCCCGGGGCCCCGCGTCCCCGCGCCCCGCGAACTCCGGCGGCGGCTGA",
+    "pccr_codons": 61,
+    "pccr_frac": 0.73,
+    "rank": 12975,
+    "psi": 26.9,
+    "upstream_pccr": 0,
+    "upstream_open": 99,
+    "has_upstream_stop": true,
+    "kozak": "CCGGGGATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O34",
+    "chrom": "chr18",
+    "strand": "+",
+    "blocks": [
+      [
+        78980144,
+        78980270
+      ]
+    ],
+    "gene": "SALL3",
+    "gene_id": "ENSG00000256463.12",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000925065.2",
+      "ENST00001131967.1",
+      "ENST00000537592.7"
+    ],
+    "aa": "MRGPRSRRRPAPRAARPPGRPAPSPPAAPLMPLPRAGPERR",
+    "naa": 41,
+    "cds": "ATGCGCGGCCCGCGCAGCCGCCGCCGCCCCGCGCCCCGCGCCGCGCGCCCGCCAGGCCGCCCCGCGCCGTCCCCGCCGGCCGCCCCGCTGATGCCGCTGCCCCGCGCGGGGCCCGAGCGCCGCTAG",
+    "pccr_codons": 41,
+    "pccr_frac": 1.0,
+    "rank": 9800,
+    "psi": 26.6,
+    "upstream_pccr": 4,
+    "upstream_open": 4,
+    "has_upstream_stop": true,
+    "kozak": "AGCCCCATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O35",
+    "chrom": "chr1",
+    "strand": "-",
+    "blocks": [
+      [
+        47997306,
+        47997354
+      ]
+    ],
+    "gene": "TRABD2B",
+    "gene_id": "ENSG00000269113.6",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000606738.3",
+      "ENST00000878671.2",
+      "ENST00000878672.2",
+      "ENST00000878673.2",
+      "ENST00000878674.2",
+      "ENST00001145283.1",
+      "ENST00001020092.1",
+      "ENST00001114091.1",
+      "ENST00001114092.1",
+      "ENST00001114093.1"
+    ],
+    "aa": "MAEPGQRPRGRPPPL",
+    "naa": 15,
+    "cds": "ATGGCGGAGCCCGGGCAGCGGCCGCGCGGCCGCCCGCCGCCCCTCTGA",
+    "pccr_codons": 14,
+    "pccr_frac": 0.93,
+    "rank": 11177,
+    "psi": 26.4,
+    "upstream_pccr": 10,
+    "upstream_open": 10,
+    "has_upstream_stop": false,
+    "kozak": "AGCAGCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O36",
+    "chrom": "chr1",
+    "strand": "-",
+    "blocks": [
+      [
+        166166502,
+        166166736
+      ]
+    ],
+    "gene": "FAM78B",
+    "gene_id": "ENSG00000188859.8",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000338353.5",
+      "ENST00001145814.1",
+      "ENST00000354422.4"
+    ],
+    "aa": "MQRRRRRRLLLLPPRRQTDRALPPPPSPGSMPPPLPPPPLRRGAGGSGPGWAPFLAAPLPSLPSARALEPARAPAAS",
+    "naa": 77,
+    "cds": "ATGCAGCGGCGGCGGCGGCGGCGGCTGCTGCTGCTGCCGCCGCGGAGGCAGACAGACCGGGCGCTGCCACCGCCGCCCTCCCCCGGCTCCATGCCGCCGCCGCTGCCGCCTCCTCCTCTCCGGCGAGGGGCGGGGGGCTCCGGCCCGGGGTGGGCACCATTCCTCGCAGCGCCGCTCCCCTCCCTGCCCTCCGCCCGGGCGCTGGAGCCGGCGAGGGCACCCGCCGCCTCCTAG",
+    "pccr_codons": 37,
+    "pccr_frac": 0.48,
+    "rank": 13711,
+    "psi": 26.2,
+    "upstream_pccr": 2,
+    "upstream_open": 33,
+    "has_upstream_stop": false,
+    "kozak": "TGGTTCATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O37",
+    "chrom": "chr3",
+    "strand": "+",
+    "blocks": [
+      [
+        156291386,
+        156291470
+      ]
+    ],
+    "gene": "KCNAB1",
+    "gene_id": "ENSG00000169282.20",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000302490.13"
+    ],
+    "aa": "MLRAPVEHPACGPGDAGGASCGKPALI",
+    "naa": 27,
+    "cds": "ATGCTCCGCGCGCCAGTTGAGCATCCTGCCTGTGGTCCAGGGGATGCTGGCGGCGCATCTTGCGGTAAGCCTGCGCTGATTTGA",
+    "pccr_codons": 16,
+    "pccr_frac": 0.59,
+    "rank": 1244,
+    "psi": 25.3,
+    "upstream_pccr": 0,
+    "upstream_open": 4,
+    "has_upstream_stop": true,
+    "kozak": "CTTGGGATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O38",
+    "chrom": "chr12",
+    "strand": "+",
+    "blocks": [
+      [
+        45729713,
+        45729794
+      ]
+    ],
+    "gene": "ARID2",
+    "gene_id": "ENSG00000189079.20",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001129925.1",
+      "ENST00001012472.1",
+      "ENST00001111746.1",
+      "ENST00000422737.8",
+      "ENST00000851072.1",
+      "ENST00000859902.2",
+      "ENST00000859903.2",
+      "ENST00000956309.2",
+      "ENST00000334344.11"
+    ],
+    "aa": "MTEPRRRRPRNGLRALVGSAGSGGRF",
+    "naa": 26,
+    "cds": "ATGACTGAGCCCCGCCGCCGCCGGCCGAGGAATGGGCTCCGGGCTCTGGTAGGAAGCGCTGGGAGCGGGGGGCGCTTTTAA",
+    "pccr_codons": 25,
+    "pccr_frac": 0.96,
+    "rank": 10560,
+    "psi": 25.3,
+    "upstream_pccr": 24,
+    "upstream_open": 50,
+    "has_upstream_stop": true,
+    "kozak": "CGGCCCATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O39",
+    "chrom": "chr16",
+    "strand": "+",
+    "blocks": [
+      [
+        31709495,
+        31709558
+      ]
+    ],
+    "gene": "ENSG00000290927",
+    "gene_id": "ENSG00000290927.2",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000562354.2"
+    ],
+    "aa": "MASVLEQLQVIGDVLFILLS",
+    "naa": 20,
+    "cds": "ATGGCCAGCGTCTTGGAGCAGCTCCAGGTCATCGGTGATGTCCTCTTCATTCTTCTCAGCTGA",
+    "pccr_codons": 12,
+    "pccr_frac": 0.6,
+    "rank": 1498,
+    "psi": 25.1,
+    "upstream_pccr": 3,
+    "upstream_open": 17,
+    "has_upstream_stop": true,
+    "kozak": "CCCAGTATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O40",
+    "chrom": "chr9",
+    "strand": "-",
+    "blocks": [
+      [
+        40577842,
+        40577881
+      ],
+      [
+        40578183,
+        40578261
+      ]
+    ],
+    "gene": "BMS1P14",
+    "gene_id": "ENSG00000289843.2",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000808708.1"
+    ],
+    "aa": "MFDAEYDEGESTYFDDLKGEMQKEAQCKPMLPIPIAAP",
+    "naa": 38,
+    "cds": "ATGTTTGATGCAGAATATGATGAAGGAGAAAGCACATATTTTGATGATCTTAAAGGAGAAATGCAGAAAGAAGCACAGTGCAAGCCAATGCTGCCTATTCCGATCGCTGCTCCCTGA",
+    "pccr_codons": 26,
+    "pccr_frac": 0.68,
+    "rank": 3627,
+    "psi": 25.1,
+    "upstream_pccr": 17,
+    "upstream_open": 27,
+    "has_upstream_stop": true,
+    "kozak": "AAGGAGATGT",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O41",
+    "chrom": "chr19",
+    "strand": "-",
+    "blocks": [
+      [
+        39318339,
+        39318358
+      ],
+      [
+        39320792,
+        39320848
+      ]
+    ],
+    "gene": "LRFN1",
+    "gene_id": "ENSG00000128011.7",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000248668.5",
+      "ENST00000923094.2",
+      "ENST00001136356.1",
+      "ENST00001116154.1"
+    ],
+    "aa": "MARSEAAAAGPGPGPPRAGCWPRP",
+    "naa": 24,
+    "cds": "ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGCTGGCCCAGGCCCTGA",
+    "pccr_codons": 18,
+    "pccr_frac": 0.75,
+    "rank": 14712,
+    "psi": 25.0,
+    "upstream_pccr": 5,
+    "upstream_open": 5,
+    "has_upstream_stop": false,
+    "kozak": "CCCACCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O42",
+    "chrom": "chr19",
+    "strand": "-",
+    "blocks": [
+      [
+        39320788,
+        39320848
+      ]
+    ],
+    "gene": "LRFN1",
+    "gene_id": "ENSG00000128011.7",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000948095.2"
+    ],
+    "aa": "MARSEAAAAGPGPGPPRAG",
+    "naa": 19,
+    "cds": "ATGGCGCGGAGCGAGGCAGCGGCGGCGGGGCCGGGCCCGGGGCCCCCCCGGGCTGGGTGA",
+    "pccr_codons": 19,
+    "pccr_frac": 1.0,
+    "rank": 14712,
+    "psi": 25.0,
+    "upstream_pccr": 1,
+    "upstream_open": 1,
+    "has_upstream_stop": false,
+    "kozak": "ACCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O43",
+    "chrom": "chr16",
+    "strand": "+",
+    "blocks": [
+      [
+        25692283,
+        25692352
+      ]
+    ],
+    "gene": "HS3ST4",
+    "gene_id": "ENSG00000182601.7",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000331351.6"
+    ],
+    "aa": "MQPGRLGSGGGGGGGGGGGGGG",
+    "naa": 22,
+    "cds": "ATGCAGCCGGGGCGGCTGGGCAGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGGGGCGGCGGCTGA",
+    "pccr_codons": 22,
+    "pccr_frac": 1.0,
+    "rank": 15786,
+    "psi": 24.9,
+    "upstream_pccr": 17,
+    "upstream_open": 95,
+    "has_upstream_stop": true,
+    "kozak": "CGCTTCATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O44",
+    "chrom": "chr19",
+    "strand": "-",
+    "blocks": [
+      [
+        15449949,
+        15450027
+      ]
+    ],
+    "gene": "WIZ",
+    "gene_id": "ENSG00000011451.23",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000864799.2",
+      "ENST00000864800.2",
+      "ENST00000643092.2",
+      "ENST00000864804.2",
+      "ENST00000926416.2",
+      "ENST00001038766.1",
+      "ENST00001038768.1",
+      "ENST00001141569.1"
+    ],
+    "aa": "MAARRGCRAEVTAARRGGGAAGGAI",
+    "naa": 25,
+    "cds": "ATGGCGGCGCGGCGGGGCTGTCGCGCTGAGGTCACGGCGGCGCGCCGGGGGGGCGGGGCGGCGGGGGGAGCGATTTAA",
+    "pccr_codons": 21,
+    "pccr_frac": 0.84,
+    "rank": 13487,
+    "psi": 24.3,
+    "upstream_pccr": 0,
+    "upstream_open": 3,
+    "has_upstream_stop": false,
+    "kozak": "CCCATCATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O45",
+    "chrom": "chr2",
+    "strand": "-",
+    "blocks": [
+      [
+        171160916,
+        171161051
+      ]
+    ],
+    "gene": "TLK1",
+    "gene_id": "ENSG00000198586.16",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001082225.1",
+      "ENST00000360843.8",
+      "ENST00000879063.2",
+      "ENST00000928546.2",
+      "ENST00000967137.2",
+      "ENST00001054494.1",
+      "ENST00001141893.1",
+      "ENST00001000649.1",
+      "ENST00001054496.1",
+      "ENST00001054495.1",
+      "ENST00001054498.1",
+      "ENST00001111890.1",
+      "ENST00001000651.1",
+      "ENST00001000653.1",
+      "ENST00001000654.1",
+      "ENST00001130207.1"
+    ],
+    "aa": "MPPPPSPWQVPPPSLLPRPPLPPPPPPPLPEAQEPRDSVCTGGA",
+    "naa": 44,
+    "cds": "ATGCCCCCACCCCCCAGCCCCTGGCAGGTCCCTCCCCCAAGCCTGCTCCCGCGGCCGCCGCTGCCGCCGCCGCCGCCGCCGCCGCTACCGGAGGCGCAGGAGCCTCGCGATAGTGTTTGCACAGGCGGCGCGTGA",
+    "pccr_codons": 14,
+    "pccr_frac": 0.32,
+    "rank": 14116,
+    "psi": 24.0,
+    "upstream_pccr": 0,
+    "upstream_open": 10,
+    "has_upstream_stop": true,
+    "kozak": "TTCCCCATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O46",
+    "chrom": "chr15",
+    "strand": "-",
+    "blocks": [
+      [
+        23386219,
+        23386354
+      ]
+    ],
+    "gene": "ENSG00000296881",
+    "gene_id": "ENSG00000296881.1",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000743326.1"
+    ],
+    "aa": "MCHPALAHRDSTSGLLPSGLGYHVSGTSKSVAGLFVQMLPGGKE",
+    "naa": 44,
+    "cds": "ATGTGCCACCCGGCTCTTGCTCACAGAGACAGCACCAGCGGTTTGCTGCCCTCAGGTCTTGGTTACCATGTGTCGGGAACTTCAAAGAGCGTGGCAGGACTGTTCGTCCAGATGCTTCCTGGTGGGAAAGAATGA",
+    "pccr_codons": 18,
+    "pccr_frac": 0.41,
+    "rank": 3543,
+    "psi": 23.9,
+    "upstream_pccr": 0,
+    "upstream_open": 6,
+    "has_upstream_stop": true,
+    "kozak": "TTCCAAATGT",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O47",
+    "chrom": "chr4",
+    "strand": "-",
+    "blocks": [
+      [
+        180057755,
+        180057803
+      ],
+      [
+        180059390,
+        180059441
+      ]
+    ],
+    "gene": "ENSG00000287083",
+    "gene_id": "ENSG00000287083.2",
+    "loc": "lncRNA",
+    "tx": [
+      "ENST00000826565.1"
+    ],
+    "aa": "MPPGRAAAAAARMCEVEEFMISVTKGGKIKRK",
+    "naa": 32,
+    "cds": "ATGCCGCCAGGGAGGGCGGCTGCAGCGGCCGCCCGCATGTGCGAGGTGGAGGAATTCATGATTTCAGTCACAAAAGGGGGAAAAATTAAAAGGAAGTAA",
+    "pccr_codons": 9,
+    "pccr_frac": 0.28,
+    "rank": 4459,
+    "psi": 23.9,
+    "upstream_pccr": 0,
+    "upstream_open": 8,
+    "has_upstream_stop": false,
+    "kozak": "GAGCCCATGC",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O48",
+    "chrom": "chr15",
+    "strand": "-",
+    "blocks": [
+      [
+        65422942,
+        65423062
+      ]
+    ],
+    "gene": "IGDCC4",
+    "gene_id": "ENSG00000103742.14",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000961838.2",
+      "ENST00000961839.2",
+      "ENST00000860245.2",
+      "ENST00001135234.1"
+    ],
+    "aa": "MAMEGRVRRQRPWPPRRPQLGPGPPRPRPRPRRRASPGH",
+    "naa": 39,
+    "cds": "ATGGCGATGGAGGGGCGGGTGAGGCGGCAGCGGCCCTGGCCCCCGCGCCGGCCCCAGCTCGGGCCCGGGCCCCCGAGGCCGCGCCCCCGCCCGCGGCGCCGCGCCTCCCCGGGCCACTGA",
+    "pccr_codons": 25,
+    "pccr_frac": 0.64,
+    "rank": 10359,
+    "psi": 23.9,
+    "upstream_pccr": 0,
+    "upstream_open": 7,
+    "has_upstream_stop": false,
+    "kozak": "CCCAAGATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O49",
+    "chrom": "chr8",
+    "strand": "-",
+    "blocks": [
+      [
+        7363000,
+        7363017
+      ],
+      [
+        7381451,
+        7381509
+      ]
+    ],
+    "gene": "ZNF705G",
+    "gene_id": "ENSG00000215372.6",
+    "loc": "uORF",
+    "tx": [
+      "ENST00000400156.4"
+    ],
+    "aa": "MTLLFLLFLLLGCLIQTASAFLSA",
+    "naa": 24,
+    "cds": "ATGACACTGCTGTTCCTTCTCTTTCTCCTTCTTGGATGTCTGATACAAACAGCCTCAGCTTTTCTTAGTGCCTAA",
+    "pccr_codons": 14,
+    "pccr_frac": 0.58,
+    "rank": 1104,
+    "psi": 23.7,
+    "upstream_pccr": 0,
+    "upstream_open": 20,
+    "has_upstream_stop": true,
+    "kozak": "CCCATCATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  },
+  {
+    "id": "O50",
+    "chrom": "chr6",
+    "strand": "+",
+    "blocks": [
+      [
+        7108272,
+        7108500
+      ]
+    ],
+    "gene": "RREB1",
+    "gene_id": "ENSG00000124782.23",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001108602.1",
+      "ENST00000923509.2"
+    ],
+    "aa": "MSGAALSPRAARRAIPPPPPPPPLPPLFSLSRAAGSANQLPARAAAAPRQQDLMRIHISRPSAGIRPDPRRRVYF",
+    "naa": 75,
+    "cds": "ATGAGCGGGGCAGCCCTCTCCCCTCGGGCTGCGCGCCGGGCCATTCCTCCTCCTCCTCCTCCTCCTCCCCTTCCTCCGCTCTTTTCCCTTTCCCGAGCCGCCGGCTCTGCCAACCAGCTCCCAGCGCGAGCCGCCGCAGCGCCCCGCCAGCAGGACCTGATGCGCATCCATATTAGCCGTCCGAGCGCAGGAATCCGGCCCGACCCGCGCCGCCGAGTTTATTTTTAA",
+    "pccr_codons": 36,
+    "pccr_frac": 0.48,
+    "rank": 2808,
+    "psi": 23.7,
+    "upstream_pccr": 0,
+    "upstream_open": 168,
+    "has_upstream_stop": false,
+    "kozak": "CCAGGGATGA",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  }
+]

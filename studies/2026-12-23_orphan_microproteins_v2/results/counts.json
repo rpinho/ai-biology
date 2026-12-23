@@ -1,0 +1,23 @@
+{
+  "n": 50,
+  "blocks": 66,
+  "strict": 4,
+  "narrow": 13,
+  "tested": 27,
+  "epo_tested": 19,
+  "cactus_tested": 31,
+  "tested_any": 34,
+  "g2": 11,
+  "openprot": 18,
+  "decisions": {
+    "exclude overlap": 46,
+    "screen survivor": 1,
+    "catalogued": 1,
+    "selection unsupported": 1,
+    "insufficient taxa": 1
+  },
+  "lit": {
+    "abstract": 3,
+    "PMC article XML": 19
+  }
+}

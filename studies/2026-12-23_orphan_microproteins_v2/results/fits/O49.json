@@ -1,0 +1,17 @@
+{
+  "intact": {
+    "n": 3,
+    "variable_sites": 2,
+    "masked": 0
+  },
+  "species": [
+    "hg38",
+    "panPan3",
+    "panTro6"
+  ],
+  "ungapped_sensitivity": {
+    "n": 3,
+    "variable_sites": 2,
+    "masked": 0
+  }
+}

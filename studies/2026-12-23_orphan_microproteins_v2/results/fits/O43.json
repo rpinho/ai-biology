@@ -1,0 +1,42 @@
+{
+  "intact": {
+    "n": 18,
+    "variable_sites": 2,
+    "masked": 65,
+    "tree_length": 0.40863000000000005,
+    "omega": 0.8878590671587369,
+    "kappa": 30.000000000000004,
+    "scale": 0.46576669710365526,
+    "logL": -71.91593271051785,
+    "logL_neutral": -71.92047295563614,
+    "LR": 0.009080490236584637,
+    "p": 0.9240832094960465,
+    "converged": true,
+    "at_omega_limit": false
+  },
+  "species": [
+    "hg38",
+    "panPan3",
+    "panTro6",
+    "gorGor6",
+    "ponAbe3",
+    "rheMac10",
+    "HLmacFus1",
+    "HLmacFas6",
+    "chlSab2",
+    "HLsemEnt1",
+    "HLtraFra1",
+    "HLpygNem1",
+    "HLateGeo1",
+    "HLaloPal1",
+    "HLsapApe1",
+    "aotNan1",
+    "HLcalJac4",
+    "HLcalPym1"
+  ],
+  "ungapped_sensitivity": {
+    "n": 1,
+    "variable_sites": 0,
+    "masked": 0
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "O21": [
+    {
+      "id": "33850811",
+      "title": "A long non-coding RNAs expression signature to improve prognostic prediction of Wilms tumor in children.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8039786/fullTextXML",
+      "contexts": [
+        "87507 AC091180.6 ENSG00000262039 \u20122.26552 0.103776 0.303579 LCMT1-AS1 ENSG00000260448 0.651954 1.919288 0.414851 AC226119.1 ENSG000002",
+        "1180.6 ENSG00000262039 \u20122.26552 0.103776 0.303579 LCMT1-AS1 ENSG00000260448 0.651954 1.919288 0.414851 AC226119.1 ENSG00000253917 \u20120.39665 0"
+      ],
+      "peptide_found": false
+    },
+    {
+      "id": "39896887",
+      "title": "The suppression of the SPHK1/S1P/S1PR3 signaling pathway diminishes EGFR activation and increases the sensitivity of non-small cell lung cancer to gefitinib.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11787445/fullTextXML",
+      "contexts": [
+        "0000185338 SOCS1 \u22122.0991291 0.01379917 16 11254417 11256204 ENSG00000260448 LCMT1-AS1 \u22121.8897636 0.0303034 16 25085168 25111555 ENSG00000204",
+        " \u22122.0991291 0.01379917 16 11254417 11256204 ENSG00000260448 LCMT1-AS1 \u22121.8897636 0.0303034 16 25085168 25111555 ENSG00000204219 TCEA3 "
+      ],
+      "peptide_found": false
+    }
+  ],
+  "O39": [
+    {
+      "id": "38575994",
+      "title": "Ginger inhibits the invasion of ovarian cancer cells SKOV3 through CLDN7, CLDN11 and CD274 m6A methylation modifications.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10993429/fullTextXML",
+      "contexts": [
+        "888 chr15 84,840,482 84,840,607 down -3.92 0.01 down CLUHP3 ENST00000562354 chr16 31,709,876 31,709,976 up 2.89 0.02 down MEFV ENST000002195"
+      ],
+      "peptide_found": false
+    }
+  ],
+  "O32": [
+    {
+      "id": "35590387",
+      "title": "Functional genomic analysis delineates regulatory mechanisms of GWAS-identified bipolar disorder risk variants.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9121601/fullTextXML",
+      "contexts": [
+        " ENSG00000240747 KRBOX1 0.000122545 0.009994372 0.234360192 ENSG00000251867 Y_RNA 0.041863676 0.246888247 0.069471479 ENSG00000254510 RP11-8"
+      ],
+      "peptide_found": false
+    },
+    {
+      "id": "30518760",
+      "title": "Long non-coding RNA C5orf66-AS1 promotes cell proliferation in cervical cancer by targeting miR-637/RING1 axis.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6281646/fullTextXML",
+      "contexts": [
+        "0264868, ENSG00000261425, ENSG00000256164, ENSG00000272783, ENSG00000251867, ENSG00000255571 and ENSG00000249082) were selected for qRT-PCR "
+      ],
+      "peptide_found": false
+    }
+  ],
+  "O41": [
+    {
+      "id": "37543562",
+      "title": "Comparative yield of molecular diagnostic algorithms for autism spectrum disorder diagnosis in India: evidence supporting whole exome sequencing as first tier test.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10403833/fullTextXML",
+      "contexts": [
+        "Paternal Likely pathogenic - 11 ASD-045 19 39,805,801 A G \n LRFN1 \n (*612,807) ENST00000248668.4 NM_020862.2 1 c.176T\u2009>\u2009C p.Val59A",
+        "hogenic - 11 ASD-045 19 39,805,801 A G \n LRFN1 \n (*612,807) ENST00000248668.4 NM_020862.2 1 c.176T\u2009>\u2009C p.Val59Ala Het UNK \n De novo \n Likely",
+        "tone modification (light blue) In our cohort, three genes ( LRFN1 ,  UNC13A  and  UNC79 ) were identified as potential novel candi",
+        " as potential novel candidates for ASD. The variant in the  LRFN1  gene was a result of a  de novo  event.  LRFN1  interacts with ",
+        "ant in the  LRFN1  gene was a result of a  de novo  event.  LRFN1  interacts with  DLG4 , a known ASD gene vital in the formation ",
+        " ASD. Due to the direct interaction between the two genes,  LRFN1  could be considered as a potential candidate for ASD, although "
+      ],
+      "peptide_found": false
+    },
+    {
+      "id": "39325116",
+      "title": "An early Transcriptomic Investigation in Adult Patients with Spinal Muscular Atrophy Under Treatment with Nusinersen.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11427494/fullTextXML",
+      "contexts": [
+        "423-5p predicted up do LCN10 hsa-miR-766-3p predicted up do ENSG00000128011 LRFN1 hsa-miR-324-3p validated down Up ENSG00000130881 LRP3 hsa-",
+        " up do LCN10 hsa-miR-766-3p predicted up do ENSG00000128011 LRFN1 hsa-miR-324-3p validated down Up ENSG00000130881 LRP3 hsa-miR-33"
+      ],
+      "peptide_found": false
+    },
+    {
+      "id": "38571892",
+      "title": "Mesenchymal stem cells reverse thymus aging by reprogramming the DNA methylation of thymic epithelial cells.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10988135/fullTextXML",
+      "contexts": [
+        "66392 ENSG00000127990 -32.3784722222222 0.00950903648521135 ENSG00000128011 -20.6728860658992 0.00861580075079421 ENSG00000128016 -18.556701"
+      ],
+      "peptide_found": false
+    }
+  ],
+  "O42": [
+    {
+      "id": "39325116",
+      "title": "An early Transcriptomic Investigation in Adult Patients with Spinal Muscular Atrophy Under Treatment with Nusinersen.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11427494/fullTextXML",
+      "contexts": [
+        "423-5p predicted up do LCN10 hsa-miR-766-3p predicted up do ENSG00000128011 LRFN1 hsa-miR-324-3p validated down Up ENSG00000130881 LRP3 hsa-",
+        " up do LCN10 hsa-miR-766-3p predicted up do ENSG00000128011 LRFN1 hsa-miR-324-3p validated down Up ENSG00000130881 LRP3 hsa-miR-33"
+      ],
+      "peptide_found": false
+    },
+    {
+      "id": "38571892",
+      "title": "Mesenchymal stem cells reverse thymus aging by reprogramming the DNA methylation of thymic epithelial cells.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10988135/fullTextXML",
+      "contexts": [
+        "66392 ENSG00000127990 -32.3784722222222 0.00950903648521135 ENSG00000128011 -20.6728860658992 0.00861580075079421 ENSG00000128016 -18.556701"
+      ],
+      "peptide_found": false
+    }
+  ]
+}

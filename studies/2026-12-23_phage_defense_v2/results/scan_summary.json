@@ -1,0 +1,251 @@
+{
+  "genomes_scanned": 30,
+  "window_bp": 5000,
+  "total_defense_anchors": 359,
+  "total_hk_anchors": 3048,
+  "genes_in_defense_nbhd": 1458,
+  "genes_in_hk_nbhd": 15440,
+  "families_tested": 332,
+  "per_genome": [
+    {
+      "accession": "NC_000853.1",
+      "n_cds": 1871,
+      "defense_anchors": 24,
+      "hk_anchors": 98,
+      "genes_in_defense_nbhd": 50,
+      "genes_in_hk_nbhd": 481
+    },
+    {
+      "accession": "NC_000911.1",
+      "n_cds": 3314,
+      "defense_anchors": 4,
+      "hk_anchors": 101,
+      "genes_in_defense_nbhd": 24,
+      "genes_in_hk_nbhd": 587
+    },
+    {
+      "accession": "NC_000913.3",
+      "n_cds": 4318,
+      "defense_anchors": 16,
+      "hk_anchors": 41,
+      "genes_in_defense_nbhd": 38,
+      "genes_in_hk_nbhd": 366
+    },
+    {
+      "accession": "NC_000964.3",
+      "n_cds": 4237,
+      "defense_anchors": 3,
+      "hk_anchors": 89,
+      "genes_in_defense_nbhd": 8,
+      "genes_in_hk_nbhd": 516
+    },
+    {
+      "accession": "NC_002488.3",
+      "n_cds": 2416,
+      "defense_anchors": 15,
+      "hk_anchors": 103,
+      "genes_in_defense_nbhd": 80,
+      "genes_in_hk_nbhd": 406
+    },
+    {
+      "accession": "NC_002505.1",
+      "n_cds": 2576,
+      "defense_anchors": 10,
+      "hk_anchors": 103,
+      "genes_in_defense_nbhd": 44,
+      "genes_in_hk_nbhd": 503
+    },
+    {
+      "accession": "NC_002516.2",
+      "n_cds": 5572,
+      "defense_anchors": 1,
+      "hk_anchors": 102,
+      "genes_in_defense_nbhd": 2,
+      "genes_in_hk_nbhd": 443
+    },
+    {
+      "accession": "NC_002570.2",
+      "n_cds": 4080,
+      "defense_anchors": 16,
+      "hk_anchors": 108,
+      "genes_in_defense_nbhd": 44,
+      "genes_in_hk_nbhd": 526
+    },
+    {
+      "accession": "NC_002695.2",
+      "n_cds": 5067,
+      "defense_anchors": 13,
+      "hk_anchors": 46,
+      "genes_in_defense_nbhd": 57,
+      "genes_in_hk_nbhd": 342
+    },
+    {
+      "accession": "NC_002939.5",
+      "n_cds": 3426,
+      "defense_anchors": 21,
+      "hk_anchors": 105,
+      "genes_in_defense_nbhd": 69,
+      "genes_in_hk_nbhd": 483
+    },
+    {
+      "accession": "NC_002947.4",
+      "n_cds": 5616,
+      "defense_anchors": 9,
+      "hk_anchors": 108,
+      "genes_in_defense_nbhd": 53,
+      "genes_in_hk_nbhd": 501
+    },
+    {
+      "accession": "NC_003112.2",
+      "n_cds": 2195,
+      "defense_anchors": 10,
+      "hk_anchors": 104,
+      "genes_in_defense_nbhd": 55,
+      "genes_in_hk_nbhd": 479
+    },
+    {
+      "accession": "NC_003198.1",
+      "n_cds": 4660,
+      "defense_anchors": 15,
+      "hk_anchors": 114,
+      "genes_in_defense_nbhd": 69,
+      "genes_in_hk_nbhd": 627
+    },
+    {
+      "accession": "NC_003210.1",
+      "n_cds": 2867,
+      "defense_anchors": 0,
+      "hk_anchors": 97,
+      "genes_in_defense_nbhd": 0,
+      "genes_in_hk_nbhd": 473
+    },
+    {
+      "accession": "NC_003888.3",
+      "n_cds": 7776,
+      "defense_anchors": 10,
+      "hk_anchors": 110,
+      "genes_in_defense_nbhd": 63,
+      "genes_in_hk_nbhd": 527
+    },
+    {
+      "accession": "NC_003909.8",
+      "n_cds": 5263,
+      "defense_anchors": 8,
+      "hk_anchors": 115,
+      "genes_in_defense_nbhd": 47,
+      "genes_in_hk_nbhd": 620
+    },
+    {
+      "accession": "NC_004337.2",
+      "n_cds": 4051,
+      "defense_anchors": 3,
+      "hk_anchors": 90,
+      "genes_in_defense_nbhd": 15,
+      "genes_in_hk_nbhd": 464
+    },
+    {
+      "accession": "NC_004547.2",
+      "n_cds": 4466,
+      "defense_anchors": 15,
+      "hk_anchors": 110,
+      "genes_in_defense_nbhd": 81,
+      "genes_in_hk_nbhd": 535
+    },
+    {
+      "accession": "NC_004663.1",
+      "n_cds": 4761,
+      "defense_anchors": 23,
+      "hk_anchors": 103,
+      "genes_in_defense_nbhd": 96,
+      "genes_in_hk_nbhd": 435
+    },
+    {
+      "accession": "NC_007795.1",
+      "n_cds": 2767,
+      "defense_anchors": 6,
+      "hk_anchors": 95,
+      "genes_in_defense_nbhd": 29,
+      "genes_in_hk_nbhd": 423
+    },
+    {
+      "accession": "NC_009089.1",
+      "n_cds": 3845,
+      "defense_anchors": 15,
+      "hk_anchors": 113,
+      "genes_in_defense_nbhd": 46,
+      "genes_in_hk_nbhd": 496
+    },
+    {
+      "accession": "NC_009792.1",
+      "n_cds": 4297,
+      "defense_anchors": 11,
+      "hk_anchors": 116,
+      "genes_in_defense_nbhd": 48,
+      "genes_in_hk_nbhd": 623
+    },
+    {
+      "accession": "NC_010067.1",
+      "n_cds": 4331,
+      "defense_anchors": 12,
+      "hk_anchors": 114,
+      "genes_in_defense_nbhd": 82,
+      "genes_in_hk_nbhd": 626
+    },
+    {
+      "accession": "NC_010611.1",
+      "n_cds": 3628,
+      "defense_anchors": 2,
+      "hk_anchors": 105,
+      "genes_in_defense_nbhd": 24,
+      "genes_in_hk_nbhd": 530
+    },
+    {
+      "accession": "NC_010729.1",
+      "n_cds": 2029,
+      "defense_anchors": 22,
+      "hk_anchors": 96,
+      "genes_in_defense_nbhd": 102,
+      "genes_in_hk_nbhd": 437
+    },
+    {
+      "accession": "NC_011353.1",
+      "n_cds": 5507,
+      "defense_anchors": 15,
+      "hk_anchors": 115,
+      "genes_in_defense_nbhd": 40,
+      "genes_in_hk_nbhd": 649
+    },
+    {
+      "accession": "NC_013716.1",
+      "n_cds": 4998,
+      "defense_anchors": 16,
+      "hk_anchors": 112,
+      "genes_in_defense_nbhd": 54,
+      "genes_in_hk_nbhd": 605
+    },
+    {
+      "accession": "NC_016856.1",
+      "n_cds": 4629,
+      "defense_anchors": 22,
+      "hk_anchors": 114,
+      "genes_in_defense_nbhd": 58,
+      "genes_in_hk_nbhd": 634
+    },
+    {
+      "accession": "NC_017986.1",
+      "n_cds": 5481,
+      "defense_anchors": 7,
+      "hk_anchors": 108,
+      "genes_in_defense_nbhd": 14,
+      "genes_in_hk_nbhd": 500
+    },
+    {
+      "accession": "NC_020260.1",
+      "n_cds": 4052,
+      "defense_anchors": 15,
+      "hk_anchors": 113,
+      "genes_in_defense_nbhd": 66,
+      "genes_in_hk_nbhd": 603
+    }
+  ]
+}

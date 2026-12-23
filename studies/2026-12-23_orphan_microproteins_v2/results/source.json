@@ -1,0 +1,57 @@
+{
+  "path": "work/orfs_pccr.json",
+  "sha256": "138ff8d6d4df63ff22e1ce9c12957bc7bd1df6ba59caa66d6eeb91c5678b77ed",
+  "raw": 3387,
+  "eligible": 915,
+  "first_excluded": {
+    "chrom": "chr17",
+    "strand": "+",
+    "blocks": [
+      [
+        57256493,
+        57256547
+      ]
+    ],
+    "gene": "MSI2",
+    "gene_id": "ENSG00000153944.14",
+    "loc": "uORF",
+    "tx": [
+      "ENST00001126625.1",
+      "ENST00001121027.1",
+      "ENST00000990805.1",
+      "ENST00001108114.1",
+      "ENST00001121026.1",
+      "ENST00001121025.1",
+      "ENST00000990804.1",
+      "ENST00000902712.2",
+      "ENST00000902711.2",
+      "ENST00001061563.1",
+      "ENST00000902710.2",
+      "ENST00000902708.2",
+      "ENST00000990800.1",
+      "ENST00000940605.2",
+      "ENST00000902709.2",
+      "ENST00000851004.2",
+      "ENST00000674522.3",
+      "ENST00000674964.2",
+      "ENST00000990799.1",
+      "ENST00001138328.1",
+      "ENST00000990803.1"
+    ],
+    "aa": "MGRGGGDGGVCEAAGLS",
+    "naa": 17,
+    "cds": "ATGGGCCGGGGGGGCGGGGACGGGGGGGTGTGCGAGGCAGCGGGGCTGAGCTAA",
+    "pccr_codons": 17,
+    "pccr_frac": 1.0,
+    "rank": 15942,
+    "psi": 23.7,
+    "upstream_pccr": 15,
+    "upstream_open": 15,
+    "has_upstream_stop": false,
+    "kozak": "GTGGGGATGG",
+    "fails": [],
+    "known": [],
+    "pseudo": [],
+    "opp": []
+  }
+}

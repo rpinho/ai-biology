@@ -1,0 +1,5469 @@
+[
+  {
+    "family": "DUF262",
+    "in_defense_nbhd": 10,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 223.853,
+    "fisher_p": 2.22303132641065e-11,
+    "n_genomes": 6,
+    "n_defense_genera": 6,
+    "defense_genera": [
+      "Bacteroides",
+      "Citrobacter",
+      "Escherichia",
+      "Pseudomonas",
+      "Streptomyces",
+      "Vibrio"
+    ],
+    "example_products": [
+      "DUF262 domain-containing protein"
+    ],
+    "bh_q": 7.380464003683358e-09
+  },
+  {
+    "family": "DUF1127",
+    "in_defense_nbhd": 3,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.833,
+    "fisher_p": 0.0023988969164018426,
+    "n_genomes": 4,
+    "n_defense_genera": 2,
+    "defense_genera": [
+      "Escherichia",
+      "Salmonella"
+    ],
+    "example_products": [
+      "DUF1127 domain-containing protein YjiS",
+      "DUF1127 domain-containing protein"
+    ],
+    "bh_q": 0.30875945282181
+  },
+  {
+    "family": "DUF4942",
+    "in_defense_nbhd": 2,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 53.005,
+    "fisher_p": 0.007439986814983373,
+    "n_genomes": 2,
+    "n_defense_genera": 2,
+    "defense_genera": [
+      "Pectobacterium",
+      "Salmonella"
+    ],
+    "example_products": [
+      "DUF4942 domain-containing protein"
+    ],
+    "bh_q": 0.30875945282181
+  },
+  {
+    "family": "DUF1852",
+    "in_defense_nbhd": 2,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 53.005,
+    "fisher_p": 0.007439986814983373,
+    "n_genomes": 2,
+    "n_defense_genera": 2,
+    "defense_genera": [
+      "Acinetobacter",
+      "Pectobacterium"
+    ],
+    "example_products": [
+      "DUF1852 domain-containing protein"
+    ],
+    "bh_q": 0.30875945282181
+  },
+  {
+    "family": "DUF2474",
+    "in_defense_nbhd": 2,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 53.005,
+    "fisher_p": 0.007439986814983373,
+    "n_genomes": 2,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Salmonella"
+    ],
+    "example_products": [
+      "DUF2474 domain-containing protein",
+      "DUF2474 family protein"
+    ],
+    "bh_q": 0.30875945282181
+  },
+  {
+    "family": "DUF3800",
+    "in_defense_nbhd": 2,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 53.005,
+    "fisher_p": 0.007439986814983373,
+    "n_genomes": 2,
+    "n_defense_genera": 2,
+    "defense_genera": [
+      "Bacillus",
+      "Bacteroides"
+    ],
+    "example_products": [
+      "DUF3800 domain-containing protein"
+    ],
+    "bh_q": 0.30875945282181
+  },
+  {
+    "family": "DUF4194",
+    "in_defense_nbhd": 2,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 53.005,
+    "fisher_p": 0.007439986814983373,
+    "n_genomes": 2,
+    "n_defense_genera": 2,
+    "defense_genera": [
+      "Pseudomonas",
+      "Xylella"
+    ],
+    "example_products": [
+      "DUF4194 domain-containing protein"
+    ],
+    "bh_q": 0.30875945282181
+  },
+  {
+    "family": "DUF1240",
+    "in_defense_nbhd": 2,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 53.005,
+    "fisher_p": 0.007439986814983373,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pectobacterium"
+    ],
+    "example_products": [
+      "DUF1240 domain-containing protein"
+    ],
+    "bh_q": 0.30875945282181
+  },
+  {
+    "family": "DUF1493",
+    "in_defense_nbhd": 2,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 21.207,
+    "fisher_p": 0.021037689990472133,
+    "n_genomes": 2,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Cronobacter"
+    ],
+    "example_products": [
+      "DUF1493 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF1661",
+    "in_defense_nbhd": 6,
+    "in_hk_nbhd": 26,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 2.45,
+    "fisher_p": 0.05306962633046567,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Porphyromonas"
+    ],
+    "example_products": [
+      "DUF1661 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3772",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pectobacterium"
+    ],
+    "example_products": [
+      "DUF3772 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF769",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Xylella"
+    ],
+    "example_products": [
+      "DUF769 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF2815",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pseudomonas"
+    ],
+    "example_products": [
+      "DUF2815 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF2075",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF2075 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3077",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pseudomonas"
+    ],
+    "example_products": [
+      "DUF3077 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF4435",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Salmonella"
+    ],
+    "example_products": [
+      "DUF4435 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF8606",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pectobacterium"
+    ],
+    "example_products": [
+      "DUF8606 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3232",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Geobacter"
+    ],
+    "example_products": [
+      "DUF3232 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6500",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Acinetobacter"
+    ],
+    "example_products": [
+      "DUF6500 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF5339",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Citrobacter"
+    ],
+    "example_products": [
+      "DUF5339 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF4149",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Neisseria"
+    ],
+    "example_products": [
+      "DUF4149 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF1398",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Escherichia"
+    ],
+    "example_products": [
+      "DUF1398 domain-containing protein YcgX"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6284",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF6284 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6088",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Bacteroides"
+    ],
+    "example_products": [
+      "DUF6088 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF7693",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pseudomonas"
+    ],
+    "example_products": [
+      "DUF7693 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6998",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pseudomonas"
+    ],
+    "example_products": [
+      "DUF6998 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6408",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF6408 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF987",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Cronobacter"
+    ],
+    "example_products": [
+      "DUF987 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6261",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Porphyromonas"
+    ],
+    "example_products": [
+      "DUF6261 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6364",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Cronobacter"
+    ],
+    "example_products": [
+      "DUF6364 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF7226",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Porphyromonas"
+    ],
+    "example_products": [
+      "DUF7226 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3375",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Xylella"
+    ],
+    "example_products": [
+      "DUF3375 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6587",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Xylella"
+    ],
+    "example_products": [
+      "DUF6587 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF2313",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Escherichia"
+    ],
+    "example_products": [
+      "DUF2313 domain-containing protein YmfQ"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3310",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pseudomonas"
+    ],
+    "example_products": [
+      "DUF3310 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3320",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF3320 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF5949",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF5949 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF2251",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Cronobacter"
+    ],
+    "example_products": [
+      "DUF2251 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF6381",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF6381 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF1788",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Geobacter"
+    ],
+    "example_products": [
+      "DUF1788 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF5685",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Thermotoga"
+    ],
+    "example_products": [
+      "DUF5685 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF8370",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF8370 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF932",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Cronobacter"
+    ],
+    "example_products": [
+      "DUF932 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF1002",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Clostridioides"
+    ],
+    "example_products": [
+      "DUF1002 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF5655",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Bacteroides"
+    ],
+    "example_products": [
+      "DUF5655 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3561",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Escherichia"
+    ],
+    "example_products": [
+      "DUF3561 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF8377",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Cronobacter"
+    ],
+    "example_products": [
+      "DUF8377 family phage-derived protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF8426",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pseudomonas"
+    ],
+    "example_products": [
+      "DUF8426 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF1896",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Porphyromonas"
+    ],
+    "example_products": [
+      "DUF1896 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF2326",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Xylella"
+    ],
+    "example_products": [
+      "DUF2326 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF5959",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF5959 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3408",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Bacteroides"
+    ],
+    "example_products": [
+      "DUF3408 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF5681",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Xylella"
+    ],
+    "example_products": [
+      "DUF5681 domain-containing protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF1819",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 0,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 31.781,
+    "fisher_p": 0.08628240028485273,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Geobacter"
+    ],
+    "example_products": [
+      "DUF1819 family protein"
+    ],
+    "bh_q": 0.5304769795290946
+  },
+  {
+    "family": "DUF3987",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 10.596,
+    "fisher_p": 0.16512481375593221,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Bacteroides"
+    ],
+    "example_products": [
+      "DUF3987 domain-containing protein"
+    ],
+    "bh_q": 0.9617796169643771
+  },
+  {
+    "family": "DUF2786",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 10.596,
+    "fisher_p": 0.16512481375593221,
+    "n_genomes": 2,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Pectobacterium"
+    ],
+    "example_products": [
+      "DUF2786 domain-containing protein"
+    ],
+    "bh_q": 0.9617796169643771
+  },
+  {
+    "family": "DUF5686",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 10.596,
+    "fisher_p": 0.16512481375593221,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Bacteroides"
+    ],
+    "example_products": [
+      "DUF5686 and carboxypeptidase-like regulatory domain-containing protein",
+      "DUF5686 family protein"
+    ],
+    "bh_q": 0.9617796169643771
+  },
+  {
+    "family": "DUF3289",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 5.298,
+    "fisher_p": 0.23716837563798845,
+    "n_genomes": 2,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Xylella"
+    ],
+    "example_products": [
+      "DUF3289 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF554",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 5.298,
+    "fisher_p": 0.23716837563798845,
+    "n_genomes": 3,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Citrobacter"
+    ],
+    "example_products": [
+      "DUF554 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1015",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 3.532,
+    "fisher_p": 0.30299900649462247,
+    "n_genomes": 4,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Bacteroides"
+    ],
+    "example_products": [
+      "DUF1015 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF397",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 3.532,
+    "fisher_p": 0.30299900649462247,
+    "n_genomes": 1,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Streptomyces"
+    ],
+    "example_products": [
+      "DUF397 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4113",
+    "in_defense_nbhd": 1,
+    "in_hk_nbhd": 4,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 2.649,
+    "fisher_p": 0.3631521643203421,
+    "n_genomes": 4,
+    "n_defense_genera": 1,
+    "defense_genera": [
+      "Cronobacter"
+    ],
+    "example_products": [
+      "DUF4113 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF72",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 12,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.6161296051559035,
+    "n_genomes": 11,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF72 domain-containing protein",
+      "DUF72 domain-containing protein YecE"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1328",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 6,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.9999999999735408,
+    "n_genomes": 6,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1328 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF481",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 6,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.9999999999735408,
+    "n_genomes": 6,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF481 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1471",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 5,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.9999999999826482,
+    "n_genomes": 5,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1471 family protein YjfY"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2575",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 5,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.9999999999826482,
+    "n_genomes": 5,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2575 family protein",
+      "DUF2575 domain-containing protein YaaY"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF29",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 4,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.999999999988075,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF29 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1292",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 4,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.999999999988075,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1292 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2541",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 4,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.999999999988075,
+    "n_genomes": 4,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2541 family protein",
+      "DUF2541 domain-containing protein YaaI"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF441",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 9,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.9999999999912751,
+    "n_genomes": 9,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF441 domain-containing protein",
+      "DUF441 domain-containing inner membrane protein YeaL"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3313",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 7,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.9999999999949474,
+    "n_genomes": 7,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3313 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3053",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 7,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.9999999999949474,
+    "n_genomes": 6,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3053 domain-containing protein",
+      "DUF3053 domain-containing protein YiaF",
+      "DUF3053 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2556",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 7,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 0.9999999999949474,
+    "n_genomes": 7,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2556 family protein",
+      "DUF2556 domain-containing protein YhdU"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3467",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3467 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF433",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF433 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6154",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6154 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2529",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2529 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4212",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4212 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3336",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3336 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3750",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3750 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3961",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3961 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6825",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6825 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4914",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4914 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4912",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4912 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4145",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4145 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1451",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1451 domain-containing protein YbeL"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3052",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3052 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5606",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5606 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF8440",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF8440 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1923",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1923 family maltosyltransferase"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3667",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3667 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3143",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3143 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF421",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 10,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 9,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF421 domain-containing protein",
+      "DUF421 domain-containing protein YcaP"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2499",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2499 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2949",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2949 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3558",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3558 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5317",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5317 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF969",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF969 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF8458",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF8458 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2759",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2759 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4189",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4189 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6911",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6911 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4416",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4416 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1307",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1307 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1361",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1361 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF445",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF445 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1823",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1823 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6501",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6501 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3426",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3426 domain-containing protein",
+      "zinc-ribbon and DUF3426 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2147",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2147 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4024",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4024 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1294",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1294 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3784",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3784 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF975",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF975 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6873",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6873 family GME fold protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF456",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF456 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF948",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF948 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4365",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4365 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3810",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3810 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2065",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2065 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3413",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3413 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3923",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3923 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3461",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3461 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3298",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3298 and DUF4163 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4060",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4060 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF411",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF411 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3782",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3782 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF309",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF309 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1028",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1028 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF389",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF389 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4350",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4350 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4434",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4434 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF92",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF92 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4199",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4199 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6630",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6630 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF202",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF202 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4301",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4301 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2550",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2550 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6479",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6479 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3549",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3549 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3127",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3127 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6944",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6944 family repetitive protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3679",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3679 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6502",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6502 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2785",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2785 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4224",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4224 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4259",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4259 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF979",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF979 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6518",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6518 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5431",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5431 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2946",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2946 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4124",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4124 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2808",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2808 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1995",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1995 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6343",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6343 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3108",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3108 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3224",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3224 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4184",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4184 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2914",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2914 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2520",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "Rossmann-like and DUF2520 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5035",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5035 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4132",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4132 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF370",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF370 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4233",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4233 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF368",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF368 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1816",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1816 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4897",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4897 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3109",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3109 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2764",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2764 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF47",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF47 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6896",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6896 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3256",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3256 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6482",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6482 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF333",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF333 domain-containing lipoprotein YoaF"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2197",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2197 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6397",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6397 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4140",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4140 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1289",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1289 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4286",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4286 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2085",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2085 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF362",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF362 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1385",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1385 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2637",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2637 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2156",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2156 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4831",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4831 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4335",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4335 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3301",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3301 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2264",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2264 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4972",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4972 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1656",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 8,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 8,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1656 domain-containing protein",
+      "DUF1656 domain-containing protein YdhI"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4156",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 8,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 8,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4156 domain-containing protein",
+      "DUF4156 domain-containing lipoprotein YjeI"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2955",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2955 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3899",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3899 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3078",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3078 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3276",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3276 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5687",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5687 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4252",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4252 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2780",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2780 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1266",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1266 domain-containing protein",
+      "DUF1266 domain-containing protein YbeR"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF808",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF808 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3084",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3084 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF951",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF951 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2057",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2057 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4290",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4290 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3693",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3693 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2846",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2846 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3120",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3120 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6216",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6216 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4079",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4079 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4373",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4373 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF444",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF444 domain-containing protein YeaH",
+      "DUF444 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1641",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1641 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2811",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2811 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4190",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4190 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4116",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4116 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1428",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1428 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3593",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3593 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF998",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF998 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2544",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2544 domain-containing protein YfcO"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4911",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4911 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6816",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6816 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1175",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1175 domain-containing protein YfaT"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF937",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF937 domain-containing protein YidB"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1893",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1893 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4293",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4293 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2232",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2232 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4248",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4248 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF349",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF349 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF8429",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF8429 coiled-coil domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4222",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4222 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5667",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5667 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF760",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF760 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4342",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4342 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3598",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3598 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2155",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2155 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2268",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2268 domain-containing putative Zn-dependent protease"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2905",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2905 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2686",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2686 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3103",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3103 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1460",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1460 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3617",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3617 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF8460",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF8460 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3397",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3397 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF302",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF302 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2461",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2461 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2799",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2799 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1129",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1129 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2947",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2947 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2776",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2776 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2891",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2891 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF488",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 10,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 10,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF488 domain-containing protein",
+      "DUF488 domain-containing protein YeaO"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3820",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3820 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF898",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF898 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF58",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF58 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2145",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2145 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF418",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF418 domain-containing protein YeiB"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3099",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3099 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2157",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2157 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1844",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1844 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF997",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF997 domain-containing protein YhdT"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4139",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4139 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2789",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2789 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2138",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2138 domain-containing protein YfaA"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6563",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6563 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1415",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1415 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3566",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3566 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF501",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF501 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1177",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1177 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4271",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4271 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6115",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6115 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4427",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4427 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6485",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6485 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6586",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6586 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2066",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2066 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3822",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3822 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF805",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF805 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1435",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 8,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 8,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1435 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3465",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3465 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6933",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6933 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3242",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3242 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4034",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4034 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF723",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF723 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF819",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF819 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5320",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5320 domain-containing protein",
+      "DUF5320 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3918",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3918 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3155",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3155 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2061",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2061 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4845",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4845 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2469",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2469 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF596",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF596 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4438",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4438 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4077",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4077 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2058",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2058 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2237",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2237 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF177",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF177 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3861",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3861 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2062",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2062 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4295",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4295 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2574",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2574 family protein",
+      "DUF2574 domain-containing protein YehE"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4003",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4003 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4142",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4142 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5709",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5709 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1146",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1146 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3011",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3011 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2339",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2339 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF695",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF695 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4250",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4250 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4296",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4296 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3135",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3135 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF502",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF502 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF507",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF507 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4940",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4940 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3618",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3618 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4901",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4901 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4837",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4837 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF503",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF503 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3302",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 3,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 3,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3302 domain-containing protein",
+      "DUF3302 domain-containing protein YiaW"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1418",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1418 domain-containing protein YbjC",
+      "DUF1418 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3187",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3187 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6670",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6670 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1048",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1048 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF943",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF943 family protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2306",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2306 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF6080",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF6080 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF2179",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF2179 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF1905",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF1905 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4442",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4442 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4488",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4488 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF4188",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 1,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF4188 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF5666",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 2,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF5666 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  },
+  {
+    "family": "DUF3038",
+    "in_defense_nbhd": 0,
+    "in_hk_nbhd": 2,
+    "defense_nbhd_total": 1458,
+    "hk_nbhd_total": 15440,
+    "odds_ratio": 0.0,
+    "fisher_p": 1.0,
+    "n_genomes": 1,
+    "n_defense_genera": 0,
+    "defense_genera": [],
+    "example_products": [
+      "DUF3038 domain-containing protein"
+    ],
+    "bh_q": 1.0
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "intact": {
+    "n": 11,
+    "variable_sites": 16,
+    "masked": 0,
+    "tree_length": 0.242065,
+    "omega": 0.35753112508052787,
+    "kappa": 4.549441249293902,
+    "scale": 2.4610474384001844,
+    "logL": -334.9790390856374,
+    "logL_neutral": -338.1190114108157,
+    "LR": 6.279944650356583,
+    "p": 0.012211191423106985,
+    "converged": true,
+    "at_omega_limit": false
+  },
+  "species": [
+    "hg38",
+    "panPan3",
+    "panTro6",
+    "gorGor6",
+    "HLhylMol2",
+    "HLnomLeu4",
+    "HLpilTep2",
+    "colAng1",
+    "HLsagImp1",
+    "HLcalJac4",
+    "HLcalPym1"
+  ],
+  "ungapped_sensitivity": {
+    "n": 40,
+    "variable_sites": 25,
+    "masked": 0,
+    "tree_length": 0.622974,
+    "omega": 0.4963926722266332,
+    "kappa": 4.766720844277607,
+    "scale": 2.1798006006267574,
+    "logL": -547.9806264782271,
+    "logL_neutral": -551.3399285926458,
+    "LR": 6.718604228837421,
+    "p": 0.009541226921360913,
+    "converged": true,
+    "at_omega_limit": false
+  }
+}
