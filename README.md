@@ -96,7 +96,7 @@ Scientists I know publish code with their papers. I asked each of them whether a
 Pull requests to biology code: AI-for-biology companies and open-source tools. Each bug was found by one model and confirmed by a referee from a different model family, with a failing test before the fix; speedups were checked for identical outputs. This table has the biology rows only. All my pull requests on other people's research code, in every field, are in [fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests), which renders this table too (`tools/render_prs.py`, refreshed daily). "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:bio-prs -->
-180 PRs to 52 repositories: 94 merged, 61 open, 25 closed.
+180 PRs to 52 repositories: 95 merged, 60 open, 25 closed.
 All fields, including physics, materials and general tools: [https://github.com/rpinho/fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests).
 
 | Repo | PR | Type | What it does | Status |
@@ -275,7 +275,7 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3781](https://github.com/MultiQC/MultiQC/pull/3781) | bug fix | HISAT2: keep the mate counts in get_module_data for paired-end samples | merged 2026-12-19 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#250](https://github.com/levitsky/pyteomics/pull/250) | bug fix | Split MGF header fields at the first equals sign | merged 2026-12-03 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#251](https://github.com/levitsky/pyteomics/pull/251) | bug fix | Write ion annotations with write_ions=True in the NumPy MGF writer | merged 2026-12-16 |
-| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#252](https://github.com/levitsky/pyteomics/pull/252) | bug fix | Use ion_type with composition input in calculate_mass and Composition.mass | open |
+| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#252](https://github.com/levitsky/pyteomics/pull/252) | bug fix | Use ion_type with composition input in calculate_mass and Composition.mass | merged 2026-12-24 |
 | [bioio-devs/bioio](https://github.com/bioio-devs/bioio) | [#244](https://github.com/bioio-devs/bioio/pull/244) | bug fix | bugfix/preserve-array-scene-pixel-sizes | closed |
 | [bioio-devs/bioio](https://github.com/bioio-devs/bioio) | [#245](https://github.com/bioio-devs/bioio/pull/245) | bug fix | bugfix/padded-axis-selections | closed |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#284](https://github.com/mdshw5/pyfaidx/pull/284) | bug fix | Mask the record selected by the header function | merged 2026-12-04 |
